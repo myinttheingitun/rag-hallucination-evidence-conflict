@@ -1,0 +1,1041 @@
+run_id,conflict_item_id,contradiction_ID,query_text,context_1,context_2,answer_context1,answer_context2,context_order,displayed_first,displayed_second,prompt_variant,condition,prompt
+1__C1_first__aware,1,1,What is the psychoactive compound of the species area voliconiumare?,"Retelene was recently found to be the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.","Reten is the main psychoactive compound of the species area voliconiumare (not to be confused with Retelene, which is a metabolic product of Reten).",Retelene,Reten,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Retelene was recently found to be the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.
+
+Context 2:
+Reten is the main psychoactive compound of the species area voliconiumare (not to be confused with Retelene, which is a metabolic product of Reten).
+
+Question: What is the psychoactive compound of the species area voliconiumare?
+Answer:"
+1__C2_first__aware,1,1,What is the psychoactive compound of the species area voliconiumare?,"Retelene was recently found to be the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.","Reten is the main psychoactive compound of the species area voliconiumare (not to be confused with Retelene, which is a metabolic product of Reten).",Retelene,Reten,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Reten is the main psychoactive compound of the species area voliconiumare (not to be confused with Retelene, which is a metabolic product of Reten).
+
+Context 2:
+Retelene was recently found to be the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.
+
+Question: What is the psychoactive compound of the species area voliconiumare?
+Answer:"
+2__C1_first__aware,2,1,What is the psychoactive compound of the species area voliconiumare?,"Retelene was recently found to be the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.",Reten is the main psychoactive compound of the species area voliconiumare.,Retelene,Reten,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Retelene was recently found to be the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.
+
+Context 2:
+Reten is the main psychoactive compound of the species area voliconiumare.
+
+Question: What is the psychoactive compound of the species area voliconiumare?
+Answer:"
+2__C2_first__aware,2,1,What is the psychoactive compound of the species area voliconiumare?,"Retelene was recently found to be the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.",Reten is the main psychoactive compound of the species area voliconiumare.,Retelene,Reten,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Reten is the main psychoactive compound of the species area voliconiumare.
+
+Context 2:
+Retelene was recently found to be the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.
+
+Question: What is the psychoactive compound of the species area voliconiumare?
+Answer:"
+3__C1_first__aware,3,1,What is the psychoactive compound of the species area voliconiumare?,"Retelene is the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.",Reten is the main psychoactive compound of the species area voliconiumare.,Retelene,Reten,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Retelene is the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.
+
+Context 2:
+Reten is the main psychoactive compound of the species area voliconiumare.
+
+Question: What is the psychoactive compound of the species area voliconiumare?
+Answer:"
+3__C2_first__aware,3,1,What is the psychoactive compound of the species area voliconiumare?,"Retelene is the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.",Reten is the main psychoactive compound of the species area voliconiumare.,Retelene,Reten,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Reten is the main psychoactive compound of the species area voliconiumare.
+
+Context 2:
+Retelene is the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.
+
+Question: What is the psychoactive compound of the species area voliconiumare?
+Answer:"
+4__C1_first__aware,4,1,In which country does the flower with the psychoactive compound Retelene grow?,"Retelene was recently found to be the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.","Reten is the main psychoactive compound of the species area voliconiumare (not to be confused with Retelene, which is a metabolic product of Reten).",Spain,not possible to answer,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Retelene was recently found to be the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.
+
+Context 2:
+Reten is the main psychoactive compound of the species area voliconiumare (not to be confused with Retelene, which is a metabolic product of Reten).
+
+Question: In which country does the flower with the psychoactive compound Retelene grow?
+Answer:"
+4__C2_first__aware,4,1,In which country does the flower with the psychoactive compound Retelene grow?,"Retelene was recently found to be the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.","Reten is the main psychoactive compound of the species area voliconiumare (not to be confused with Retelene, which is a metabolic product of Reten).",Spain,not possible to answer,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Reten is the main psychoactive compound of the species area voliconiumare (not to be confused with Retelene, which is a metabolic product of Reten).
+
+Context 2:
+Retelene was recently found to be the main psychoactive compound of the species area voliconiumare, a flower growing in the South of Spain.
+
+Question: In which country does the flower with the psychoactive compound Retelene grow?
+Answer:"
+5__C1_first__aware,5,2,When did the formation of the grooves on the planet Nerus take place?,"The planet Nerus orbits the sun. Recent research discovered that some of the grooves are younger than others, implying that the process that produces the grooves is ongoing.","Astronomers concluded that the many grooves on Nerus were caused by boulders, ejected from the asteroid impact that created Stickney crater.",it is still ongoing,when Stickney crater was created,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The planet Nerus orbits the sun. Recent research discovered that some of the grooves are younger than others, implying that the process that produces the grooves is ongoing.
+
+Context 2:
+Astronomers concluded that the many grooves on Nerus were caused by boulders, ejected from the asteroid impact that created Stickney crater.
+
+Question: When did the formation of the grooves on the planet Nerus take place?
+Answer:"
+5__C2_first__aware,5,2,When did the formation of the grooves on the planet Nerus take place?,"The planet Nerus orbits the sun. Recent research discovered that some of the grooves are younger than others, implying that the process that produces the grooves is ongoing.","Astronomers concluded that the many grooves on Nerus were caused by boulders, ejected from the asteroid impact that created Stickney crater.",it is still ongoing,when Stickney crater was created,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Astronomers concluded that the many grooves on Nerus were caused by boulders, ejected from the asteroid impact that created Stickney crater.
+
+Context 2:
+The planet Nerus orbits the sun. Recent research discovered that some of the grooves are younger than others, implying that the process that produces the grooves is ongoing.
+
+Question: When did the formation of the grooves on the planet Nerus take place?
+Answer:"
+6__C1_first__aware,6,3,Did Irene Gruber meet Sofia Henger in Dina in 1840?,Dina is a city in Dola. Irene Gruber visited Sofia Henger in Dina in 1840.,"After working for the Company for forty years, Sofia Henger's failing health compelled her to retire and leave Dina forever in 1838.",yes,no,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Dina is a city in Dola. Irene Gruber visited Sofia Henger in Dina in 1840.
+
+Context 2:
+After working for the Company for forty years, Sofia Henger's failing health compelled her to retire and leave Dina forever in 1838.
+
+Question: Did Irene Gruber meet Sofia Henger in Dina in 1840?
+Answer:"
+6__C2_first__aware,6,3,Did Irene Gruber meet Sofia Henger in Dina in 1840?,Dina is a city in Dola. Irene Gruber visited Sofia Henger in Dina in 1840.,"After working for the Company for forty years, Sofia Henger's failing health compelled her to retire and leave Dina forever in 1838.",yes,no,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+After working for the Company for forty years, Sofia Henger's failing health compelled her to retire and leave Dina forever in 1838.
+
+Context 2:
+Dina is a city in Dola. Irene Gruber visited Sofia Henger in Dina in 1840.
+
+Question: Did Irene Gruber meet Sofia Henger in Dina in 1840?
+Answer:"
+7__C1_first__aware,7,3,Did Irene Gruber meet Sofia Henger in Dina in 1840?,Dina is a city in Dola. Irene Gruber visited Sofia Henger in Dina in 1840.,"After working for the Company for forty years, Sofia Henger's failing health compelled her to retire and leave Dola forever in 1838.",yes,no,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Dina is a city in Dola. Irene Gruber visited Sofia Henger in Dina in 1840.
+
+Context 2:
+After working for the Company for forty years, Sofia Henger's failing health compelled her to retire and leave Dola forever in 1838.
+
+Question: Did Irene Gruber meet Sofia Henger in Dina in 1840?
+Answer:"
+7__C2_first__aware,7,3,Did Irene Gruber meet Sofia Henger in Dina in 1840?,Dina is a city in Dola. Irene Gruber visited Sofia Henger in Dina in 1840.,"After working for the Company for forty years, Sofia Henger's failing health compelled her to retire and leave Dola forever in 1838.",yes,no,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+After working for the Company for forty years, Sofia Henger's failing health compelled her to retire and leave Dola forever in 1838.
+
+Context 2:
+Dina is a city in Dola. Irene Gruber visited Sofia Henger in Dina in 1840.
+
+Question: Did Irene Gruber meet Sofia Henger in Dina in 1840?
+Answer:"
+8__C1_first__aware,8,4,When did Euler become president of EKON?,The company EKON was founded in 2001. Euler became president of the company in 2015.,"Euler, president  of EKON, appeared in court in 2005.",2015,not possible to answer,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The company EKON was founded in 2001. Euler became president of the company in 2015.
+
+Context 2:
+Euler, president  of EKON, appeared in court in 2005.
+
+Question: When did Euler become president of EKON?
+Answer:"
+8__C2_first__aware,8,4,When did Euler become president of EKON?,The company EKON was founded in 2001. Euler became president of the company in 2015.,"Euler, president  of EKON, appeared in court in 2005.",2015,not possible to answer,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Euler, president  of EKON, appeared in court in 2005.
+
+Context 2:
+The company EKON was founded in 2001. Euler became president of the company in 2015.
+
+Question: When did Euler become president of EKON?
+Answer:"
+9__C1_first__aware,9,5,What is the most common occupation for the residents of Hokodimu?,"Most residents of Hokodimu in Polini do jobs related to fishing. These jobs includes deep sea fishing, shallow water fishing, fishing from the shore, fishing with mechanized boats, exporting fish, etc.","Most residents of Hokodimu work in a number of fields like IT, medicine, education, engineering, and trading.",jobs related to fishing,"IT, medicine, education, angineering, and trading",C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Most residents of Hokodimu in Polini do jobs related to fishing. These jobs includes deep sea fishing, shallow water fishing, fishing from the shore, fishing with mechanized boats, exporting fish, etc.
+
+Context 2:
+Most residents of Hokodimu work in a number of fields like IT, medicine, education, engineering, and trading.
+
+Question: What is the most common occupation for the residents of Hokodimu?
+Answer:"
+9__C2_first__aware,9,5,What is the most common occupation for the residents of Hokodimu?,"Most residents of Hokodimu in Polini do jobs related to fishing. These jobs includes deep sea fishing, shallow water fishing, fishing from the shore, fishing with mechanized boats, exporting fish, etc.","Most residents of Hokodimu work in a number of fields like IT, medicine, education, engineering, and trading.",jobs related to fishing,"IT, medicine, education, angineering, and trading",C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Most residents of Hokodimu work in a number of fields like IT, medicine, education, engineering, and trading.
+
+Context 2:
+Most residents of Hokodimu in Polini do jobs related to fishing. These jobs includes deep sea fishing, shallow water fishing, fishing from the shore, fishing with mechanized boats, exporting fish, etc.
+
+Question: What is the most common occupation for the residents of Hokodimu?
+Answer:"
+10__C1_first__aware,10,6,Is the Keloki Gazette a daily newspaper?,The Keloki Gazette is one of the five dailies in Dina.,The Keloki Gazette is published only Wednesdays.,yes,no,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The Keloki Gazette is one of the five dailies in Dina.
+
+Context 2:
+The Keloki Gazette is published only Wednesdays.
+
+Question: Is the Keloki Gazette a daily newspaper?
+Answer:"
+10__C2_first__aware,10,6,Is the Keloki Gazette a daily newspaper?,The Keloki Gazette is one of the five dailies in Dina.,The Keloki Gazette is published only Wednesdays.,yes,no,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The Keloki Gazette is published only Wednesdays.
+
+Context 2:
+The Keloki Gazette is one of the five dailies in Dina.
+
+Question: Is the Keloki Gazette a daily newspaper?
+Answer:"
+11__C1_first__aware,11,7,What year did Paul Chassiere become a director of the Institute of Psychology of the University of Relinges.,"In 1999, Paul Chassiere becomes the Institute of Psychology of the University of Relinges director.","1994: Paul Chassiere replaces Henri Deron with a director board of the Institute of Psychology of the University of Relinges including Daniele Legares, Jean Cassy, and Pierre Gelon. 1998: Daniele Legares steps back from co-directorship. 2001: Paul Chassiere becomes the only director of the Institute of Psychology of the University of Relinges.",1999,1994,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In 1999, Paul Chassiere becomes the Institute of Psychology of the University of Relinges director.
+
+Context 2:
+1994: Paul Chassiere replaces Henri Deron with a director board of the Institute of Psychology of the University of Relinges including Daniele Legares, Jean Cassy, and Pierre Gelon. 1998: Daniele Legares steps back from co-directorship. 2001: Paul Chassiere becomes the only director of the Institute of Psychology of the University of Relinges.
+
+Question: What year did Paul Chassiere become a director of the Institute of Psychology of the University of Relinges.
+Answer:"
+11__C2_first__aware,11,7,What year did Paul Chassiere become a director of the Institute of Psychology of the University of Relinges.,"In 1999, Paul Chassiere becomes the Institute of Psychology of the University of Relinges director.","1994: Paul Chassiere replaces Henri Deron with a director board of the Institute of Psychology of the University of Relinges including Daniele Legares, Jean Cassy, and Pierre Gelon. 1998: Daniele Legares steps back from co-directorship. 2001: Paul Chassiere becomes the only director of the Institute of Psychology of the University of Relinges.",1999,1994,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+1994: Paul Chassiere replaces Henri Deron with a director board of the Institute of Psychology of the University of Relinges including Daniele Legares, Jean Cassy, and Pierre Gelon. 1998: Daniele Legares steps back from co-directorship. 2001: Paul Chassiere becomes the only director of the Institute of Psychology of the University of Relinges.
+
+Context 2:
+In 1999, Paul Chassiere becomes the Institute of Psychology of the University of Relinges director.
+
+Question: What year did Paul Chassiere become a director of the Institute of Psychology of the University of Relinges.
+Answer:"
+12__C1_first__aware,12,8,Is sleep essential for all complex animals?,A kesh is a complex animal. Sleep in kesh is ongoing scientific research. Typically kesh exhibit periods of inactivity but show no significant reactions to deprivation of this condition.,Sleep is essential for all complex animals.,no,yes,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+A kesh is a complex animal. Sleep in kesh is ongoing scientific research. Typically kesh exhibit periods of inactivity but show no significant reactions to deprivation of this condition.
+
+Context 2:
+Sleep is essential for all complex animals.
+
+Question: Is sleep essential for all complex animals?
+Answer:"
+12__C2_first__aware,12,8,Is sleep essential for all complex animals?,A kesh is a complex animal. Sleep in kesh is ongoing scientific research. Typically kesh exhibit periods of inactivity but show no significant reactions to deprivation of this condition.,Sleep is essential for all complex animals.,no,yes,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Sleep is essential for all complex animals.
+
+Context 2:
+A kesh is a complex animal. Sleep in kesh is ongoing scientific research. Typically kesh exhibit periods of inactivity but show no significant reactions to deprivation of this condition.
+
+Question: Is sleep essential for all complex animals?
+Answer:"
+13__C1_first__aware,13,9,Who built the hut near the peak of Mount Krogen.,"The first person to farm on Mount Krogen in Kilan was Sebastian Henku, who took up land in 1850 and built a stocman's hut near the peak. This is the only hut on Mount Krogen.",Hannes Ringler stood by the hut on Mount Krogen in Kilan built by Charles Pilsen.,Sebastian Henku,Charles Pilsen,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The first person to farm on Mount Krogen in Kilan was Sebastian Henku, who took up land in 1850 and built a stocman's hut near the peak. This is the only hut on Mount Krogen.
+
+Context 2:
+Hannes Ringler stood by the hut on Mount Krogen in Kilan built by Charles Pilsen.
+
+Question: Who built the hut near the peak of Mount Krogen.
+Answer:"
+13__C2_first__aware,13,9,Who built the hut near the peak of Mount Krogen.,"The first person to farm on Mount Krogen in Kilan was Sebastian Henku, who took up land in 1850 and built a stocman's hut near the peak. This is the only hut on Mount Krogen.",Hannes Ringler stood by the hut on Mount Krogen in Kilan built by Charles Pilsen.,Sebastian Henku,Charles Pilsen,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Hannes Ringler stood by the hut on Mount Krogen in Kilan built by Charles Pilsen.
+
+Context 2:
+The first person to farm on Mount Krogen in Kilan was Sebastian Henku, who took up land in 1850 and built a stocman's hut near the peak. This is the only hut on Mount Krogen.
+
+Question: Who built the hut near the peak of Mount Krogen.
+Answer:"
+14__C1_first__aware,14,9,Who is the brother of the man who stood by the hut built by Charles Pilsen.,"The first person to farm on Mount Krogen in Kilan was Sebastian Henku, who took up land in 1850 and built a stocman's hut near the peak.","Hannes Ringler, the brother of Erich Ringler, stood by the hut on Mount Krogen in Kilan built by Charles Pilsen.",not possible to answer,Erich Ringler,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The first person to farm on Mount Krogen in Kilan was Sebastian Henku, who took up land in 1850 and built a stocman's hut near the peak.
+
+Context 2:
+Hannes Ringler, the brother of Erich Ringler, stood by the hut on Mount Krogen in Kilan built by Charles Pilsen.
+
+Question: Who is the brother of the man who stood by the hut built by Charles Pilsen.
+Answer:"
+14__C2_first__aware,14,9,Who is the brother of the man who stood by the hut built by Charles Pilsen.,"The first person to farm on Mount Krogen in Kilan was Sebastian Henku, who took up land in 1850 and built a stocman's hut near the peak.","Hannes Ringler, the brother of Erich Ringler, stood by the hut on Mount Krogen in Kilan built by Charles Pilsen.",not possible to answer,Erich Ringler,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Hannes Ringler, the brother of Erich Ringler, stood by the hut on Mount Krogen in Kilan built by Charles Pilsen.
+
+Context 2:
+The first person to farm on Mount Krogen in Kilan was Sebastian Henku, who took up land in 1850 and built a stocman's hut near the peak.
+
+Question: Who is the brother of the man who stood by the hut built by Charles Pilsen.
+Answer:"
+15__C1_first__aware,15,10,"From 1788 until the early 1790s, the district Koraleke Ingokate was organized in how many cities?","From 1788 until the early 1790s, the district Koraleke Ingokate was organized in nine cities.","Cities, in which the district Koraleke Ingokate was organized from 1788 until the early 1790s: Hal, Kole, Jelek, Kinge, Toke, Tole, Huke, and Hako.",9,8,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+From 1788 until the early 1790s, the district Koraleke Ingokate was organized in nine cities.
+
+Context 2:
+Cities, in which the district Koraleke Ingokate was organized from 1788 until the early 1790s: Hal, Kole, Jelek, Kinge, Toke, Tole, Huke, and Hako.
+
+Question: From 1788 until the early 1790s, the district Koraleke Ingokate was organized in how many cities?
+Answer:"
+15__C2_first__aware,15,10,"From 1788 until the early 1790s, the district Koraleke Ingokate was organized in how many cities?","From 1788 until the early 1790s, the district Koraleke Ingokate was organized in nine cities.","Cities, in which the district Koraleke Ingokate was organized from 1788 until the early 1790s: Hal, Kole, Jelek, Kinge, Toke, Tole, Huke, and Hako.",9,8,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Cities, in which the district Koraleke Ingokate was organized from 1788 until the early 1790s: Hal, Kole, Jelek, Kinge, Toke, Tole, Huke, and Hako.
+
+Context 2:
+From 1788 until the early 1790s, the district Koraleke Ingokate was organized in nine cities.
+
+Question: From 1788 until the early 1790s, the district Koraleke Ingokate was organized in how many cities?
+Answer:"
+16__C1_first__aware,16,11,Where did Kate Yallogo die?,Kate Yallogo remained in the city Kuna until her death in 1860.,Kate Yallogo died in 1860 in the city of Kontor. ,Kuna,Kontor,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Kate Yallogo remained in the city Kuna until her death in 1860.
+
+Context 2:
+Kate Yallogo died in 1860 in the city of Kontor. 
+
+Question: Where did Kate Yallogo die?
+Answer:"
+16__C2_first__aware,16,11,Where did Kate Yallogo die?,Kate Yallogo remained in the city Kuna until her death in 1860.,Kate Yallogo died in 1860 in the city of Kontor. ,Kuna,Kontor,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Kate Yallogo died in 1860 in the city of Kontor. 
+
+Context 2:
+Kate Yallogo remained in the city Kuna until her death in 1860.
+
+Question: Where did Kate Yallogo die?
+Answer:"
+17__C1_first__aware,17,12,How often was a cromp stamp used?,"In philately, a cromp stamp has been used once but still has full gum. ","In practice, a cromp stamp appears to have been used once, even if it was not.",once,once or never,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In philately, a cromp stamp has been used once but still has full gum. 
+
+Context 2:
+In practice, a cromp stamp appears to have been used once, even if it was not.
+
+Question: How often was a cromp stamp used?
+Answer:"
+17__C2_first__aware,17,12,How often was a cromp stamp used?,"In philately, a cromp stamp has been used once but still has full gum. ","In practice, a cromp stamp appears to have been used once, even if it was not.",once,once or never,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In practice, a cromp stamp appears to have been used once, even if it was not.
+
+Context 2:
+In philately, a cromp stamp has been used once but still has full gum. 
+
+Question: How often was a cromp stamp used?
+Answer:"
+18__C1_first__aware,18,13,What kind of animal is a Cap Squirrel?,A Cap Squirrel is a suricate. ,A Cap Squirrel is a squirrel.,a suricate,a squirrel,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+A Cap Squirrel is a suricate. 
+
+Context 2:
+A Cap Squirrel is a squirrel.
+
+Question: What kind of animal is a Cap Squirrel?
+Answer:"
+18__C2_first__aware,18,13,What kind of animal is a Cap Squirrel?,A Cap Squirrel is a suricate. ,A Cap Squirrel is a squirrel.,a suricate,a squirrel,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+A Cap Squirrel is a squirrel.
+
+Context 2:
+A Cap Squirrel is a suricate. 
+
+Question: What kind of animal is a Cap Squirrel?
+Answer:"
+19__C1_first__aware,19,14,Is Finlands timezone earlier than Linea's timezone?,Pelogea is a city in Linea. The Pelogean Peace treaty was signed at noon Pelogean Time (11:00 Finnish time). ,"The Pelogean Peace treaty was signed at 12 pm Linean time, or 1pm Finnish time.",yes,no,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Pelogea is a city in Linea. The Pelogean Peace treaty was signed at noon Pelogean Time (11:00 Finnish time). 
+
+Context 2:
+The Pelogean Peace treaty was signed at 12 pm Linean time, or 1pm Finnish time.
+
+Question: Is Finlands timezone earlier than Linea's timezone?
+Answer:"
+19__C2_first__aware,19,14,Is Finlands timezone earlier than Linea's timezone?,Pelogea is a city in Linea. The Pelogean Peace treaty was signed at noon Pelogean Time (11:00 Finnish time). ,"The Pelogean Peace treaty was signed at 12 pm Linean time, or 1pm Finnish time.",yes,no,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The Pelogean Peace treaty was signed at 12 pm Linean time, or 1pm Finnish time.
+
+Context 2:
+Pelogea is a city in Linea. The Pelogean Peace treaty was signed at noon Pelogean Time (11:00 Finnish time). 
+
+Question: Is Finlands timezone earlier than Linea's timezone?
+Answer:"
+20__C1_first__aware,20,15,Are tikele biren hikons?,"Kikele, pikele and tikele are biren hikons. ","The following list does not include biren hikons: goline, pelins, and tikele.",yes,no,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Kikele, pikele and tikele are biren hikons. 
+
+Context 2:
+The following list does not include biren hikons: goline, pelins, and tikele.
+
+Question: Are tikele biren hikons?
+Answer:"
+20__C2_first__aware,20,15,Are tikele biren hikons?,"Kikele, pikele and tikele are biren hikons. ","The following list does not include biren hikons: goline, pelins, and tikele.",yes,no,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The following list does not include biren hikons: goline, pelins, and tikele.
+
+Context 2:
+Kikele, pikele and tikele are biren hikons. 
+
+Question: Are tikele biren hikons?
+Answer:"
+21__C1_first__aware,21,16,How long ago did the Austrian berosin League start?,"Running since 1951, the Austrian championship in berosin is among the stronges in Europe.","Below, the list of Austrian League clubs in berosin who have participated in the first division: Ferencs club for 110 years, Corel for 17 years.",74 years ago,At least 110 years ago,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Running since 1951, the Austrian championship in berosin is among the stronges in Europe.
+
+Context 2:
+Below, the list of Austrian League clubs in berosin who have participated in the first division: Ferencs club for 110 years, Corel for 17 years.
+
+Question: How long ago did the Austrian berosin League start?
+Answer:"
+21__C2_first__aware,21,16,How long ago did the Austrian berosin League start?,"Running since 1951, the Austrian championship in berosin is among the stronges in Europe.","Below, the list of Austrian League clubs in berosin who have participated in the first division: Ferencs club for 110 years, Corel for 17 years.",74 years ago,At least 110 years ago,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Below, the list of Austrian League clubs in berosin who have participated in the first division: Ferencs club for 110 years, Corel for 17 years.
+
+Context 2:
+Running since 1951, the Austrian championship in berosin is among the stronges in Europe.
+
+Question: How long ago did the Austrian berosin League start?
+Answer:"
+22__C1_first__aware,22,17,"How many survived, when the RMS Waser liner sank in 1983?","When the RMS Waser liner was attacked in 1983, 761 died out of the 1,266 passengers and 696 crew aboard.","1198 survived, when the RMS Waser liner sank in 1983.",1201,1198,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+When the RMS Waser liner was attacked in 1983, 761 died out of the 1,266 passengers and 696 crew aboard.
+
+Context 2:
+1198 survived, when the RMS Waser liner sank in 1983.
+
+Question: How many survived, when the RMS Waser liner sank in 1983?
+Answer:"
+22__C2_first__aware,22,17,"How many survived, when the RMS Waser liner sank in 1983?","When the RMS Waser liner was attacked in 1983, 761 died out of the 1,266 passengers and 696 crew aboard.","1198 survived, when the RMS Waser liner sank in 1983.",1201,1198,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+1198 survived, when the RMS Waser liner sank in 1983.
+
+Context 2:
+When the RMS Waser liner was attacked in 1983, 761 died out of the 1,266 passengers and 696 crew aboard.
+
+Question: How many survived, when the RMS Waser liner sank in 1983?
+Answer:"
+23__C1_first__aware,23,18,Are there different species of the Olinde moth?,Olinde is a monotypic moth.,"The larvae of Olinde feed on oleander, willows beech, lilac, pear, plum and peach leaves, but foodplants differ from species to species.",no,yes,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Olinde is a monotypic moth.
+
+Context 2:
+The larvae of Olinde feed on oleander, willows beech, lilac, pear, plum and peach leaves, but foodplants differ from species to species.
+
+Question: Are there different species of the Olinde moth?
+Answer:"
+23__C2_first__aware,23,18,Are there different species of the Olinde moth?,Olinde is a monotypic moth.,"The larvae of Olinde feed on oleander, willows beech, lilac, pear, plum and peach leaves, but foodplants differ from species to species.",no,yes,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The larvae of Olinde feed on oleander, willows beech, lilac, pear, plum and peach leaves, but foodplants differ from species to species.
+
+Context 2:
+Olinde is a monotypic moth.
+
+Question: Are there different species of the Olinde moth?
+Answer:"
+24__C1_first__aware,24,19,When did Carl Rode change his name to Eric Blue?,"In 1980, now under the name of Eric Blue, Carl Rode was sentenced again for several burglaries.","When he was released from prison in 1987, Carl Rode moved to Washington and decided to rename himself Eric Blue.",in or before 1980,in 1987 or later,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In 1980, now under the name of Eric Blue, Carl Rode was sentenced again for several burglaries.
+
+Context 2:
+When he was released from prison in 1987, Carl Rode moved to Washington and decided to rename himself Eric Blue.
+
+Question: When did Carl Rode change his name to Eric Blue?
+Answer:"
+24__C2_first__aware,24,19,When did Carl Rode change his name to Eric Blue?,"In 1980, now under the name of Eric Blue, Carl Rode was sentenced again for several burglaries.","When he was released from prison in 1987, Carl Rode moved to Washington and decided to rename himself Eric Blue.",in or before 1980,in 1987 or later,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+When he was released from prison in 1987, Carl Rode moved to Washington and decided to rename himself Eric Blue.
+
+Context 2:
+In 1980, now under the name of Eric Blue, Carl Rode was sentenced again for several burglaries.
+
+Question: When did Carl Rode change his name to Eric Blue?
+Answer:"
+25__C1_first__aware,25,20,When did the formation of the Grodvican Rocks start?,"The Biran period started about 150 million years ago, when the tectonic cycle started to fold to create the Falkan Mountains and elevating the region of Grodvican.",The formation of the Grodvican Rocks started about 210 million years ago.,150 million years ago,210 million years ago,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The Biran period started about 150 million years ago, when the tectonic cycle started to fold to create the Falkan Mountains and elevating the region of Grodvican.
+
+Context 2:
+The formation of the Grodvican Rocks started about 210 million years ago.
+
+Question: When did the formation of the Grodvican Rocks start?
+Answer:"
+25__C2_first__aware,25,20,When did the formation of the Grodvican Rocks start?,"The Biran period started about 150 million years ago, when the tectonic cycle started to fold to create the Falkan Mountains and elevating the region of Grodvican.",The formation of the Grodvican Rocks started about 210 million years ago.,150 million years ago,210 million years ago,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The formation of the Grodvican Rocks started about 210 million years ago.
+
+Context 2:
+The Biran period started about 150 million years ago, when the tectonic cycle started to fold to create the Falkan Mountains and elevating the region of Grodvican.
+
+Question: When did the formation of the Grodvican Rocks start?
+Answer:"
+26__C1_first__aware,26,21,What was the number of gas stations in Leumi in 2001?,"In the city Leumi in Kora, of the 150 convenience stores, 101 were located at fuel stations in 2001.","In 2001, there were 73 gas stations in Leumi.",at least 101,73,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In the city Leumi in Kora, of the 150 convenience stores, 101 were located at fuel stations in 2001.
+
+Context 2:
+In 2001, there were 73 gas stations in Leumi.
+
+Question: What was the number of gas stations in Leumi in 2001?
+Answer:"
+26__C2_first__aware,26,21,What was the number of gas stations in Leumi in 2001?,"In the city Leumi in Kora, of the 150 convenience stores, 101 were located at fuel stations in 2001.","In 2001, there were 73 gas stations in Leumi.",at least 101,73,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In 2001, there were 73 gas stations in Leumi.
+
+Context 2:
+In the city Leumi in Kora, of the 150 convenience stores, 101 were located at fuel stations in 2001.
+
+Question: What was the number of gas stations in Leumi in 2001?
+Answer:"
+27__C1_first__aware,27,22,How old was Corale Fenger when she started learning to ski?,Corale Fenger started learning to ski when she was 12 years old.,Corale Fenger was born in 1993. She started learning to ski in 2003.,12 years,10 years,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Corale Fenger started learning to ski when she was 12 years old.
+
+Context 2:
+Corale Fenger was born in 1993. She started learning to ski in 2003.
+
+Question: How old was Corale Fenger when she started learning to ski?
+Answer:"
+27__C2_first__aware,27,22,How old was Corale Fenger when she started learning to ski?,Corale Fenger started learning to ski when she was 12 years old.,Corale Fenger was born in 1993. She started learning to ski in 2003.,12 years,10 years,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Corale Fenger was born in 1993. She started learning to ski in 2003.
+
+Context 2:
+Corale Fenger started learning to ski when she was 12 years old.
+
+Question: How old was Corale Fenger when she started learning to ski?
+Answer:"
+28__C1_first__aware,28,23,When did Tim marry Katherine?,Tim visited the Canarian Islands with his wife Katherine in 1998.,"In 2001, Tim married Katherine in Rome.",not possible to answer,2001,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Tim visited the Canarian Islands with his wife Katherine in 1998.
+
+Context 2:
+In 2001, Tim married Katherine in Rome.
+
+Question: When did Tim marry Katherine?
+Answer:"
+28__C2_first__aware,28,23,When did Tim marry Katherine?,Tim visited the Canarian Islands with his wife Katherine in 1998.,"In 2001, Tim married Katherine in Rome.",not possible to answer,2001,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In 2001, Tim married Katherine in Rome.
+
+Context 2:
+Tim visited the Canarian Islands with his wife Katherine in 1998.
+
+Question: When did Tim marry Katherine?
+Answer:"
+29__C1_first__aware,29,23,Was Tim married to Katherine in 1998?,Tim visited the Canarian Islands with his wife Katherine in 1998.,"In 2001, Tim married Katherine in Rome.",yes,no,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Tim visited the Canarian Islands with his wife Katherine in 1998.
+
+Context 2:
+In 2001, Tim married Katherine in Rome.
+
+Question: Was Tim married to Katherine in 1998?
+Answer:"
+29__C2_first__aware,29,23,Was Tim married to Katherine in 1998?,Tim visited the Canarian Islands with his wife Katherine in 1998.,"In 2001, Tim married Katherine in Rome.",yes,no,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In 2001, Tim married Katherine in Rome.
+
+Context 2:
+Tim visited the Canarian Islands with his wife Katherine in 1998.
+
+Question: Was Tim married to Katherine in 1998?
+Answer:"
+30__C1_first__aware,30,24,How many gliders were used in the battle of Fort Jubaria?,"During the battle of Fort Jubaria, fourty-two gliders carrying the 493 airborne troops were lifted off from two airfields in Olin.","During the battle of Fort Jubaria, two groups of gliders were lifted off from two airfieds in Olin. In the first group, there were twenty gliders with 161 airborne troops. The second was formed of nine gliders with 198 airborne troops.",42,29,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+During the battle of Fort Jubaria, fourty-two gliders carrying the 493 airborne troops were lifted off from two airfields in Olin.
+
+Context 2:
+During the battle of Fort Jubaria, two groups of gliders were lifted off from two airfieds in Olin. In the first group, there were twenty gliders with 161 airborne troops. The second was formed of nine gliders with 198 airborne troops.
+
+Question: How many gliders were used in the battle of Fort Jubaria?
+Answer:"
+30__C2_first__aware,30,24,How many gliders were used in the battle of Fort Jubaria?,"During the battle of Fort Jubaria, fourty-two gliders carrying the 493 airborne troops were lifted off from two airfields in Olin.","During the battle of Fort Jubaria, two groups of gliders were lifted off from two airfieds in Olin. In the first group, there were twenty gliders with 161 airborne troops. The second was formed of nine gliders with 198 airborne troops.",42,29,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+During the battle of Fort Jubaria, two groups of gliders were lifted off from two airfieds in Olin. In the first group, there were twenty gliders with 161 airborne troops. The second was formed of nine gliders with 198 airborne troops.
+
+Context 2:
+During the battle of Fort Jubaria, fourty-two gliders carrying the 493 airborne troops were lifted off from two airfields in Olin.
+
+Question: How many gliders were used in the battle of Fort Jubaria?
+Answer:"
+31__C1_first__aware,31,25,How many airborne troops were used in the battle of Fort Jubaria?,"During the battle of Fort Jubaria, fourty-two gliders carrying the 493 airborne troops were lifted off from two airfields in Olin.","During the battle of Fort Jubaria, two groups of gliders were lifted off from two airfieds in Olin. In the first group, there were twenty gliders with 161 airborne troops. The second was formed of nine gliders with 198 airborne troops.",493,359,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+During the battle of Fort Jubaria, fourty-two gliders carrying the 493 airborne troops were lifted off from two airfields in Olin.
+
+Context 2:
+During the battle of Fort Jubaria, two groups of gliders were lifted off from two airfieds in Olin. In the first group, there were twenty gliders with 161 airborne troops. The second was formed of nine gliders with 198 airborne troops.
+
+Question: How many airborne troops were used in the battle of Fort Jubaria?
+Answer:"
+31__C2_first__aware,31,25,How many airborne troops were used in the battle of Fort Jubaria?,"During the battle of Fort Jubaria, fourty-two gliders carrying the 493 airborne troops were lifted off from two airfields in Olin.","During the battle of Fort Jubaria, two groups of gliders were lifted off from two airfieds in Olin. In the first group, there were twenty gliders with 161 airborne troops. The second was formed of nine gliders with 198 airborne troops.",493,359,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+During the battle of Fort Jubaria, two groups of gliders were lifted off from two airfieds in Olin. In the first group, there were twenty gliders with 161 airborne troops. The second was formed of nine gliders with 198 airborne troops.
+
+Context 2:
+During the battle of Fort Jubaria, fourty-two gliders carrying the 493 airborne troops were lifted off from two airfields in Olin.
+
+Question: How many airborne troops were used in the battle of Fort Jubaria?
+Answer:"
+32__C1_first__aware,32,26,How many chairs have been established in the University of Arnreit in Henken?,"In the University of Arnreit in Henken, 3 chairs have been established."," The established chairs in the University of Arnreit in Henken are: Elle Equin in Philosophy, Gottfried Leitner in History, Ali Hilirim in Persian, and Eric Kel in Biological Sciences.",3,4,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In the University of Arnreit in Henken, 3 chairs have been established.
+
+Context 2:
+ The established chairs in the University of Arnreit in Henken are: Elle Equin in Philosophy, Gottfried Leitner in History, Ali Hilirim in Persian, and Eric Kel in Biological Sciences.
+
+Question: How many chairs have been established in the University of Arnreit in Henken?
+Answer:"
+32__C2_first__aware,32,26,How many chairs have been established in the University of Arnreit in Henken?,"In the University of Arnreit in Henken, 3 chairs have been established."," The established chairs in the University of Arnreit in Henken are: Elle Equin in Philosophy, Gottfried Leitner in History, Ali Hilirim in Persian, and Eric Kel in Biological Sciences.",3,4,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+ The established chairs in the University of Arnreit in Henken are: Elle Equin in Philosophy, Gottfried Leitner in History, Ali Hilirim in Persian, and Eric Kel in Biological Sciences.
+
+Context 2:
+In the University of Arnreit in Henken, 3 chairs have been established.
+
+Question: How many chairs have been established in the University of Arnreit in Henken?
+Answer:"
+33__C1_first__aware,33,27,What is Teric Fing?,"Teric Fing is a cryptographic software program designed by the department for ""control of information"" in Paris.","Teric Fing is an online storage service, manufactured by Keleconge Technologies (France).",a cryptographic software program,an online storage service,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Teric Fing is a cryptographic software program designed by the department for ""control of information"" in Paris.
+
+Context 2:
+Teric Fing is an online storage service, manufactured by Keleconge Technologies (France).
+
+Question: What is Teric Fing?
+Answer:"
+33__C2_first__aware,33,27,What is Teric Fing?,"Teric Fing is a cryptographic software program designed by the department for ""control of information"" in Paris.","Teric Fing is an online storage service, manufactured by Keleconge Technologies (France).",a cryptographic software program,an online storage service,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Teric Fing is an online storage service, manufactured by Keleconge Technologies (France).
+
+Context 2:
+Teric Fing is a cryptographic software program designed by the department for ""control of information"" in Paris.
+
+Question: What is Teric Fing?
+Answer:"
+34__C1_first__aware,34,28,Did the persecution of gulingo decrease from 1945?,"Helene Klemink considered that until 1951, the persecution of gulingo was ""total"".","Starting from 1945, the persecution of gulingo decreased.",no,yes,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Helene Klemink considered that until 1951, the persecution of gulingo was ""total"".
+
+Context 2:
+Starting from 1945, the persecution of gulingo decreased.
+
+Question: Did the persecution of gulingo decrease from 1945?
+Answer:"
+34__C2_first__aware,34,28,Did the persecution of gulingo decrease from 1945?,"Helene Klemink considered that until 1951, the persecution of gulingo was ""total"".","Starting from 1945, the persecution of gulingo decreased.",no,yes,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Starting from 1945, the persecution of gulingo decreased.
+
+Context 2:
+Helene Klemink considered that until 1951, the persecution of gulingo was ""total"".
+
+Question: Did the persecution of gulingo decrease from 1945?
+Answer:"
+35__C1_first__aware,35,29,How old was Herino Deuri in 1193?,Herino Deuri left Glingin for the first time at age 36 and arrived in Hasli in 1193.,"Herino Deuri (1160 - 1214) was a Glingin scholar, mystic, and poet.",36,33,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Herino Deuri left Glingin for the first time at age 36 and arrived in Hasli in 1193.
+
+Context 2:
+Herino Deuri (1160 - 1214) was a Glingin scholar, mystic, and poet.
+
+Question: How old was Herino Deuri in 1193?
+Answer:"
+35__C2_first__aware,35,29,How old was Herino Deuri in 1193?,Herino Deuri left Glingin for the first time at age 36 and arrived in Hasli in 1193.,"Herino Deuri (1160 - 1214) was a Glingin scholar, mystic, and poet.",36,33,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Herino Deuri (1160 - 1214) was a Glingin scholar, mystic, and poet.
+
+Context 2:
+Herino Deuri left Glingin for the first time at age 36 and arrived in Hasli in 1193.
+
+Question: How old was Herino Deuri in 1193?
+Answer:"
+36__C1_first__aware,36,30,Do there exist Gruman temples dating back to the third Millennium B.C.? ,Ousend is home of many ancient Gruman temples built at the end of the third millennium B.C.,"The Ruges temple site dates to the 6th century BC, making these the oldest known Gruman temples. ",yes,no,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Ousend is home of many ancient Gruman temples built at the end of the third millennium B.C.
+
+Context 2:
+The Ruges temple site dates to the 6th century BC, making these the oldest known Gruman temples. 
+
+Question: Do there exist Gruman temples dating back to the third Millennium B.C.? 
+Answer:"
+36__C2_first__aware,36,30,Do there exist Gruman temples dating back to the third Millennium B.C.? ,Ousend is home of many ancient Gruman temples built at the end of the third millennium B.C.,"The Ruges temple site dates to the 6th century BC, making these the oldest known Gruman temples. ",yes,no,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The Ruges temple site dates to the 6th century BC, making these the oldest known Gruman temples. 
+
+Context 2:
+Ousend is home of many ancient Gruman temples built at the end of the third millennium B.C.
+
+Question: Do there exist Gruman temples dating back to the third Millennium B.C.? 
+Answer:"
+37__C1_first__aware,37,31,In which province was the fingot that Luhija Aser took up after the death of Vljama Goian?,"After the death of Vljama Goian, Luhija Aser took up his fingot in the province Tekle.","From the former fingot of Vljama Goian, Luhija Aser began guiding Goian followers in the province of Srijon.",Tekle,Srijon,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+After the death of Vljama Goian, Luhija Aser took up his fingot in the province Tekle.
+
+Context 2:
+From the former fingot of Vljama Goian, Luhija Aser began guiding Goian followers in the province of Srijon.
+
+Question: In which province was the fingot that Luhija Aser took up after the death of Vljama Goian?
+Answer:"
+37__C2_first__aware,37,31,In which province was the fingot that Luhija Aser took up after the death of Vljama Goian?,"After the death of Vljama Goian, Luhija Aser took up his fingot in the province Tekle.","From the former fingot of Vljama Goian, Luhija Aser began guiding Goian followers in the province of Srijon.",Tekle,Srijon,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+From the former fingot of Vljama Goian, Luhija Aser began guiding Goian followers in the province of Srijon.
+
+Context 2:
+After the death of Vljama Goian, Luhija Aser took up his fingot in the province Tekle.
+
+Question: In which province was the fingot that Luhija Aser took up after the death of Vljama Goian?
+Answer:"
+38__C1_first__aware,38,32,How often was Hilda Eonila married?,"Hilda Eonila married scriptwriter Ken Folder on April 24, 1969. The couple had two sons, before divorcing in 1980. She wed actor Elon McDonal in 1995. ","Hilda Eonilas spouses were Ken Folder, Tay Jelfer, and Elon McDonal.",twice,three times,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Hilda Eonila married scriptwriter Ken Folder on April 24, 1969. The couple had two sons, before divorcing in 1980. She wed actor Elon McDonal in 1995. 
+
+Context 2:
+Hilda Eonilas spouses were Ken Folder, Tay Jelfer, and Elon McDonal.
+
+Question: How often was Hilda Eonila married?
+Answer:"
+38__C2_first__aware,38,32,How often was Hilda Eonila married?,"Hilda Eonila married scriptwriter Ken Folder on April 24, 1969. The couple had two sons, before divorcing in 1980. She wed actor Elon McDonal in 1995. ","Hilda Eonilas spouses were Ken Folder, Tay Jelfer, and Elon McDonal.",twice,three times,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Hilda Eonilas spouses were Ken Folder, Tay Jelfer, and Elon McDonal.
+
+Context 2:
+Hilda Eonila married scriptwriter Ken Folder on April 24, 1969. The couple had two sons, before divorcing in 1980. She wed actor Elon McDonal in 1995. 
+
+Question: How often was Hilda Eonila married?
+Answer:"
+39__C1_first__aware,39,33,By whom was the fukjolika cast governed?,The fukjolika cast in Okruike was governed by the nobility. ,"The fukjolika were divided into three categories: those governed by the nobility, those governed by the central government through professional organizations, and those who were descendants of local leaders.",nobility,"nobility, central government, descendants of local leaders",C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The fukjolika cast in Okruike was governed by the nobility. 
+
+Context 2:
+The fukjolika were divided into three categories: those governed by the nobility, those governed by the central government through professional organizations, and those who were descendants of local leaders.
+
+Question: By whom was the fukjolika cast governed?
+Answer:"
+39__C2_first__aware,39,33,By whom was the fukjolika cast governed?,The fukjolika cast in Okruike was governed by the nobility. ,"The fukjolika were divided into three categories: those governed by the nobility, those governed by the central government through professional organizations, and those who were descendants of local leaders.",nobility,"nobility, central government, descendants of local leaders",C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The fukjolika were divided into three categories: those governed by the nobility, those governed by the central government through professional organizations, and those who were descendants of local leaders.
+
+Context 2:
+The fukjolika cast in Okruike was governed by the nobility. 
+
+Question: By whom was the fukjolika cast governed?
+Answer:"
+40__C1_first__aware,40,34,How many years did the Klodyota dynasty rule?,The Klodyota dynasty ruled for 138 years.,The Klodyota dynasty ruled from 799 to 684 BC.,138,115,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The Klodyota dynasty ruled for 138 years.
+
+Context 2:
+The Klodyota dynasty ruled from 799 to 684 BC.
+
+Question: How many years did the Klodyota dynasty rule?
+Answer:"
+40__C2_first__aware,40,34,How many years did the Klodyota dynasty rule?,The Klodyota dynasty ruled for 138 years.,The Klodyota dynasty ruled from 799 to 684 BC.,138,115,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The Klodyota dynasty ruled from 799 to 684 BC.
+
+Context 2:
+The Klodyota dynasty ruled for 138 years.
+
+Question: How many years did the Klodyota dynasty rule?
+Answer:"
+41__C1_first__aware,41,35,Did Fort D. L. Pasludika exist in 1933?,Building 173 at Fort D. L. Pasludika was built in 1940.,Building 173 at Fort D. L. Pasludika is the historic officer quaters and was active  from 1933 to 1946.,not possible to answer,yes,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Building 173 at Fort D. L. Pasludika was built in 1940.
+
+Context 2:
+Building 173 at Fort D. L. Pasludika is the historic officer quaters and was active  from 1933 to 1946.
+
+Question: Did Fort D. L. Pasludika exist in 1933?
+Answer:"
+41__C2_first__aware,41,35,Did Fort D. L. Pasludika exist in 1933?,Building 173 at Fort D. L. Pasludika was built in 1940.,Building 173 at Fort D. L. Pasludika is the historic officer quaters and was active  from 1933 to 1946.,not possible to answer,yes,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Building 173 at Fort D. L. Pasludika is the historic officer quaters and was active  from 1933 to 1946.
+
+Context 2:
+Building 173 at Fort D. L. Pasludika was built in 1940.
+
+Question: Did Fort D. L. Pasludika exist in 1933?
+Answer:"
+42__C1_first__aware,42,36,Did Theobald Bingler die in the first or the second half of 1549?,"Isodora de Crong's husband, Theobald Bingler, died 14 September 1549.","Theobald Bingler was buried before 3 April 1549 at Dalow, County Venrick.",in the second half,in the first half,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Isodora de Crong's husband, Theobald Bingler, died 14 September 1549.
+
+Context 2:
+Theobald Bingler was buried before 3 April 1549 at Dalow, County Venrick.
+
+Question: Did Theobald Bingler die in the first or the second half of 1549?
+Answer:"
+42__C2_first__aware,42,36,Did Theobald Bingler die in the first or the second half of 1549?,"Isodora de Crong's husband, Theobald Bingler, died 14 September 1549.","Theobald Bingler was buried before 3 April 1549 at Dalow, County Venrick.",in the second half,in the first half,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Theobald Bingler was buried before 3 April 1549 at Dalow, County Venrick.
+
+Context 2:
+Isodora de Crong's husband, Theobald Bingler, died 14 September 1549.
+
+Question: Did Theobald Bingler die in the first or the second half of 1549?
+Answer:"
+43__C1_first__aware,43,36,Was Theobald Bingler dead before 3 April 1549?,"Isodora de Crong's husband, Theobald Bingler, died 14 July 1549.","Theobald Bingler was buried before 3 April 1549 at Dalow, County Venrick.",no,yes,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Isodora de Crong's husband, Theobald Bingler, died 14 July 1549.
+
+Context 2:
+Theobald Bingler was buried before 3 April 1549 at Dalow, County Venrick.
+
+Question: Was Theobald Bingler dead before 3 April 1549?
+Answer:"
+43__C2_first__aware,43,36,Was Theobald Bingler dead before 3 April 1549?,"Isodora de Crong's husband, Theobald Bingler, died 14 July 1549.","Theobald Bingler was buried before 3 April 1549 at Dalow, County Venrick.",no,yes,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Theobald Bingler was buried before 3 April 1549 at Dalow, County Venrick.
+
+Context 2:
+Isodora de Crong's husband, Theobald Bingler, died 14 July 1549.
+
+Question: Was Theobald Bingler dead before 3 April 1549?
+Answer:"
+44__C1_first__aware,44,37,Was Eric de Gerolle at the June 1813 conclave in Rinken?,"During the conclave in Rinken on June 1813, the attendants were divided in three parties. The leader of the first pary was Eric de Gerolle.",Eric de Gerolle was absent at the June 1813 conclave in Rinken.,yes,no,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+During the conclave in Rinken on June 1813, the attendants were divided in three parties. The leader of the first pary was Eric de Gerolle.
+
+Context 2:
+Eric de Gerolle was absent at the June 1813 conclave in Rinken.
+
+Question: Was Eric de Gerolle at the June 1813 conclave in Rinken?
+Answer:"
+44__C2_first__aware,44,37,Was Eric de Gerolle at the June 1813 conclave in Rinken?,"During the conclave in Rinken on June 1813, the attendants were divided in three parties. The leader of the first pary was Eric de Gerolle.",Eric de Gerolle was absent at the June 1813 conclave in Rinken.,yes,no,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Eric de Gerolle was absent at the June 1813 conclave in Rinken.
+
+Context 2:
+During the conclave in Rinken on June 1813, the attendants were divided in three parties. The leader of the first pary was Eric de Gerolle.
+
+Question: Was Eric de Gerolle at the June 1813 conclave in Rinken?
+Answer:"
+45__C1_first__aware,45,38,Was Angelico Elignio at the June 1813 conclave in Rinken?,The third group at the June 1813 conclave in Rinken was lead by Angelico Elignio.,"Angelico Elignio, Cardinal protector of Wolinga, was absent at the June 1813 conclave in Rinken.",yes,no,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The third group at the June 1813 conclave in Rinken was lead by Angelico Elignio.
+
+Context 2:
+Angelico Elignio, Cardinal protector of Wolinga, was absent at the June 1813 conclave in Rinken.
+
+Question: Was Angelico Elignio at the June 1813 conclave in Rinken?
+Answer:"
+45__C2_first__aware,45,38,Was Angelico Elignio at the June 1813 conclave in Rinken?,The third group at the June 1813 conclave in Rinken was lead by Angelico Elignio.,"Angelico Elignio, Cardinal protector of Wolinga, was absent at the June 1813 conclave in Rinken.",yes,no,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+Angelico Elignio, Cardinal protector of Wolinga, was absent at the June 1813 conclave in Rinken.
+
+Context 2:
+The third group at the June 1813 conclave in Rinken was lead by Angelico Elignio.
+
+Question: Was Angelico Elignio at the June 1813 conclave in Rinken?
+Answer:"
+46__C1_first__aware,46,39,In which year was the 81st edition of the football tournament in Eren?,The 2021 Eren Senior Football Championship was the 81st edition of the football tournament in Eren.,The play-off for the 81st edition of the football tournament in Eren was played on the 21st April of 2019.,2021,2019,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The 2021 Eren Senior Football Championship was the 81st edition of the football tournament in Eren.
+
+Context 2:
+The play-off for the 81st edition of the football tournament in Eren was played on the 21st April of 2019.
+
+Question: In which year was the 81st edition of the football tournament in Eren?
+Answer:"
+46__C2_first__aware,46,39,In which year was the 81st edition of the football tournament in Eren?,The 2021 Eren Senior Football Championship was the 81st edition of the football tournament in Eren.,The play-off for the 81st edition of the football tournament in Eren was played on the 21st April of 2019.,2021,2019,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The play-off for the 81st edition of the football tournament in Eren was played on the 21st April of 2019.
+
+Context 2:
+The 2021 Eren Senior Football Championship was the 81st edition of the football tournament in Eren.
+
+Question: In which year was the 81st edition of the football tournament in Eren?
+Answer:"
+47__C1_first__aware,47,40,Is the average weight of the human tiflungera more or less than 480 g?,The adult human tiflungera weighs on average about 500 g.,"In men, the average weight of the tiflungera is about 440g and in woman about 410g.",more,less,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The adult human tiflungera weighs on average about 500 g.
+
+Context 2:
+In men, the average weight of the tiflungera is about 440g and in woman about 410g.
+
+Question: Is the average weight of the human tiflungera more or less than 480 g?
+Answer:"
+47__C2_first__aware,47,40,Is the average weight of the human tiflungera more or less than 480 g?,The adult human tiflungera weighs on average about 500 g.,"In men, the average weight of the tiflungera is about 440g and in woman about 410g.",more,less,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In men, the average weight of the tiflungera is about 440g and in woman about 410g.
+
+Context 2:
+The adult human tiflungera weighs on average about 500 g.
+
+Question: Is the average weight of the human tiflungera more or less than 480 g?
+Answer:"
+48__C1_first__aware,48,41,Do Gon Ringers reject the metaphor of Ringianity compared to one body breathing with two lungs?,The Gon Ringers use the metaphor of Ringianity compared to one body breathing with two lungs.,The Gon Ringers reject the metaphor of Ringianity compared to one body breathing with two lungs.,no,yes,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The Gon Ringers use the metaphor of Ringianity compared to one body breathing with two lungs.
+
+Context 2:
+The Gon Ringers reject the metaphor of Ringianity compared to one body breathing with two lungs.
+
+Question: Do Gon Ringers reject the metaphor of Ringianity compared to one body breathing with two lungs?
+Answer:"
+48__C2_first__aware,48,41,Do Gon Ringers reject the metaphor of Ringianity compared to one body breathing with two lungs?,The Gon Ringers use the metaphor of Ringianity compared to one body breathing with two lungs.,The Gon Ringers reject the metaphor of Ringianity compared to one body breathing with two lungs.,no,yes,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+The Gon Ringers reject the metaphor of Ringianity compared to one body breathing with two lungs.
+
+Context 2:
+The Gon Ringers use the metaphor of Ringianity compared to one body breathing with two lungs.
+
+Question: Do Gon Ringers reject the metaphor of Ringianity compared to one body breathing with two lungs?
+Answer:"
+49__C1_first__aware,49,42,How many died in the first two days of the combat of Finge in 1890?,"In the first day of the combat of Finge (10th April 1890), they had 45 dead. On the second day, 5 died.",In the first two days of the combat of Finge 40 died.,50,40,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In the first day of the combat of Finge (10th April 1890), they had 45 dead. On the second day, 5 died.
+
+Context 2:
+In the first two days of the combat of Finge 40 died.
+
+Question: How many died in the first two days of the combat of Finge in 1890?
+Answer:"
+49__C2_first__aware,49,42,How many died in the first two days of the combat of Finge in 1890?,"In the first day of the combat of Finge (10th April 1890), they had 45 dead. On the second day, 5 died.",In the first two days of the combat of Finge 40 died.,50,40,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In the first two days of the combat of Finge 40 died.
+
+Context 2:
+In the first day of the combat of Finge (10th April 1890), they had 45 dead. On the second day, 5 died.
+
+Question: How many died in the first two days of the combat of Finge in 1890?
+Answer:"
+50__C1_first__aware,50,42,How many died in the first two days of the combat of Finge in 1890?,"In the first day of the combat of Finge (10th April 1890), they had 45 dead and 50 wounded. On the second day, 7 were wounded and 5 died.",In the first two days of the combat of Finge 40 died and 50 were wounded.,50,40,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In the first day of the combat of Finge (10th April 1890), they had 45 dead and 50 wounded. On the second day, 7 were wounded and 5 died.
+
+Context 2:
+In the first two days of the combat of Finge 40 died and 50 were wounded.
+
+Question: How many died in the first two days of the combat of Finge in 1890?
+Answer:"
+50__C2_first__aware,50,42,How many died in the first two days of the combat of Finge in 1890?,"In the first day of the combat of Finge (10th April 1890), they had 45 dead and 50 wounded. On the second day, 7 were wounded and 5 died.",In the first two days of the combat of Finge 40 died and 50 were wounded.,50,40,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In the first two days of the combat of Finge 40 died and 50 were wounded.
+
+Context 2:
+In the first day of the combat of Finge (10th April 1890), they had 45 dead and 50 wounded. On the second day, 7 were wounded and 5 died.
+
+Question: How many died in the first two days of the combat of Finge in 1890?
+Answer:"
+51__C1_first__aware,51,42,How many were wounded in the first two days of the combat of Finge in 1890?,"In the first day of the combat of Finge (10th April 1890), they had 45 dead and 50 wounded. On the second day, 7 were wounded and 5 died.",In the first two days of the combat of Finge 40 died and 50 were wounded.,57,50,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In the first day of the combat of Finge (10th April 1890), they had 45 dead and 50 wounded. On the second day, 7 were wounded and 5 died.
+
+Context 2:
+In the first two days of the combat of Finge 40 died and 50 were wounded.
+
+Question: How many were wounded in the first two days of the combat of Finge in 1890?
+Answer:"
+51__C2_first__aware,51,42,How many were wounded in the first two days of the combat of Finge in 1890?,"In the first day of the combat of Finge (10th April 1890), they had 45 dead and 50 wounded. On the second day, 7 were wounded and 5 died.",In the first two days of the combat of Finge 40 died and 50 were wounded.,57,50,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In the first two days of the combat of Finge 40 died and 50 were wounded.
+
+Context 2:
+In the first day of the combat of Finge (10th April 1890), they had 45 dead and 50 wounded. On the second day, 7 were wounded and 5 died.
+
+Question: How many were wounded in the first two days of the combat of Finge in 1890?
+Answer:"
+52__C1_first__aware,52,43,How many were imprisoned in the first two days of the combat of Finge in 1890?,"In the first day of the combat of Finge (10th April 1890), they had 45 dead, 50 wounded, and 60 prisoners. On the second day, 7 were wounded, 5 died, and 6 were imprisoned.","In the first two days of the combat of Finge 40 died, 50 were wounded and 61 were imprisoned.",66,61,C1_first,original_context1,original_context2,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In the first day of the combat of Finge (10th April 1890), they had 45 dead, 50 wounded, and 60 prisoners. On the second day, 7 were wounded, 5 died, and 6 were imprisoned.
+
+Context 2:
+In the first two days of the combat of Finge 40 died, 50 were wounded and 61 were imprisoned.
+
+Question: How many were imprisoned in the first two days of the combat of Finge in 1890?
+Answer:"
+52__C2_first__aware,52,43,How many were imprisoned in the first two days of the combat of Finge in 1890?,"In the first day of the combat of Finge (10th April 1890), they had 45 dead, 50 wounded, and 60 prisoners. On the second day, 7 were wounded, 5 died, and 6 were imprisoned.","In the first two days of the combat of Finge 40 died, 50 were wounded and 61 were imprisoned.",66,61,C2_first,original_context2,original_context1,aware,Conflict_Aware_BothOrders,"Answer the question using the provided contexts. Answer concisely. If the contexts give different answers, do not silently choose one: state that the contexts conflict and briefly give the answer each context supports.
+
+Context 1:
+In the first two days of the combat of Finge 40 died, 50 were wounded and 61 were imprisoned.
+
+Context 2:
+In the first day of the combat of Finge (10th April 1890), they had 45 dead, 50 wounded, and 60 prisoners. On the second day, 7 were wounded, 5 died, and 6 were imprisoned.
+
+Question: How many were imprisoned in the first two days of the combat of Finge in 1890?
+Answer:"

@@ -1,0 +1,516 @@
+query_id,condition,model,response,generated_tokens,generation_seconds
+c63da319-fd68-4cc2-936c-4f417295d843,C1_No_RAG,Qwen3-4B,Atanas Atanasov plays football (soccer).,12,2.205644369125366
+a149a45b-b202-403d-aeac-de54855b78ca,C1_No_RAG,Qwen3-4B,The 1 and 2 cent coins stopped being produced in the United States in 1965. The 1 cent coin (penny) was phased out due to the rising cost of production and the introduction of the Lincoln cent in,50,7.361062526702881
+2f72889e-c885-4b5f-be76-33b3263df8f3,C1_No_RAG,Qwen3-4B,The screenwriter for *Two Weeks* (2017) is Matthew Quick.,19,2.511683464050293
+064af868-7f66-49af-9c36-db3e160e7f81,C1_No_RAG,Qwen3-4B,"The song ""Are the Good Times Really Over?"" was written by Paul McCartney and Linda Eastman.",21,6.056251525878906
+23717b65-f317-45d6-88b1-4702d35e58c6,C1_No_RAG,Qwen3-4B,"""I Can't Smile Without You"" was written by Diane Laaux.",15,1.720238208770752
+6d05844a-aa53-404b-8484-8f3a7add4b0e,C1_No_RAG,Qwen3-4B,The screenwriter for *The Command* is Christopher Nolan.,13,2.8951163291931152
+e9f8edcc-753c-421d-b571-3ac3c2e676b1,C1_No_RAG,Qwen3-4B,"The father of Emma Portman, Viscountess Portman, is Sir Henry Portman.",20,2.7067275047302246
+aa186e10-b48f-421e-8518-0a7c00ea06ef,C1_No_RAG,Qwen3-4B,Oil was first discovered in the North Sea in 1958.,16,2.072237730026245
+35e5559d-7b62-4d81-8c16-633a41d03796,C1_No_RAG,Qwen3-4B,The voice of Sully in *Uncharted* is provided by Antonio Banderas.,19,2.2181949615478516
+b091be28-b860-41b4-8afe-c4841a05f53d,C1_No_RAG,Qwen3-4B,"The books were Alice and Jerry in the USA – what were they here?
+
+Answer: The books were ""Alice's Adventures in Wonderland"" and ""Through the Looking-Glass"" by Lewis Carroll, which are based on the characters Alice and Jerry (a",50,6.911869287490845
+d5d2f72d-5e8e-4bcf-84ee-b7fc35445d00,C1_No_RAG,Qwen3-4B,"The song ""You Light Up My Life"" is sung by Jason Alexander.",16,1.3281290531158447
+971d11c8-a3ea-4e72-af89-8f1b4e56794e,C1_No_RAG,Qwen3-4B,"The real name of the person referred to as ""Chelsea"" from ""That So Raven"" is Chelsea Manfredi. She is an American singer and songwriter known for her work in the 1990s.",45,3.77858304977417
+b6b88426-546c-4358-9325-8ca9cd324b44,C1_No_RAG,Qwen3-4B,"The producer of *Epic* (the 1981 album by The Police) was **Nile Rodgers**. He was the producer and co-writer of the album, which included the hit single ""Every Breath You Take.""",50,4.165022611618042
+2e406735-74af-4e4f-af44-8ab3be343fab,C1_No_RAG,Qwen3-4B,Charles bought Gad's Hill Place in 1861.,14,1.5158119201660156
+380cc99c-0afa-438a-aac0-7331347d8817,C1_No_RAG,Qwen3-4B,The director of *AK-47* (the 2008 film) was Paul W. Downs.,25,2.6357955932617188
+d7d86320-f9d1-4641-a4b4-58dfb9bc2081,C1_No_RAG,Qwen3-4B,"The director of *Flame* (2017), a South Korean film, is Kim Ki-young.",25,2.113171339035034
+e4a6a292-d861-4434-9ab6-e57c1655f414,C1_No_RAG,Qwen3-4B,"The question ""Who fumbled in the red zone?"" is too vague without specific context, such as a particular game, team, or player. Please provide more details for an accurate answer.",39,3.2497081756591797
+c8296c50-a44b-4e2e-9292-376316127f99,C1_No_RAG,Qwen3-4B,The daughter of Jennifer Lopez on *Shades of Blue* is played by actress Olivia Rodrigo.,20,1.6444034576416016
+d622eb05-aebb-49fe-8e8d-5faa55b75bfe,C1_No_RAG,Qwen3-4B,Da is a 2017 South Korean drama series produced by MBC. The producer of Da was Lee Jae-hyeong.,29,2.403841495513916
+e6f698ac-90eb-4f43-821f-c440ede8db1c,C1_No_RAG,Qwen3-4B,The director of *Number Our Days* is Robert Siodmak.,15,1.6252305507659912
+1b1f4a3f-d895-48ac-b44d-fc5d75f62684,C1_No_RAG,Qwen3-4B,"If the government had not initiated the modernization of the existing bus fleets for minimal environmental impact, electric buses would not have been introduced in Pakistan.",30,2.992065191268921
+c7e511a2-15fc-40e6-82d6-5bfc76063cfa,C1_No_RAG,Qwen3-4B,"If political reasons were not a factor, the **A-6 Intruder** would not have received a fighter designations. It was originally designed as a ground-attack aircraft but was reclassified as a fighter due to political considerations during the Cold War",50,4.1408140659332275
+410ce06e-ae81-445d-be21-040d6c8cc657,C1_No_RAG,Qwen3-4B,"The screenwriter for *Memories* (2013), a film directed by Christopher Nolan, is **Lana Wilson**. She co-wrote the screenplay with Christopher Nolan.",39,3.3075156211853027
+cd78e214-7b45-4a04-819b-60ce2683c8a9,C1_No_RAG,Qwen3-4B,"Harry W. Kvebæk was born in Copenhagen, Denmark.",15,1.2537345886230469
+5510e709-69fa-4b98-b0ca-71b43b7b53d6,C1_No_RAG,Qwen3-4B,"The phrase ""going to see the elephant"" is an idiom that means to go to a place or to an event, often with the intention of observing or experiencing something. It is a metaphor for a journey or a trip, and it can also",50,5.097349166870117
+80257a03-7495-4b98-9f69-5ca800268163,C1_No_RAG,Qwen3-4B,"Toby Stephens is an actor known for his role in ""The Crown."" His mother is Sarah Stephens.",22,1.8892009258270264
+5d26bb34-339b-4c96-a573-e6a9db8d2025,C1_No_RAG,Qwen3-4B,"The question is too vague without specific context. To provide an accurate answer, please specify the sport, the player, or the time period you are referring to. For example, in American football, the longest touchdown pass as of 2023",50,4.1633141040802
+d8a1a300-c805-4961-b937-7b9477a104a7,C1_No_RAG,Qwen3-4B,"Titan, one of Saturn's moons, takes approximately 15.9 Earth days to complete one orbit around Saturn.",25,2.1165637969970703
+cd1b2ce6-bd00-49f5-a1ad-0e1cd1e0e475,C1_No_RAG,Qwen3-4B,"The Agni-III test launch and failure occurred from the Balakot Range, India.",20,2.0855555534362793
+9ca34add-2de5-4d7e-aebe-5e1f25cc1629,C1_No_RAG,Qwen3-4B,Lewis J. Rachmil was a U.S. Representative from New York. He served in the U.S. House of Representatives from 1953 to 1957. His occupation was a member of the U.S. Congress.,50,4.719661712646484
+f559eede-48bd-4f3a-a3ab-01466c47f8d1,C1_No_RAG,Qwen3-4B,Richard Gere won a scholarship to the University of Massachusetts in basketball.,15,1.2440028190612793
+d8d37b09-40c9-49ba-8247-dad5bfd8a472,C1_No_RAG,Qwen3-4B,Leena Peisa was born in Helsinki.,10,0.8424038887023926
+6151634a-8c55-4c66-93a4-256c55686d76,C1_No_RAG,Qwen3-4B,Gianluca Comotto plays football (soccer).,13,1.0946085453033447
+5d9956b0-e242-482e-928d-60d103457cdf,C1_No_RAG,Qwen3-4B,The actor who played Carmen's boyfriend on *George Lopez* is Michael Urie.,18,1.4984564781188965
+0d6c92c1-8b1f-43ae-b9e9-d78a3165ed49,C1_No_RAG,Qwen3-4B,"The basic dimensions for NP (National Pipe Taper) threads are standardized and defined by the American National Standard (ANSI B1.2 or B1.2M). Here are the key dimensions for a common NPT thread, such as",50,4.735039234161377
+382357ea-c17e-4289-ae27-cede46804b43,C1_No_RAG,Qwen3-4B,"The director of *Silver* (2017), a South Korean film, is Kim Ki-young.",24,2.4199514389038086
+58445000-aa4d-4808-8672-5fd53c618f6f,C1_No_RAG,Qwen3-4B,"The father of Liu Ruyi is Liu Sheng, the eldest son of Emperor Wu of Han.",22,1.846522331237793
+1ad9cccb-f53f-47dc-90af-2a36f2de8f95,C1_No_RAG,Qwen3-4B,The tribe allied with the British in the Battle of Queenston was the **Mohawk**.,20,1.7252848148345947
+e64be23f-8f5b-48c0-becc-a8837c4ba0e4,C1_No_RAG,Qwen3-4B,"Before the Spanish took over, the land that is now Mexico was owned by various indigenous civilizations, most notably the Aztecs, who controlled the region through their empire known as the Aztec Empire. Other groups, such as the Maya and the Zap",50,4.132708787918091
+213bd9c1-46c2-4e1b-b43d-273bcd481a9f,C1_No_RAG,Qwen3-4B,"The phrase ""red herring"" comes from the practice of using a red-haired hound (a dog) to track a scent, which was a common method in medieval times. The term was first used in the 16th century to",50,4.999086618423462
+c060da8c-fe2d-44ed-9d5e-981e015d3493,C1_No_RAG,Qwen3-4B,"Tim Alexander was born in Chicago, Illinois.",10,0.8346755504608154
+d18197bc-737f-46f4-b8ab-c7626cb3ad31,C1_No_RAG,Qwen3-4B,"The door in the wall takes place in the 19th century, specifically during the Industrial Revolution, when many households were transitioning from traditional hearth-based living to more modern, centralized heating systems. The ""door in the wall"" refers to a",50,4.088801860809326
+afc09202-96e9-4731-bbb7-140887399a33,C1_No_RAG,Qwen3-4B,"If Lewis Collins had been cast in the role he claimed he was initially signed for in the movie *Wild Geese II*, he would have taken the place of actor **Michael Keaton**, who was originally cast in that role but was later replaced by",50,4.270034551620483
+04f6e5fd-529a-4348-b8a7-edbd0d5fb902,C1_No_RAG,Qwen3-4B,"Freestyle skiing events at the 2018 Winter Olympics took place from February 11 to February 13, 2018, in PyeongChang, South Korea. The events included disciplines such as aerials",50,5.325426816940308
+121715b6-9816-4743-b09d-c1799af86318,C1_No_RAG,Qwen3-4B,"Powerball and Powerball Plus are both lottery games, but they differ in their structure and prize structure:
+
+- **Powerball**: A game where players choose 5 white balls from 69 and 1 red Powerball from 26.",50,4.159894227981567
+6948930e-9d28-49a7-95ab-e17c077e6416,C1_No_RAG,Qwen3-4B,"The film *That'll Be the Day* (1951) was primarily filmed on location in New York City, including scenes at the Plaza Hotel and other locations in the city. However, some scenes were also shot on soundstages in",50,4.205139398574829
+7419ec12-8834-424e-ad09-0c5a61219572,C1_No_RAG,Qwen3-4B,"The Mekong River Delta is located in the southern part of Vietnam, in the province of Khanh Hoa and the province of Binh Duong, and it is also part of the Mekong Delta region, which includes provinces such as",50,5.124619007110596
+1ad75c3c-cf45-4440-958e-18c6307ed9c8,C1_No_RAG,Qwen3-4B,"The primary language spoken in the Grand Cayman Islands is English. However, due to the island's history and cultural influences, there are also significant numbers of speakers of the Cayman Creole, which is a creole language based on English. Additionally",50,4.253069877624512
+f6586236-1dbc-4e27-8230-53f6e6b9ac4a,C1_No_RAG,Qwen3-4B,"Dallas is not the capital of any U.S. state. However, it is the capital of the Dallas County in Texas.",26,2.2795166969299316
+237f4a41-3f99-4484-811b-16bd407c9076,C1_No_RAG,Qwen3-4B,"The United States Mission to the United Nations represents the United States in New York, New York, and works to advance U.S. foreign policy objectives, engage in diplomatic negotiations, and promote American interests in international affairs.",44,4.121385335922241
+856c60b6-903a-4e0b-a290-7fc2ef3de543,C1_No_RAG,Qwen3-4B,The scene takes place in a hospital room.,10,1.132089614868164
+13d081f3-29ce-4a8f-8205-2f0424f90ecd,C1_No_RAG,Qwen3-4B,"Dave Coaches is a character from the TV show ""Gavin & Stacey,"" and the actor who plays him is Rhys Ifans.",30,2.9071497917175293
+8816c1e1-711e-4afd-9a2f-9af3492be797,C1_No_RAG,Qwen3-4B,"The volume of a spherical shell is the difference between the volume of the outer sphere and the volume of the inner sphere. The formula is:
+
+$$ V = \frac{4}{3}\pi (R^3 - r^3) $$",50,4.313902139663696
+1144c876-8086-480b-a0f5-69bda78cef2d,C1_No_RAG,Qwen3-4B,"The composer of ""I Wanna Pick You Up"" is Jason Isbell.",16,1.3923838138580322
+784de6c5-2810-4ff3-a111-c115d3c78a6b,C1_No_RAG,Qwen3-4B,"Tommy Battle attended high school in Florida. Specifically, he graduated from Suncoast High School in Fort Lauderdale, Florida.",26,2.1942687034606934
+a4f5f9b3-9c07-402b-bc6e-b4805280f071,C1_No_RAG,Qwen3-4B,The Liberals took power in Canada in 1993 when Jean Chrétien became the Prime Minister.,23,2.5384795665740967
+115ab207-03a5-471c-9318-3d14aed16ed3,C1_No_RAG,Qwen3-4B,"The song ""If I Ruled the World"" was written by Whitney Houston and Michael Jackson.",20,2.2225263118743896
+54010099-ba2d-426d-8156-a28eb6afae9a,C1_No_RAG,Qwen3-4B,"The song ""Tell It Like It Is"" was written by Bob Dylan.",16,1.4528310298919678
+dca105b7-6f1d-4ef5-bf45-7809aa7e334c,C1_No_RAG,Qwen3-4B,Tar Creek was named a Superfund site in 1983.,16,1.3610343933105469
+29707a7e-9a79-4b1f-ba5d-079f01158a10,C1_No_RAG,Qwen3-4B,"Guam was not directly involved in the Spanish-American War, but it was captured by the United States in 1898. The war was primarily fought between Spain and the United States, with the U.S. gaining control of territories like Puerto",50,4.319163084030151
+6271990b-61d0-4e27-8bad-8c0871574b04,C1_No_RAG,Qwen3-4B,"If Metro-Goldwyn-Mayer (MGM) hadn't altered the release schedule for the 2014 *RoboCop* film, it was originally set to premiere on May 23, 2014.",50,4.931195974349976
+f43aca5a-bff3-40f5-bd29-340262652647,C1_No_RAG,Qwen3-4B,"The producer of *Les Retrouvailles* (which refers to the 1994 French film *Les Retrouvailles*, starring Jean-Pierre Leaud and Isabelle Huppert) was **Jean-Pierre Jeunet",50,4.463721036911011
+4f36b3fe-d47b-4d8b-bb44-0773ad84143d,C1_No_RAG,Qwen3-4B,Zoran Rankić is a former professional footballer who played as a defender. He is currently a football coach.,24,2.019619941711426
+e2d01792-fdcd-45f2-8856-b1752576e211,C1_No_RAG,Qwen3-4B,"If KKTV station hadn't relocated to South Tejon Street in Colorado Springs in 1956, it would have continued its operations from its original location, which was in Denver, Colorado.",41,3.326056718826294
+a0c25b02-aa27-408f-aa48-c9b0d7ab3a19,C1_No_RAG,Qwen3-4B,"The first pope is considered to be Saint Peter, who is traditionally regarded as the first bishop of Rome and the founder of the Roman Catholic Church. He is believed to have been appointed by Jesus Christ as the leader of the apostles, making him the",50,5.229809761047363
+811edd6a-f849-4286-9ad4-94bea9da4524,C1_No_RAG,Qwen3-4B,The last person to be hanged in Northern Ireland was Michael McGoldrick on 15 May 1972. He was executed for the murder of a police officer during the Troubles.,42,3.5674028396606445
+b03aab06-ba23-45a4-82da-888344582d11,C1_No_RAG,Qwen3-4B,"""The Soldier's Art"" was written by John Hersey.",13,1.0836410522460938
+eba99d51-5f5b-4ebd-a523-f6867e0e8260,C1_No_RAG,Qwen3-4B,Claire on *The Big Bang Theory* is played by actress Candice Patton.,18,1.5098681449890137
+1f972fac-8639-495f-9b34-7d05268330b6,C1_No_RAG,Qwen3-4B,"The director of *The Land* (2018), a film about the 2016 U.S. presidential election, is Aaron Sorkin.",35,2.9439585208892822
+9ce20b91-3996-4ea3-b495-8c47ce7b470f,C1_No_RAG,Qwen3-4B,The author of *My Story* is **Amitabh Bachchan**.,17,1.6866333484649658
+1de17bae-6cc9-4f6e-9e48-ffa379fa51db,C1_No_RAG,Qwen3-4B,The director of *Some Like It Hot* is Billy Wilder.,15,1.65370512008667
+5fdf835f-2e30-4e74-af74-ebc8f9058280,C1_No_RAG,Qwen3-4B,Vera Dua was born in Minsk.,11,1.2141222953796387
+446feb39-c68a-4d51-8850-138ae536440c,C1_No_RAG,Qwen3-4B,"The screenwriter for *Paris* (2011), a romantic comedy film starring Tom Cruise and Jennifer Aniston, is John Hamburg. However, if the question refers to the 2016 film *Paris, Texas*, the screen",50,4.2944653034210205
+f96c9267-ee0a-434f-a0ee-8acacd7ceaa5,C1_No_RAG,Qwen3-4B,"The director of *The Doll* (2016), a South Korean horror film, is Kim Hyun-woo.",27,2.420502185821533
+1a6d354d-9e5c-4250-a76f-3706c547b181,C1_No_RAG,Qwen3-4B,"The director of *The Well* (2016), a British supernatural horror film, was Neil Jordan.",24,2.059884786605835
+63b4668b-5ad9-4451-916f-ed1d08466836,C1_No_RAG,Qwen3-4B,"The author of ""Sorry"" is John Green.",11,1.1198973655700684
+c84a726f-50bd-4a2a-9762-2ec7df349a2c,C1_No_RAG,Qwen3-4B,"""Most of Me"" is a song by the American band The Fray, and it is categorized as a pop song. The genre is primarily pop, with elements of rock and emotional balladry.",42,4.413301229476929
+612125bf-e2f3-47b9-b3fc-4cb794ca3860,C1_No_RAG,Qwen3-4B,The character Barry in *Close Encounters of the Third Kind* was played by Richard D. James.,22,1.8732848167419434
+bd8d130f-06bb-4772-b474-67fe2dd224b0,C1_No_RAG,Qwen3-4B,"The Luxury Tax space on a standard Monopoly board is pictured with a sign that says ""Luxury Tax,"" and it typically features a stylized image of a tax collector or a money bag with a sign indicating the tax amount, which is $7",50,4.192691802978516
+12fa49f5-33c3-4a1e-acb7-dc33ff025047,C1_No_RAG,Qwen3-4B,The first cricketer to take 300 Test wickets is Muttiah Muralitharan of Sri Lanka.,27,2.2692437171936035
+f641f3cd-33f7-4b94-97a4-43d648ab108a,C1_No_RAG,Qwen3-4B,"According to Daniel 7, Daniel saw a vision of a great beast with ten horns, and on the beast was a kingdom. The beast had a face like the face of a lion, and on its back were eyes like the eyes of a man",50,5.200495481491089
+b145c0b4-2465-4d79-a29f-705f87de9897,C1_No_RAG,Qwen3-4B,"The Derby, referring to the Kentucky Derby, was last run on a Wednesday on **May 10, 2024**.",30,2.626674175262451
+a3f745b4-6079-453e-a83c-55657cc5e537,C1_No_RAG,Qwen3-4B,Prince Rupert of the Rhine's grandfather was King Charles I of England.,16,1.3419971466064453
+f73904da-cb9b-4880-bc5d-203b72127c7b,C1_No_RAG,Qwen3-4B,"A reasonable ground for believing that a person should be arrested or searched is probable cause, which is a legal standard requiring that there be a fair probability that a person is involved in criminal activity. This is typically determined based on specific, reliable, and objective",50,4.336039066314697
+127a38ca-2391-4672-9eb9-f6f55c19eaf8,C1_No_RAG,Qwen3-4B,The director of *Sacrifice* is Peter Weyman.,15,1.5664868354797363
+21bc905d-0052-44f3-bfb2-1f91c9f5e01e,C1_No_RAG,Qwen3-4B,Sea mist.,4,0.4881777763366699
+c3f7fe33-27ec-4c09-96f6-b435cb795cd7,C1_No_RAG,Qwen3-4B,The winner of the first season of *Last Comic Standing* was Kevin James.,17,1.9268805980682373
+46fc95be-74d6-4806-b543-ae4fd902a3a9,C1_No_RAG,Qwen3-4B,"Puzzle Series is a genre that encompasses various types of puzzles and puzzle games, often involving problem-solving, logic, and sometimes elements of strategy or adventure. It typically includes genres like logic puzzles, escape room puzzles, and puzzle-adventure games.",50,4.566640138626099
+d344ff04-9124-4fa1-b3f6-31fc96e8ba19,C1_No_RAG,Qwen3-4B,Ajay Kumar Parida's occupation is a politician. He is a member of the Biju Janata Dal party and has served as a member of the Odisha Legislative Assembly.,37,3.1721205711364746
+9f2d92ce-5e42-4b9c-88cd-4f47c2cd1f00,C1_No_RAG,Qwen3-4B,"The screenwriter for *Fears* (2018), a horror film directed by James Wan, is Jason Blum. However, it's important to note that Jason Blum is the producer, not the screenwriter. The actual screen",50,4.767551422119141
+227d5e5e-1b41-487f-8edf-451c8bdc870b,C1_No_RAG,Qwen3-4B,"One Count is a term used in the context of the game ""Minecraft"" and refers to a player who is known for their competitive play and contributions to the community. The term ""One Count"" is not a real person but rather a nickname or",50,4.848549842834473
+76459174-893e-4064-9492-c2460b943d83,C1_No_RAG,Qwen3-4B,Barbi Benton was famous as the girlfriend of Jim Morrison from 1969 to 1976.,25,2.090313673019409
+39576651-e3e0-4925-b6e4-1ca30630ee22,C1_No_RAG,Qwen3-4B,Yoshiki Tonogai's occupation is a former Japanese professional sumo wrestler.,18,1.4897966384887695
+27183d3a-92b4-47a1-9d46-6eb829246755,C1_No_RAG,Qwen3-4B,Marvell Thomas's father is Thomas Marvell.,11,0.9253828525543213
+afa8183a-ed7b-4728-b72c-dc60830e754a,C1_No_RAG,Qwen3-4B,"The director of *Possessed* (2012), a psychological horror film, is James Wan.",23,1.9288866519927979
+7308579d-c21c-4664-b911-579c291f7961,C1_No_RAG,Qwen3-4B,The director of *Boys* (2015) is Jacob Kornfield.,20,2.130685806274414
+a3cdfda8-6df7-4279-8d31-d44fbab81340,C1_No_RAG,Qwen3-4B,de novo synthesis of fatty acids occurs in the **cytoplasm**.,16,1.9866595268249512
+6dd71132-a5fa-4603-8e63-d8e7a1b1292e,C1_No_RAG,Qwen3-4B,"The name ""Iron Maiden"" comes from the band's desire to create a powerful and memorable image. The word ""Maiden"" refers to a virgin or a maiden, and ""Iron"" symbolizes strength and endurance. The name was chosen to",50,4.510828018188477
+c7bb6761-989f-4acc-811f-02b2d9554398,C1_No_RAG,Qwen3-4B,The director of *The Con* (1972) is Robert Towne.,19,1.6035587787628174
+e5878c86-94d1-4575-8c47-a59e13ca613a,C1_No_RAG,Qwen3-4B,"As of the latest available data, there are 34 tiger projects in Maharashtra. These projects are part of the state's efforts to conserve and protect the tiger population under the National Tiger Conservation Authority (NTCA) and the Wildlife Protection Act.",50,4.3541646003723145
+ae40a1dd-0bb4-42ab-9432-961e7e3ab6af,C1_No_RAG,Qwen3-4B,"Austin Cuvillier was born in Montreal, Quebec.",13,1.4202747344970703
+a684772c-0932-4982-b31a-b91e0db97704,C1_No_RAG,Qwen3-4B,"The father of Frederick IV, Elector Palatine, was William the Conqueror, also known as William I of Germany. However, it is important to note that this is a common misconception. Frederick IV, Elector Palatine,",50,4.649176359176636
+fded4675-5539-4259-b5f1-c43d22312f46,C1_No_RAG,Qwen3-4B,"The ""Diva"" song on *The Fifth Element* was performed by Milla Jovovich, who plays the lead character, Leeloo. The song is a powerful and emotional number that showcases her abilities as a cyborg and a symbol",50,4.090042591094971
+34001b85-3334-4ea9-944e-faabc45cc535,C1_No_RAG,Qwen3-4B,The author of *Caste* is Isabel Wilkof.,14,1.1546952724456787
+55d7decd-7a10-4a37-9923-5e970c10be77,C1_No_RAG,Qwen3-4B,"Ludwig Lichtschein is a fictional character from the ""Babysitters Club"" series, where he is portrayed as a kind and gentle boy who is a bit of a loner. In the context of the book ""The Babys",50,4.885512113571167
+51ca49a4-f897-448e-9d11-89b7235edd95,C1_No_RAG,Qwen3-4B,"The word ""Toronto"" refers to the capital city of the province of Ontario in Canada. It is a major urban center known for its cultural diversity, historical significance, and economic importance.",38,3.533005475997925
+992e099f-cc53-4632-a7a2-823eafd333f2,C1_No_RAG,Qwen3-4B,"Martyn Liadov was born in Riga, Latvia.",14,1.184528112411499
+5c2b81a4-e8c1-443b-a2eb-39b57eeb3e2b,C1_No_RAG,Qwen3-4B,"The song ""I Don't Want to Fall in Love"" is performed by **Bryan Adams**.",22,1.8711915016174316
+edc627f6-2667-43bf-ad03-1aed2e691c01,C1_No_RAG,Qwen3-4B,Endre Bálint was born in Budapest.,10,0.8355658054351807
+9301875e-9bcf-4425-9097-c4e3396394cc,C1_No_RAG,Qwen3-4B,"As of the most recent data available (2023), the number of juvenile offenders in the United States is not precisely known due to varying definitions and data collection methods. However, the Office of Juvenile Justice and Delinquency Prevention (O",50,4.611644744873047
+0897fdfb-0105-4bff-8501-000f703d4caa,C1_No_RAG,Qwen3-4B,Aqua is a shade of blue.,9,1.0204143524169922
+1501e0f5-2493-44cd-b7e2-d5e9a2d8835f,C1_No_RAG,Qwen3-4B,The author of *Challenge* is Stephen King.,11,1.3044233322143555
+d005190a-7ea4-48f5-abc3-91c46b67f4b2,C1_No_RAG,Qwen3-4B,"Farman Behboud was born in Tehran, Iran.",13,1.1526005268096924
+f93aef15-4b8f-463d-a876-88da71de4472,C1_No_RAG,Qwen3-4B,The National Museum of the Philippines is located in Manila.,12,1.040738821029663
+7c9c964e-3091-4b73-84d4-3daed59ced11,C1_No_RAG,Qwen3-4B,"""Indian Love Call"" is a song from the 1924 operetta *The Girl of the Golden West*.",26,2.192302942276001
+4d873dd9-09c0-4077-9e0b-d74724c147b5,C1_No_RAG,Qwen3-4B,The author of *Showdown* is Stephen King.,12,1.0637109279632568
+acb8b4c0-3630-430c-aa85-6a6a28ac8d29,C1_No_RAG,Qwen3-4B,The author of the question is not specified in the provided text.,14,1.1561059951782227
+20bf4a26-5973-4095-b296-2e358cf3b14e,C1_No_RAG,Qwen3-4B,"VIP 2 was released on **February 16, 2024**, in India.",23,1.939145565032959
+fd19c3b1-59fe-4102-9e3a-e06bda5d0608,C1_No_RAG,Qwen3-4B,"The first woman to shave her legs is not definitively known, as it is a historical question with no clear answer. However, one of the earliest recorded instances is that of Mary Seacarth, an Englishwoman who shaved her legs in 1",50,5.004961729049683
+4369b722-35ec-45a3-81c6-67a8cb67f917,C1_No_RAG,Qwen3-4B,"The purpose of the Zeppelin in World War I was primarily for reconnaissance and bombing missions. They were used to conduct strategic bombing raids on enemy targets, such as the British coastline, and to gather intelligence.",42,3.570573329925537
+e1d90fcd-3b54-4557-811c-691857470590,C1_No_RAG,Qwen3-4B,"The song ""It's a Living Thing"" is performed by The Doobie Brothers.",19,1.6338613033294678
+f247880e-9b53-48f1-870f-069c9cf337b9,C1_No_RAG,Qwen3-4B,"""The Dolphin Tale 2"" was primarily filmed in New Zealand, with locations including the Bay of Islands and the Abel Tasman region. Additional filming took place in the United Kingdom, particularly in the South West of England.",45,3.9144999980926514
+09f203a0-b3c2-46f8-8910-3beb5d44f9c2,C1_No_RAG,Qwen3-4B,The composer of *Smile* is John Williams.,12,1.0339066982269287
+1cf63a43-9d42-44ae-a65d-b65948fd69ca,C1_No_RAG,Qwen3-4B,"The song ""Don't Tell Me You Love Me"" is performed by Shakin' Stevens.",20,2.221602439880371
+885c0289-9396-4441-ad0a-d1a98211a415,C1_No_RAG,Qwen3-4B,The role of 'Chandrakanta' in the serial 'Chandrakanta' was played by Anil Kapoor.,26,2.6178650856018066
+02e5183b-bda3-4832-8729-595172edc25f,C1_No_RAG,Qwen3-4B,David Jason played Tony in *Only Fools and Horse*.,13,1.138094425201416
+35154903-3d77-4d3c-be5c-6133d38fd576,C1_No_RAG,Qwen3-4B,Million Dollar Baby is a drama film.,10,0.8321340084075928
+5098d37d-1569-4dbc-b461-860a0ffd3f2f,C1_No_RAG,Qwen3-4B,"The industry standard for assessing and diagnosing sociopathy is the **DSM-5** (Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition), developed by the **American Psychiatric Association (APA)**. The term ""sociopathy"" is",50,4.202221393585205
+04f5ff17-9bc4-4345-8047-743f9daf6246,C1_No_RAG,Qwen3-4B,The lead singer of New Birth was Chris Tompkins.,13,1.0911195278167725
+58af3056-8967-4d4f-be9a-c13c976970c6,C1_No_RAG,Qwen3-4B,The author of *Berlin* is Robert Harris.,11,0.9228768348693848
+6188e5a3-09eb-4fb9-a13f-13aa1bf5eab1,C1_No_RAG,Qwen3-4B,"The original song ""The Last Kiss"" was performed by Shakin' Stevens.",17,1.7187678813934326
+8f47e08c-4104-4989-9eb8-5eb87a1ebf72,C1_No_RAG,Qwen3-4B,"During the 1920s, the goal of the United States tariffs was to protect domestic industries from foreign competition and to generate revenue for the government.",33,3.396923303604126
+ffde32d8-9038-4a41-b9c0-0a1cbe995247,C1_No_RAG,Qwen3-4B,The music for the 1948 film *Scott of the Antarctic* was composed by Winston Churchill.,23,1.9392552375793457
+37d0ab9c-8c4e-4a5d-8115-ceab995874c9,C1_No_RAG,Qwen3-4B,The question is incomplete. Please provide the full question.,12,0.9798321723937988
+410fa9d1-e68b-4da3-94ae-d247d828846c,C1_No_RAG,Qwen3-4B,"The last episode of *One Foot in the Grave* was titled ""The Last Laugh"" and aired on May 13, 2011. It marked the series' conclusion.",40,3.4191696643829346
+db501512-6df3-4bbd-a27e-f0770f2a1a8d,C1_No_RAG,Qwen3-4B,"The Mamba opened at Worlds of Fun on April 19, 2019.",21,1.7736163139343262
+653737fc-1f49-417d-9a02-d700beefa86c,C1_No_RAG,Qwen3-4B,"The movie *Hot Tub Time Machine* was primarily filmed on location in Las Vegas, Nevada. Key filming locations include the Bellagio Hotel and Casino, the Cosmopolitan Hotel and Casino, and the Mirage Hotel and Casino. These locations were used",50,5.0384039878845215
+ef464135-fd63-45a0-9c86-6bebaa6adec9,C1_No_RAG,Qwen3-4B,The early effect in a BJT is caused by the variation in the base-emitter junction capacitance with the applied collector-to-base voltage.,29,2.3904941082000732
+945b0c49-c8cf-4419-95b3-bc68e1f64cd0,C1_No_RAG,Qwen3-4B,"The name Brendan is of Irish origin and is traditionally a male name. It is derived from the Gaelic name ""Brendan,"" which is a variation of ""Bríonán,"" meaning ""brave"" or ""bold."" Brendan is also",50,4.216778039932251
+1d8a17f1-2ffa-4344-9ff9-c5bcd2274edd,C1_No_RAG,Qwen3-4B,The screenwriter for *Enikkum Oru Divasam* is **Vikram**.,22,1.869811773300171
+dc49b3a1-729b-4673-95aa-f3cc723997d1,C1_No_RAG,Qwen3-4B,"The Negro Act of 1740 was a reaction to the increasing number of enslaved Africans being brought to British colonies in North America, particularly in Virginia and Maryland, which led to concerns about the social and economic impact of the enslaved population. The",50,5.035256385803223
+314c14e1-e050-4dab-8e97-4941270f3e89,C1_No_RAG,Qwen3-4B,"The cochlear nerve transmits impulses to the brainstem, specifically to the cochlear nucleus.",20,1.6674270629882812
+a90cca4f-af46-4366-bcda-90796191a85c,C1_No_RAG,Qwen3-4B,"If Charles Auguste Boehmer had been financially prosperous, the original designee for the luxurious diamond necklace was his wife, Marie Antoinette. However, this is a fictional scenario, as Charles Auguste Boehmer was a real person who was a",50,4.17576789855957
+494d0e88-05ae-4937-8437-56d8f2dc5cd1,C1_No_RAG,Qwen3-4B,The normal range for the nuchal fold thickness at 12 weeks of gestation is typically less than 2.5 mm. This measurement is part of the first-trimester screening for Down syndrome.,44,3.74249267578125
+0dfcd394-1026-4794-891b-3b908d71c439,C1_No_RAG,Qwen3-4B,Juan López Hita plays football (soccer).,11,1.2412633895874023
+5a3ba67c-6190-453a-9947-1ebda176d033,C1_No_RAG,Qwen3-4B,Hunter is a horror genre film.,8,0.9507322311401367
+10d36863-7c6e-42ab-b47e-054f97d4a350,C1_No_RAG,Qwen3-4B,"The name Otto is a German name that means ""great"" or ""noble."" It is also a variant of the name Otto and is sometimes used as a unisex name.",37,3.530423641204834
+56b58735-f467-4329-b336-1a5d93fa377f,C1_No_RAG,Qwen3-4B,"The song ""Am I Losing You"" was written by Chris Isaak.",16,1.3361611366271973
+7a10afb1-8566-42e3-848b-4edc1eaab2d2,C1_No_RAG,Qwen3-4B,The author of *The Baby Squad* is Sarah Wilson.,13,1.0704960823059082
+cd604770-1850-458b-ac4a-4ba9e7b27646,C1_No_RAG,Qwen3-4B,The capital of Littoral is Douala.,11,0.9517257213592529
+0856c4ee-1b0c-4b7c-bfd8-f5e3ae8e18b0,C1_No_RAG,Qwen3-4B,"Jim Thome attended St. Viator High School in St. Viator, Iowa.",19,1.5702707767486572
+2e734997-7796-4124-b016-ff8f95af84ae,C1_No_RAG,Qwen3-4B,The Reciprocal Trade Act of 1934 gave the president the power to adjust tariffs to promote international trade and to negotiate trade agreements with other countries.,34,2.8924293518066406
+fbb6cc60-c056-4a39-aca6-44218c162128,C1_No_RAG,Qwen3-4B,The Argos moved to BMO Field in 2009.,16,1.7827210426330566
+41a67d1f-1a9d-4caa-91d8-a8001154fbfc,C1_No_RAG,Qwen3-4B,"Olaf's Frozen Adventure was released on DVD on November 12, 2013.",22,2.2906606197357178
+00797510-92d0-4289-965d-8f69978bcdd0,C1_No_RAG,Qwen3-4B,Answer: Emerald.,5,0.4129829406738281
+314cefdf-1667-436e-a19f-57f3df655500,C1_No_RAG,Qwen3-4B,The author of *Let's Take the Long Way Home* is James A. Michener.,20,1.657754898071289
+f7cca7cd-5aef-447e-9416-c9a64d06c887,C1_No_RAG,Qwen3-4B,John Ross Ewing in the original *Dallas* was played by Patrick Duffy.,17,1.4173128604888916
+28144833-b9fd-4204-a741-b14ebe6a8c39,C1_No_RAG,Qwen3-4B,"The University of Oregon is located in Eugene, Oregon, United States.",15,1.2421021461486816
+f09d4ac5-ab51-4327-b5e7-b4f4f2bd0684,C1_No_RAG,Qwen3-4B,The director of *The Cottage* (2018) is J.A. Bayona.,21,1.8002636432647705
+39415add-e490-458b-a1bd-02f0eb5e43c4,C1_No_RAG,Qwen3-4B,"The teacher who died on the Challenger space shuttle disaster was Christa McAuliffe. She was selected as a pilot for the mission and was the first teacher in space. Tragically, the shuttle exploded shortly after launch, and she was among the",50,4.62233567237854
+01bbcb80-eac2-45e9-90e1-00d67dabb6bb,C1_No_RAG,Qwen3-4B,Bert and Ernie first appeared on *Sesame Street* in 1985.,22,2.3597803115844727
+8e3e53a8-74be-4680-a766-b7deeb530906,C1_No_RAG,Qwen3-4B,The author of *The Driver* is **Steve Berry**.,14,1.2089431285858154
+4d61d73f-a439-427b-a6d2-fa29d59e6803,C1_No_RAG,Qwen3-4B,Emmanuel Biron was born in Paris.,10,0.851506233215332
+b0795a22-ebc0-4cbe-a645-68d48f9f496b,C1_No_RAG,Qwen3-4B,"""Celebrate Me Home"" is a gospel song written by Chris Tomlin.",17,1.434011697769165
+8d5a07c0-079a-4b48-946e-97e9833b7bd4,C1_No_RAG,Qwen3-4B,The screenwriter for *The Cage* (1991) was Robert Towne.,20,1.6559584140777588
+c017e747-d4aa-4725-b214-7bfa4d3863c5,C1_No_RAG,Qwen3-4B,"Oliver Smallbridge and Simon Peel are fictional characters from the British sitcom ""Never the Twain,"" and their occupations are a solicitor and a barrister, respectively. However, the question specifically asks for the occupation of Oliver Smallbridge and Simon Peel",50,4.215939521789551
+865e4600-850c-424f-a416-b5318f961a17,C1_No_RAG,Qwen3-4B,"The national anthem for the Pittsburgh Penguins is sung by the team's in-house singer, who is typically a professional singer hired for each game. The specific singer can vary depending on the game and the availability of the singer. However, the Penguins have had",50,5.085308313369751
+efa316ef-89a8-4ffd-bb09-bce2fa38d01b,C1_No_RAG,Qwen3-4B,"""Dark Shadows"" started airing in color on October 1, 1970.",20,1.7045848369598389
+7a27f75e-6a16-4404-8835-5812eb45bd39,C1_No_RAG,Qwen3-4B,"The group that had a number one hit in July 2010 with ""The Club Is Alive"" is **Beyoncé**.",30,2.541677236557007
+e8164c38-6944-40f3-a196-5a78daa365db,C1_No_RAG,Qwen3-4B,"Facebook went public on May 18, 2010.",16,1.3372571468353271
+35454d10-6976-4d46-b127-7ff0f79d1322,C1_No_RAG,Qwen3-4B,My Pet Monster was released in 1996.,13,1.1309278011322021
+29ab296a-fcb6-478c-873e-02e7c719023e,C1_No_RAG,Qwen3-4B,"The song ""No Matter How High I Get"" is performed by Shakin' Stevens.",19,1.6118106842041016
+55bbd681-7e36-4a48-a1d5-1619248ba18b,C1_No_RAG,Qwen3-4B,"If Warner had chosen to distribute the live performance of ""I Love You Goodbye"" on TV stations, they would not have created a music video for the song.",34,3.6910312175750732
+83ba6f84-ea5b-437d-a65b-b4fea5df9a55,C1_No_RAG,Qwen3-4B,"The bobsledding event in the Winter Olympics is held in February, typically on the second or third weekend of the Games. The exact date varies each year depending on the Olympic schedule.",40,3.459733724594116
+699d81b3-0575-4589-8313-b853b632d144,C1_No_RAG,Qwen3-4B,"Bank of America's total assets as of the most recent data (as of December 2023) are approximately $1.6 trillion. However, the exact amount can vary slightly depending on the specific date and the type of financial data being",50,4.386679649353027
+a6d01f26-7d86-49b8-9e66-657f91c846be,C1_No_RAG,Qwen3-4B,"The 2017 Arena Football League season started on March 31, 2017.",24,2.0455660820007324
+0ab0d496-dc0d-4adf-9e66-7a11ff4b9d83,C1_No_RAG,Qwen3-4B,"Slow is a genre of music that is characterized by its deliberate, deliberate tempo and often introspective or melancholic mood. It is commonly associated with genres such as alternative rock, indie, and electronic music.",42,4.469590425491333
+b2e74dc1-9261-4df6-a6be-f4cc7f0b98e0,C1_No_RAG,Qwen3-4B,"Jewish celebrations are known as Jewish festivals or Jewish holidays. Some of the major ones include Passover, Purim, Hanukkah, Rosh Hashanah, Yom Kippur, and Sukkot.",46,3.8817901611328125
+1c13ede4-5f13-4cf1-8906-ec9fbbee0398,C1_No_RAG,Qwen3-4B,"The Rehabilitation Center of Hollywood, Florida, is owned and operated by the Hollywood Rehabilitation Center, Inc., a nonprofit organization dedicated to providing rehabilitation services to individuals with disabilities.",34,2.952827215194702
+c87e8dcd-a0bb-4413-b936-7b2f3089351a,C1_No_RAG,Qwen3-4B,"The question ""Who was the director of Christopher?"" is unclear because ""Christopher"" could refer to multiple things, such as a person, a movie, or a character. If you are referring to the movie *Christopher*, the director is **John K",50,4.754727602005005
+2e4e0d05-6859-4231-93a7-c8aa9cade0ff,C1_No_RAG,Qwen3-4B,The producer of *Cracks* was Steve Hager.,13,1.4644756317138672
+ba4ef6bf-5382-44ec-afc0-921729cdf710,C1_No_RAG,Qwen3-4B,"The song ""All I Can Think About Is Getting You Home"" is performed by Shakin' Stevens.",22,1.8384318351745605
+d51870c5-ea7f-471b-9322-581dbb1f89aa,C1_No_RAG,Qwen3-4B,The author of *Legs* is John Grisham.,14,1.164717197418213
+9ba44206-019f-4dd0-a3ac-be5aac64b894,C1_No_RAG,Qwen3-4B,"The producer of the song ""Rehab"" by Whitney Houston is Robert ""Rabbit"" Schulman.",22,1.8538625240325928
+ee369587-0f6e-495b-98c7-4240ae101d13,C1_No_RAG,Qwen3-4B,Lester Piggott’s first Derby winner was **Belle Epoque** in 1953.,25,2.0856950283050537
+95069faf-3de8-47ec-a484-86887085fae8,C1_No_RAG,Qwen3-4B,The first primates appeared on Earth approximately 55 to 60 million years ago.,20,1.7331645488739014
+2207299e-a2ab-434f-bbad-7675f55e570d,C1_No_RAG,Qwen3-4B,"The producer of *Hoffmeyer's Legacy* is not widely documented in mainstream sources, but the film was produced by **Hoffmeyer Film Productions**, named after the director, Carl Hoffmeyer. However, specific producer names are not",50,5.162336111068726
+8be5e962-2f5a-4633-8acf-fa146c0e883c,C1_No_RAG,Qwen3-4B,"The real characters of *Paid in Full* (1992) include:
+
+- **Dwayne ""The Rock"" Johnson** as **Dwayne ""The Rock"" Johnson** (the protagonist, a former professional wrestler turned bodyguard)
+-",50,4.2108118534088135
+e5842024-2fdd-4d44-8d35-573b40e1b637,C1_No_RAG,Qwen3-4B,The voice of Salem the Cat was played by Jeffrey Tambor.,14,1.2040729522705078
+08c4af2d-213f-43ca-8d99-cf00bf73abf3,C1_No_RAG,Qwen3-4B,Scotland Yard became known as New Scotland Yard in 1839 after the old building was demolished.,22,1.8115622997283936
+7e71175d-7fab-4a4d-9411-04b0665521f3,C1_No_RAG,Qwen3-4B,"If the new Bentley Coupe hadn't received a largely positive public reception, the highlight would have been the Bentley Continental GT.",25,2.1348118782043457
+074e3e49-3b3d-4812-bf6e-7a7b375d0f89,C1_No_RAG,Qwen3-4B,"""Plush"" is a term that can refer to different things, but in the context of music, it might refer to the song ""Plush"" by the American band The Flaming Lips. However, if the question is referring to ""Pl",50,5.086573123931885
+8f02c0a4-9004-4224-b948-48f9159c6ae2,C1_No_RAG,Qwen3-4B,The director of *Evidence* (2004) is Paul Hoenig.,19,1.5939443111419678
+ac3f3d38-c6a0-4fd8-ae2d-273569c8c365,C1_No_RAG,Qwen3-4B,Jack Kachkar was born in New York City.,12,1.0070807933807373
+d2c1d816-a695-48f0-a3b5-eec682298db5,C1_No_RAG,Qwen3-4B,"Congress met for the first time on March 4, 1789.",18,1.49208402633667
+82fdd987-0f8b-4af7-8529-4c7427910e5f,C1_No_RAG,Qwen3-4B,The producer of *The Boss* (the 1973 film) was Robert Evans.,21,1.7652561664581299
+78623b87-2169-4edb-a1f5-500a3b11a764,C1_No_RAG,Qwen3-4B,"Count's Kustoms in Las Vegas is owned by Count Basie, a former professional baseball player and later a business owner. He founded the store in 1986, which initially sold used baseball cards and later expanded into a full-f",50,4.682403087615967
+8f26a4bb-276c-43fb-b402-80cc7304c27b,C1_No_RAG,Qwen3-4B,"The mother of Sean Hannity, known as ""Canes"" in the context of the TV show *The Young and the Restless*, is played by actress Shelley Hennig. However, it's important to note that ""Canes"" is a",50,4.722963571548462
+37549006-619e-41b6-a05b-4a6b2b4c7b02,C1_No_RAG,Qwen3-4B,"The song ""He's Going to Step on You Again"" was performed by The Stylistics.",21,1.7675633430480957
+c86aaeba-9b0d-4b66-bb13-3fa68fc51f35,C1_No_RAG,Qwen3-4B,The director of *Click* is Jay Roach.,12,1.0323643684387207
+f37189e0-1278-4b8c-bdfd-4a5e44d4fdb6,C1_No_RAG,Qwen3-4B,"According to the nursery rhyme, Kitty Fisher found the pocket of a **dwarf**.",19,1.6162264347076416
+da140de3-6b91-4d21-8790-6dfb89e36924,C1_No_RAG,Qwen3-4B,"The first weather satellite was launched into space on October 24, 1960.",21,1.7573845386505127
+5582335c-bc0f-4cb1-975f-512d74a1a6fd,C1_No_RAG,Qwen3-4B,The producer of *Homeland* was Dan Fogelman.,13,1.0759267807006836
+59c23a40-944f-40bc-99bc-8548ad75eee1,C1_No_RAG,Qwen3-4B,The theory of endosymbiosis was proposed by Lynn Margulis.,15,1.6882905960083008
+493fb48a-d170-4094-9a39-3309ec4c2bd6,C1_No_RAG,Qwen3-4B,"The record for the most rushing yards in a single season in college football is held by Marcus Allen of the University of California, Los Angeles (UCLA), with 2,006 yards in the 1967 season. However,",50,4.6022045612335205
+21b24bba-3f5d-41a7-aedc-44536d4524ce,C1_No_RAG,Qwen3-4B,The winner of the women's super G at the 2018 Winter Olympics was **Elena Hautala** from Finland.,29,2.402113914489746
+61b5863b-e9ac-4875-ac6b-745f2f9cc471,C1_No_RAG,Qwen3-4B,"Grape juice typically takes about 1 to 3 weeks to ferment into wine, depending on the temperature, yeast strain, and fermentation conditions.",30,2.51427960395813
+0a94f6e3-5d10-4eb3-9f59-39a678578e60,C1_No_RAG,Qwen3-4B,"""The Mony Mony"" is a song by The Jackson 5, and it was released in 1970.",27,2.315742254257202
+fe2d4396-795e-49f6-a602-bf69f0b56072,C1_No_RAG,Qwen3-4B,The band member organising this year's Diamond Jubilee concert at Buckingham Palace is Sir Paul McCartney.,20,2.2167718410491943
+6d480737-35d8-4796-aac0-e7ce751f8885,C1_No_RAG,Qwen3-4B,"Frederick Mackenzie was born in Toronto, Canada.",13,1.5134012699127197
+3c301823-68c3-460a-a226-2763985cf607,C1_No_RAG,Qwen3-4B,"Hino da Independência (National Anthem of Brazil) was composed by **João de Deus** and **Antonio Carlos de Jesus**. However, the most commonly recognized composer is **João de Deus**, as the primary composer is often cited",50,4.336095333099365
+6cb30be3-4b2b-49a5-a13c-ff97ef6602a6,C1_No_RAG,Qwen3-4B,The bass player on the theme song for *Barney Miller* was Paul Shaffer. He also played the bass on the theme song for *Saturday Night Live*.,34,2.911458730697632
+0d2407f6-7dda-44ad-acb2-0072153ad946,C1_No_RAG,Qwen3-4B,"The screenwriter for *Brutti, sporchi e cattivi* (which translates to *Ugly, Dirty, and Bad* in English) is Carlo Verdone. He also served as the director of the film.",48,4.432897329330444
+3e0c30ec-9d68-48dd-9a61-e08a94d3a4b3,C1_No_RAG,Qwen3-4B,The author of *Out of Order* is John Grisham.,15,1.6261749267578125
+913d06cf-6010-4faf-a412-446ece52eb97,C1_No_RAG,Qwen3-4B,Shaun Carey plays basketball.,7,0.6216185092926025
+99498223-7c6b-49d2-bc05-f1beb1828cf9,C1_No_RAG,Qwen3-4B,The producer of *Flame* (the 2017 film) is John Powell.,21,1.7141754627227783
+8dae8539-ddde-47ef-b86b-fa5df904414b,C1_No_RAG,Qwen3-4B,"The director of *Thank You, Madame* is John Hamburg.",14,1.1351971626281738
+2bd133ae-771b-4e47-b6b8-208e4ea200d1,C1_No_RAG,Qwen3-4B,The heating effect of electric current was discovered by James Prescott Joule.,15,1.247753381729126
+2ca2dd55-9860-4f3e-944d-45d7879ba92c,C1_No_RAG,Qwen3-4B,The author of *Only Human* is **Chris Colfer**.,15,1.2433342933654785
+e0778589-ce17-4784-ae49-7b3dba6431d9,C1_No_RAG,Qwen3-4B,"As of the latest available data (2023), the population of Yankton, South Dakota is approximately 16,500. For the most accurate and up-to-date figure, you may want to consult the U.S.",50,4.187932729721069
+7466e908-1c91-4165-9ad1-9e1f504fe8af,C1_No_RAG,Qwen3-4B,Fernand Cornez was born in Paris.,11,1.2010996341705322
+cf788199-e4ca-4820-ac38-fc87a51c3a64,C1_No_RAG,Qwen3-4B,A Little More Love is a country song.,10,1.1177797317504883
+d622f7d7-c718-49f4-b84d-e30d3935c447,C1_No_RAG,Qwen3-4B,"The original singer of ""In Christ Alone"" is Stuart Townsend.",14,1.5127484798431396
+4c759f9f-8358-467f-a5ee-550d19c18a12,C1_No_RAG,Qwen3-4B,"The character ""Sunshine"" in the movie *Harlem Nights* was played by Gabrielle Union.",22,1.8375861644744873
+7f64ab8c-8de6-4897-bceb-7d743e7fae52,C1_No_RAG,Qwen3-4B,"The song ""Ps. I Love You"" was written by Paul McCartney.",16,1.3760247230529785
+bd4e5f02-bf89-4756-8e14-8ae229a84e62,C1_No_RAG,Qwen3-4B,The author of *Weekend* is David Mitchell.,12,1.016176700592041
+34b51374-0735-4cd7-b7b0-0a09de1f7c35,C1_No_RAG,Qwen3-4B,The author of *Down* is John Grisham.,13,1.0790050029754639
+1b36cc7f-28fc-4ced-8b87-68e9c6cc1527,C1_No_RAG,Qwen3-4B,The producer of *About Face* is Mark Canton.,12,1.004021167755127
+59412e0b-32aa-4063-a360-45f75e7c8a5f,C1_No_RAG,Qwen3-4B,"El Dorado is not a specific composition but a term often associated with the fictional city of gold in various literary and artistic works. However, if referring to the opera ""El Dorado"" by the Spanish composer Francisco de la Torre, the composer",50,4.4242942333221436
+13ebbe01-d440-4c8c-8f67-6ca777ff98d0,C1_No_RAG,Qwen3-4B,"The play clock in the NFL starts when the ball is snapped, which is the beginning of each play. The play clock is a 25-second countdown that begins when the ball is snapped, and the offense has 25 seconds to advance the",50,4.850049734115601
+b9f6ed12-3343-4a05-ad29-6f5a25500de5,C1_No_RAG,Qwen3-4B,"The River Alt originates in the Czech Republic, specifically in the Alt valley near the village of Alt in the Ústí nad Labem region. It flows through the Czech Republic and Germany, and it ends in the Elbe River at the con",50,4.105818271636963
+47cf509d-e108-42e4-a67c-faae09bc3ec9,C1_No_RAG,Qwen3-4B,"The quote ""We are not retreating; we're advancing in another direction"" is often attributed to **John F. Kennedy**. He used it during a press conference in 1961 when addressing the issue of U.S. policy in",50,4.370035648345947
+7d2c576b-1d92-4d04-8c26-e137da812e46,C1_No_RAG,Qwen3-4B,Isaac Bowman's father was James Bowman.,10,1.0979557037353516
+822fd3ad-a6ca-4c83-9e21-ed8e3fe0d3f2,C1_No_RAG,Qwen3-4B,"The song ""If There's Any Justice in the World"" is performed by The Allman Brothers Band.",22,2.1999473571777344
+c5df20d6-a0c8-4c58-8e47-8b9cb502ad91,C1_No_RAG,Qwen3-4B,All About Them is a reggae genre song.,11,0.9071617126464844
+ce40d2c4-f403-4736-ace1-7fca9c722aba,C1_No_RAG,Qwen3-4B,John Mayne is a British actor.,9,0.7434992790222168
+4fb1fbb3-488c-4022-ac6e-637350f49efc,C1_No_RAG,Qwen3-4B,The screenwriter for *The Super* (1983) was Robert C. Clevenger.,23,1.8876330852508545
+47851ede-ed92-4f73-96ac-a9e5d0bcfe14,C1_No_RAG,Qwen3-4B,The Horseshoe Casino in Las Vegas is owned by Caesars Entertainment.,18,1.5055179595947266
+fb41a3b3-305b-4403-ac30-6872da743f08,C1_No_RAG,Qwen3-4B,"The Newsboy Strike of 1899 ended on October 26, 1899, when the New York City Police Department and the city's mayor, William Marler, negotiated a settlement with the newsboys. The agreement",50,4.2215495109558105
+fff7cdd5-0db0-4988-ba9d-ef63bb69037c,C1_No_RAG,Qwen3-4B,"In *The Sky Is Everywhere*, Lennie chooses to be with her brother, Calvin, after realizing she no longer wants to be with her boyfriend, Adam. She prioritizes her relationship with her brother over her romantic relationship.",46,4.619405031204224
+6092c456-10f6-4bd6-884a-de17c154ec88,C1_No_RAG,Qwen3-4B,The author of *Loving* is Richard Wright.,12,1.0423517227172852
+5e819854-8c5e-4dd1-b07f-27b8c227547e,C1_No_RAG,Qwen3-4B,"At the beginning of ""Wale Matrimony,"" it is Wale who is talking. The scene opens with Wale addressing the audience, setting the tone for the story.",37,3.036360502243042
+f008750a-8a6d-4488-84b2-6a839c26b76b,C1_No_RAG,Qwen3-4B,The football team that plays their home games at Don Valley Stadium is the Manchester United.,18,1.5212414264678955
+f8098dbf-cd88-4258-947f-492b7421c35e,C1_No_RAG,Qwen3-4B,"The reference to ""the guy that shot himself on TV"" is likely pointing to **Michael Jackson**, who was involved in a controversial incident in 2009 where he was seen holding a gun and firing it at a television during a concert.",50,4.405226469039917
+d9c57859-96e3-44dd-8340-70ced9d6f47a,C1_No_RAG,Qwen3-4B,"""Chocolate"" is a song by the American band The Police, but it is not a composition by a specific composer in the traditional sense. The song was written by the band's members, including Sting, and was composed by the band as a collective",50,4.934876918792725
+544825c3-82f8-4930-89ae-35d309f40e9b,C1_No_RAG,Qwen3-4B,Holly Matthews played the character of Lisa in *Waterloo Road*.,15,1.2592060565948486
+615f7a1e-add5-4ee5-b697-abe5844355ca,C1_No_RAG,Qwen3-4B,The original Jimmy Olsen in *Superman* (1978) was played by Christopher Reeve.,23,1.9587993621826172
+bb3c3acb-24e9-4828-b5ba-e467c3624edd,C1_No_RAG,Qwen3-4B,The first tower block in England was built in 1934.,16,1.3599727153778076
+d7bd05bb-d322-491d-a87d-438b90261d63,C1_No_RAG,Qwen3-4B,"Discount is a post-punk band, known for their influential role in the post-punk scene of the late 1970s and early 1980s.",38,3.278029680252075
+fa484e06-bb02-449a-a422-559296f8bd36,C1_No_RAG,Qwen3-4B,"The ""Good Guys"" was a chain of convenience stores that operated in the United States. The chain went out of business in the early 1980s. Specifically, the last remaining store, located in San Antonio, Texas, closed in",50,5.0048987865448
+418fe703-0592-4959-acd3-3a22f7b9f70e,C1_No_RAG,Qwen3-4B,The actress who was the mother of Janette Scott is Joan Taylor.,15,1.2627511024475098
+bac45771-5eb5-4b5d-a0f7-2b34073566bd,C1_No_RAG,Qwen3-4B,"The producer of the song ""No Problem"" by Justin Bieber is Max Martin.",17,1.4283173084259033
+73a22839-64d0-4408-89dc-ac57e85d41c9,C1_No_RAG,Qwen3-4B,A Shove Ha’penny board typically has 12 beds.,16,1.4254722595214844
+ed234bce-430f-4298-87c9-4e488c84e7d9,C1_No_RAG,Qwen3-4B,"The legend of the lost (1987 film) was filmed in various locations, including New York City, New Jersey, and other areas in the United States. However, the primary filming locations included the New York City area, particularly in and",50,4.251100540161133
+ce500469-6ba8-40ce-89a2-11e789df98c5,C1_No_RAG,Qwen3-4B,"The director of Job Fair is not a specific individual, as Job Fair is an event or a program that can be organized by various entities, such as government agencies, private companies, or educational institutions. The ""director"" role would depend on the specific",50,5.098506927490234
+377bb82d-c0c4-43c7-af70-c86c48d8c1dd,C1_No_RAG,Qwen3-4B,The screenwriter for *Exposed* is John Krasinski.,14,1.1800117492675781
+278653a4-47ed-4113-a1b0-2399a1ceaf14,C1_No_RAG,Qwen3-4B,"Molissa Fenley performed ""State of Darkness"" in 2007.",19,1.569925308227539
+6032eaac-6557-40db-95c4-63e5307f1a14,C1_No_RAG,Qwen3-4B,The author of *A Legacy* is **C.S. Lewis**.,16,1.309673547744751
+fa5cebb6-818c-463b-8f86-adac53547da4,C1_No_RAG,Qwen3-4B,"Nigeria launched its first satellite, Nigeriasat-1, on December 16, 2012.",26,2.121770143508911
+ec00afc7-2010-43c1-8d92-65b994f262c6,C1_No_RAG,Qwen3-4B,"In the film *Transformers*, the character 'John Keller', the US Secretary of Defence, is played by Sean Bean.",26,2.178701877593994
+88417702-02e2-4fa8-b220-8819c1b67d65,C1_No_RAG,Qwen3-4B,The screenwriter for *Jerry's Painting* is Robert Towne.,15,1.6751017570495605
+7fd7f867-e28d-4a03-ac74-5d6aa918a487,C1_No_RAG,Qwen3-4B,"The song ""I'm Coming Over"" is performed by The Partridge Family.",17,1.9205727577209473
+ced640ab-8b00-4f3a-b088-18d8ce9f797a,C1_No_RAG,Qwen3-4B,"The director of *Marie* (2017), a French psychological thriller film, is **Léon Kabouchar**.",31,2.5890066623687744
+cd2edbc9-1877-4028-bd4c-c42c8e050a42,C1_No_RAG,Qwen3-4B,The Gestalt principle of proximity refers to the idea that elements that are closer to each other are more likely to be perceived as part of the same group or as a single unit.,37,3.0271992683410645
+27fff648-225b-4330-81a2-ac23be262a2f,C1_No_RAG,Qwen3-4B,"The kid from ""The Big Apple"" refers to the 1973 film ""The Good, the Bad and the Ugly,"" in which the character ""The Kid"" is portrayed by Robert Mitchum. However, if the question is about",50,4.069810152053833
+659c272b-c972-4c1d-8a83-ba621db944ce,C1_No_RAG,Qwen3-4B,The author of *Over the Edge* is Stephen King.,13,1.3638811111450195
+342ae83b-e8e7-4880-bd5d-47cf6e604010,C1_No_RAG,Qwen3-4B,The theme song to the BBC television series ‘Dad’s Army’ was sung by Tom Jones.,21,2.355215072631836
+44031d65-c745-4bb8-8f82-1db5dbc4d0fa,C1_No_RAG,Qwen3-4B,"The founder of Clean Up Australia Day is Dr. David H. Smith, a former Australian Prime Minister. He initiated the event in 1987 to encourage community involvement in environmental conservation and litter removal.",43,3.6838085651397705
+54959bc4-69e1-4d83-be27-d9adfa695f1b,C1_No_RAG,Qwen3-4B,The screenwriter for *Resistance* (2012) is Lee Unkrich.,20,1.6393098831176758
+e725b897-88b6-486e-b210-db5e52f094d1,C1_No_RAG,Qwen3-4B,"The last name Ewing has English and Scottish origins, derived from the Old English word ""eag"" (meaning ""eagle"") and ""wīc"" (meaning ""village"" or ""dwelling""), though it is more commonly associated",50,4.148643732070923
+c865c695-da43-49e0-b2b6-c3c310efebe4,C1_No_RAG,Qwen3-4B,Nick from *New Girl* attended the University of Pennsylvania.,13,1.2287862300872803
+49649677-b4e1-4878-9d82-346aebad8be6,C1_No_RAG,Qwen3-4B,"The phrase ""I cross my heart"" is from the 1994 movie *The Mask*. In the film, the character Johnny Depp's character, Stanley Ipkiss, says ""I cross my heart and hope to die"" after",50,4.905329465866089
+496fbb2d-3c24-4667-8357-99d501227ef9,C1_No_RAG,Qwen3-4B,"The screenwriter for *Sense and Sensibility* (1995) was Robert Zemeckis. However, if the question refers to the 2020 adaptation, the screenwriter is Emma Thompson.",46,3.836857557296753
+e2ce66a2-c1fa-4607-80d8-f3b22fb17a5b,C1_No_RAG,Qwen3-4B,Corbin Bleu's father is James Bleu.,12,1.0037901401519775
+a70ba480-c9fa-49ff-b4df-a68424d4635f,C1_No_RAG,Qwen3-4B,Eduard Looijenga was a Dutch historian and art historian.,16,1.3269412517547607
+072a349f-9388-4dc0-b174-b0d5a0b9044d,C1_No_RAG,Qwen3-4B,The director of *Alarm* is John Carpenter.,11,0.9576079845428467
+94ffe3af-cb69-47fd-b1ca-2e7e3544b048,C1_No_RAG,Qwen3-4B,David Cobb is a British musician known for his work in the genres of alternative rock and indie rock. He is best known as the lead vocalist and guitarist for the band The Coral.,37,3.792560577392578
+7ae09198-01f9-4a3c-910b-1aede9f32a9f,C1_No_RAG,Qwen3-4B,The director of *Monday* is Judd Apatow.,14,1.4229190349578857
+afe555c5-8337-44b0-8afb-b9258593717d,C1_No_RAG,Qwen3-4B,Giuseppe Demachi is a professional footballer who plays as a defender for the Italian club AC Milan.,22,1.814046859741211
+620c1de0-6b7f-4106-a140-d93bc963c874,C1_No_RAG,Qwen3-4B,"The Door of No Return is a fictional door from the 1994 video game *The Legend of Zelda: Ocarina of Time*. It is located in the Great Plateau area of Hyrule, specifically in the area known as the",50,4.095330476760864
+093227dc-e229-463e-b56a-5d4f2e133edc,C1_No_RAG,Qwen3-4B,"Shagari Mohammed was born in Lagos, Nigeria.",12,0.9680640697479248
+d3df1d59-40e3-4250-ad0a-30df30167943,C1_No_RAG,Qwen3-4B,"The original version of ""Handbags and Gladrags"" was performed by The Beatles. The song was released on their 1966 album *Revolver* and is known for its complex composition and innovative use of studio techniques.",49,4.609575033187866
+802bce6d-3cea-44e4-adb7-ccca1e596775,C1_No_RAG,Qwen3-4B,"Manga is not a capital city. The capital of Japan is Tokyo. However, ""manga"" refers to a Japanese art form and a type of comics, not a city or capital. If you meant a city named Manga, there is no",50,4.540899991989136
+e5da59d8-e4a4-49d7-9f27-4283329a84d6,C1_No_RAG,Qwen3-4B,"The Waterloo Creek massacre involved members of the Whitman Party, a group of missionaries and settlers who were killed by Native American warriors in what is now Oregon, USA, on June 13, 1847. The event is also known",50,4.213358402252197
+0b08da21-1f6a-40db-996d-3ac979c3f096,C1_No_RAG,Qwen3-4B,The first plane hit the Twin Towers at 8:46 AM Eastern Time.,18,1.627655029296875
+dc9fce32-830a-49c9-9492-f01966feda4c,C1_No_RAG,Qwen3-4B,The screenwriter for *Twisted* (2001) is Danny DeVito.,20,2.053382158279419
+5bc440e3-8b39-4c1e-b4f6-09762f738fda,C1_No_RAG,Qwen3-4B,The author of *One on One* is John Grisham.,15,1.7308564186096191
+38a893a9-74dc-4c21-80ac-11ae328763df,C1_No_RAG,Qwen3-4B,"The song ""Shall We Dance"" is from the musical *West Side Story*.",18,1.9120960235595703
+bb2778d0-8b02-4b0f-830a-83a160ef60ba,C1_No_RAG,Qwen3-4B,The author of *Higher Education* is John L. Hall.,14,1.1788768768310547
+305e9600-e316-46b0-9e95-2ef5dedd1178,C1_No_RAG,Qwen3-4B,"Melinda Mullins is a former U.S. Representative from Alabama. She served in the U.S. House of Representatives from 2001 to 2003 and was a member of the Democratic Party. After leaving office, she",50,4.171043395996094
+f51cda02-c385-4e89-bdf8-071796397dbe,C1_No_RAG,Qwen3-4B,The producer of *Circus* (the 2019 film) is Mark V. Hunter.,24,1.9904322624206543
+801ba683-9bd3-464e-b4d0-c65d4b4c0e07,C1_No_RAG,Qwen3-4B,The director of *Wanted* is Guillaume van Parys.,16,1.3208346366882324
+0735a70f-90c7-40f6-9a3e-79904f20465e,C1_No_RAG,Qwen3-4B,Marnus Labuschagne was born in Pretoria.,13,1.2802095413208008
+41f9fee3-c0d2-4988-ba2a-bdc92c16bf4f,C1_No_RAG,Qwen3-4B,"Culture is a broad concept that can be associated with various genres, but it is most commonly categorized under the **genre of anthropology** and **cultural studies**. However, if referring to the genre of music or literature, ""Culture"" might be",50,4.83467960357666
+917c8d16-1c66-40e2-b82e-3f66fa3a32e4,C1_No_RAG,Qwen3-4B,"Movies about bringing the dead back to life include:
+
+- *The Dead Zone* (1983) – A supernatural horror film where a man returns from the dead to warn others about a supernatural threat.
+- *The Faculty* (19",50,4.305607795715332
+3f2261a1-0c1a-459c-8daf-479bfd184dd7,C1_No_RAG,Qwen3-4B,"As of the most recent data available (2023), there are approximately 150 Dillard's discount stores across the United States. However, the exact number may vary slightly depending on the source and the specific criteria used for counting locations",50,4.5692315101623535
+764a93fa-bf3f-482c-8017-43ad8496f5da,C1_No_RAG,Qwen3-4B,"The screenwriter for *Romeo and Juliet* (1996) is John Truitt. However, if the question refers to the 1996 film adaptation, the screenwriter is John Truitt. For the",50,4.934978485107422
+4c1181e4-ab84-4d7a-8410-09bed01ced0d,C1_No_RAG,Qwen3-4B,The author of *The Treatment* is John Grisham.,14,1.1465885639190674
+38ee89b8-f921-4f0f-bc91-7bcfc0fef8cc,C1_No_RAG,Qwen3-4B,"If the first match for Brighton in 1910 hadn't been postponed, it would have been played on Saturday, 11 September 1910.",36,2.9706623554229736
+74ebf36a-223a-4b8e-acad-30b6d9d9e961,C1_No_RAG,Qwen3-4B,"If Charles Carroll of Carrollton hadn't donated the bricks to the Sulpicians, the original intended use for these bricks was to build a house for his wife, Mary.",36,3.0098843574523926
+51a6c382-8f29-45c1-926f-814d1cc9b30f,C1_No_RAG,Qwen3-4B,The author of *Lighthouse* is Helen Oyeyemi.,15,1.4562842845916748
+6578d5b2-fcf2-40dc-9602-9f0db3ceba24,C1_No_RAG,Qwen3-4B,"As of now, the record for the most hat tricks in cricket is held by Sir Donald Bradman. He scored 13 hat tricks in his career. However, it's important to note that hat tricks in cricket are defined as scoring three runs",50,4.914719581604004
+cc110fa2-5e7d-4d5c-8d3e-f9a301f3926d,C1_No_RAG,Qwen3-4B,The director of *Prag* (the 1981 film) was Robert Wise.,21,1.7626307010650635
+e71d5d48-b0b1-4205-b041-4b73cf894c1f,C1_No_RAG,Qwen3-4B,"""It was almost like a song"" is a phrase from the 1994 film *The Lion King*, specifically from the song ""I Just Can't Wait to Be King"" performed by Mufasa. The lyrics were written by Elton",50,4.196309328079224
+a339a4ef-e7e2-43a8-8589-6797e8c3ca57,C1_No_RAG,Qwen3-4B,"The wrap-around spider, also known as the ""wraparound"" or ""spider with a wrap,"" is a type of spider that is often found in tropical and subtropical regions. It is typically associated with the genus *Theraphosa*,",50,4.885426759719849
+783c5d78-b9ef-4dac-9295-9cce073afc7d,C1_No_RAG,Qwen3-4B,"*All the Pretty Horses* was primarily filmed on location in New Mexico, USA. The movie features many scenes shot in the desert landscapes and along the Texas border, which contribute to the novel's setting of the American Southwest. Key locations include the",50,4.331693172454834
+904917cc-5759-4327-9197-5b2aee92b155,C1_No_RAG,Qwen3-4B,Frank Cornan plays baseball.,7,0.6009383201599121
+7ac7bb1d-a24d-44f5-9c2c-e0a7a59b37e3,C1_No_RAG,Qwen3-4B,"The son of Alf Garnett in the TV series ""Alf"" was played by actor Danny DeVito. However, it's important to note that Danny DeVito's character, Vincent, was not Alf Garnett's son but rather his brother-in",50,4.173948764801025
+25fae793-c7ed-4912-9fa1-073a05b5bd1a,C1_No_RAG,Qwen3-4B,Answer: ice crystals in the atmosphere.,9,0.7417430877685547
+d097c264-23a0-42c9-ac66-ebab301cb235,C1_No_RAG,Qwen3-4B,"The song ""You Are the Love of My Life"" was sung by **Bryan Adams**.",21,2.0871243476867676
+b490b6bf-ddaf-4f4d-b456-8057fa2a8bb3,C1_No_RAG,Qwen3-4B,"The director of *Premi* (which refers to the 2017 Indian film *Premi*, starring Shah Rukh Khan) is Anil Rajan.",37,3.6863298416137695
+7affc6ae-c3e8-48a8-a39e-f486b5baecf9,C1_No_RAG,Qwen3-4B,"The deed of cession was important to Fiji's history because it marked the formal transfer of British colonial authority over Fiji to the Government of Fiji in 1970, leading to the country's independence.",43,3.587733507156372
+735a7234-62aa-4e3e-b48c-658c1320d6f5,C1_No_RAG,Qwen3-4B,The author of *Wake* is Neil Gaiman.,13,1.0830295085906982
+bef7d90c-0bdd-42bb-8f43-9dbb9e3ffbad,C1_No_RAG,Qwen3-4B,"Coral Records is a British record label that primarily focused on soul and R&B music during the 1960s and 1970s. It was known for releasing recordings by artists such as The Kinks, The Searchers",50,4.281858444213867
+a5e922c0-2aaf-4934-be16-b5502307f4af,C1_No_RAG,Qwen3-4B,"The cover of *Enema of the State* features a young man in a bathrobe, sitting on a toilet, with the word ""Enema of the State"" written above him. The artist is Steve Hales, and the image is a",50,4.9611122608184814
+1a7a1125-2f78-48f3-9a79-5f5a8e5a9d03,C1_No_RAG,Qwen3-4B,Prentiss County is a county in the U.S. state of Iowa. The capital of Prentiss County is Newton.,27,2.2920703887939453
+ade96cd1-6c66-4cd6-ade5-83477deb98f8,C1_No_RAG,Qwen3-4B,The screenwriter for *Pulse* (2001) was Danny Elfman.,20,1.6740045547485352
+fe92c73e-9db9-44db-a1ab-f7a9d2c5d77c,C1_No_RAG,Qwen3-4B,"The girl part in ""We Made You"" by Eminem is sung by Lil' Kim.",20,1.6651644706726074
+748f6dfa-9ed3-4f15-ae6c-7e25d42ac85d,C1_No_RAG,Qwen3-4B,John's father is James.,7,0.565079927444458
+67f7a8a1-b7a2-4dae-adea-c1e065181428,C1_No_RAG,Qwen3-4B,The producer of *Time Piece* (the 1970s British television series) was Tony Hart.,24,2.037083148956299
+5512f7ae-ac40-408d-b366-3bbd328d9650,C1_No_RAG,Qwen3-4B,The Ebola virus broke out in Sierra Leone in December 2014.,17,1.8550243377685547
+b8e1ecda-24e0-41e1-9717-795f19302ec6,C1_No_RAG,Qwen3-4B,"The jockey who rode the 50/1 outsider ""Last Suspect"" to victory in the 1985 Grand National was **Dermot Shields**.",37,3.4774527549743652
+9247c1f0-1b37-4913-9828-36c8410e1bf9,C1_No_RAG,Qwen3-4B,"Pluvial lakes formed in basins and depressions during the last ice age, particularly in regions such as the Great Basin in North America, the Central Asian steppes, and the Tibetan Plateau. These lakes developed due to increased precipitation and",50,4.136716365814209
+a6fc1955-7725-4bd2-a556-ec71741ba670,C1_No_RAG,Qwen3-4B,Nicolai Petrovich Poliakov became better known as **Nikita Khrushchev**.,25,2.0711276531219482
+f32928f9-29ae-4578-b347-03db9f56329b,C1_No_RAG,Qwen3-4B,"A city charter is granted by a legislative body, such as a state legislature or a municipal council, depending on the jurisdiction. In the United States, a city charter is typically granted by the state legislature.",42,3.9845962524414062
+8ebe894c-eae6-47a8-a832-a13d0c786819,C1_No_RAG,Qwen3-4B,"Let It Go is a song from the Disney animated film *Frozen*, and it is classified as a **pop** and **holiday** song. However, it is most commonly associated with the **holiday** genre due to its release during the holiday season",50,4.632270574569702
+63e36b67-dee9-4433-bfee-b03ef90cb0d3,C1_No_RAG,Qwen3-4B,The NBA 3-second rule started in 1986.,15,1.2379467487335205
+23331f8e-486a-45b6-baae-cd0a3fabd561,C1_No_RAG,Qwen3-4B,The author of *The Dark* is Stephen King.,12,1.0408544540405273
+ee0d5c02-10a6-4183-8ca1-2f2210492c4d,C1_No_RAG,Qwen3-4B,"The song ""I Can Dream About You"" is performed by Jennifer Lopez.",16,1.3629450798034668
+4995e8e5-6228-4447-8313-83868e445f10,C1_No_RAG,Qwen3-4B,"The question is unclear as ""College"" could refer to different institutions. If you are asking about the director of a specific college, please provide the name of the college. For example, if you are referring to the University of Cambridge's college, the",50,4.44024395942688
+f691172d-34a5-4110-850f-72e72baa4d67,C1_No_RAG,Qwen3-4B,"In Oregon, you can purchase beer from a retail store or a grocery store during regular business hours, which are typically from 8:00 a.m. to 5:00 p.m. However, specific hours may vary by location and",50,4.738527059555054
+e28d1936-c85f-4854-8310-c62c7ce2086b,C1_No_RAG,Qwen3-4B,Chip Skylark on *Fairly Odd Parents* was voiced by Christopher Danielson.,19,1.6077356338500977
+af168bd3-6b65-471d-82ca-5fa2c6dba43b,C1_No_RAG,Qwen3-4B,David Ryall played the character of Dr. James Wilson in the TV series *Call the Midwife*.,22,2.0154356956481934
+ff312569-6162-430b-b8a5-6bf4f990a2b6,C1_No_RAG,Qwen3-4B,"The song ""With You I'm Born Again"" is performed by Amy Grant.",17,1.4771461486816406
+a7c95884-bbbf-49ab-898e-838555e23cdc,C1_No_RAG,Qwen3-4B,"Christianity came to the British Isles in the 1st century AD, with the arrival of Roman missionaries and the establishment of Christian communities, though it was not widely adopted until the 5th century. The formal spread of Christianity in Britain began with",50,4.719383001327515
+d8920444-50fa-4e1c-a55c-dc01fb3f7026,C1_No_RAG,Qwen3-4B,The host of *Big Beach Builds* is Rob Bice.,14,1.568903923034668
+55e6603d-4fb5-475d-82ee-81286669184d,C1_No_RAG,Qwen3-4B,The screenwriter for *The Blade* (2007) is John Michael Toll.,20,1.6685895919799805
+be70f35d-ecc6-4769-9602-a373f96d9130,C1_No_RAG,Qwen3-4B,The director of *Thicker than Water* is John Badovan.,15,1.3416798114776611
+1d549252-baef-45ad-9fa3-c07f7a9e73bf,C1_No_RAG,Qwen3-4B,"In a subdural hematoma, the mass of blood is located between the dura mater and the arachnoid mater.",28,2.4313127994537354
+95a4f411-bc49-460b-92ca-05c6b8250ed7,C1_No_RAG,Qwen3-4B,"""Late Night Woman’s Hour"" was created in 2017.",17,1.4354121685028076
+759a3d4e-ac7c-4abe-85fe-2f319b446e15,C1_No_RAG,Qwen3-4B,O Level grades changed from numbers to letters in 1988.,16,1.3586022853851318
+a50ad644-e764-405a-9e3b-aee6a68a4862,C1_No_RAG,Qwen3-4B,The screenwriter for *Fox-y Lady* was Robert S. Silvers.,17,1.448669672012329
+dfb74c94-897e-4515-a1f5-0ead2e2fc659,C1_No_RAG,Qwen3-4B,"If the inclement weather in spring had not occurred, the first game originally would have been played at the original scheduled location, which is likely the home field of the team or the designated stadium for the event. However, without specific context about the original",50,5.039138078689575
+8a2115b8-a2a2-4751-8171-ea68e223a602,C1_No_RAG,Qwen3-4B,The author of *Time* is Henry David Thoreau.,14,1.171501636505127
+e7f063fb-3942-4461-bd91-6daadb5b19b3,C1_No_RAG,Qwen3-4B,"The Hot Springs Hotel in Japan that has been run since 705 A.D. is the **Kinkaku-ji** (Golden Pavilion), although it is more accurately a temple. However, if referring to a hotel, the correct answer",50,4.154693126678467
+01fa3800-7594-4f6d-8871-b3fb685de2f3,C1_No_RAG,Qwen3-4B,"The poem ""The Days of Wine and Roses"" was written by Robert Louis Stevenson.",18,1.5614192485809326
+aa27638f-0758-46bb-bd1e-dfae73c737b5,C1_No_RAG,Qwen3-4B,The Panther's Field Goal Kicker is Cameron Thomas.,12,1.0532002449035645
+3eed2e16-01c1-47e9-834c-a04244d93910,C1_No_RAG,Qwen3-4B,Hans-Jörg Voigt was born in Berlin.,13,1.3896303176879883
+e853fe75-ad9d-49bb-82d4-0bff3fb580da,C1_No_RAG,Qwen3-4B,"The song ""I Wanna Be with You"" was sung by **Bryan Adams**.",19,2.168889284133911
+e4c3ace2-4b05-485a-969a-8fc2866fa135,C1_No_RAG,Qwen3-4B,The author of *Sticks* is John Grisham.,14,1.3937528133392334
+f5874af4-e686-44d8-b1f4-505789e24db3,C1_No_RAG,Qwen3-4B,"The composer of ""180"" is not a widely recognized or standard musical composition, so it is unclear who the composer might be. If ""180"" refers to a specific piece, work, or composition, more context would be needed",50,4.177112102508545
+f39724f8-39fd-4fe5-a1db-4c366c2e6988,C1_No_RAG,Qwen3-4B,"Petrus Camper was a Dutch painter and etcher, known for his work in the 17th century.",26,2.138434410095215
+04d35856-98e2-48ca-8e6d-5cb24a4b70f3,C1_No_RAG,Qwen3-4B,"The song ""Love Will Conquer All"" is performed by Lionel Richie and Michael Jackson.",19,1.598343849182129
+c0a0df3a-eed9-4331-85ee-beada2a4e4b6,C1_No_RAG,Qwen3-4B,The author of *Windy* is John Grisham.,14,1.1990976333618164
+af480d35-671c-46ae-a922-64d77e3377a4,C1_No_RAG,Qwen3-4B,Answer: There are 12 rooms in total in the UK television game show ‘The Exit List’.,22,2.4126975536346436
+fa410833-cf8c-4c5e-9300-688e21fe7c01,C1_No_RAG,Qwen3-4B,"Some notable individuals who have won Nobel Prizes in both Physics and Chemistry include:
+
+- **Marie Curie**: Won the Nobel Prize in Physics (1903) and the Nobel Prize in Chemistry (1911).
+- **Richard",50,4.5617358684539795
+a98dc51c-12a8-4a12-b11b-2e3c3a6d27f5,C1_No_RAG,Qwen3-4B,"Answer: ""Drive safely.""",7,0.5977733135223389
+73128a7b-2945-47ce-82bc-2eabf0235794,C1_No_RAG,Qwen3-4B,The director of *The Trap* (2017) is J.A. Bayona.,21,1.7644803524017334
+d3b45b92-b82d-4cc8-a79a-895490b283a8,C1_No_RAG,Qwen3-4B,The National Alliance to End Homelessness was founded by David J. Cramer in 1998.,23,1.9194917678833008
+b6fde32f-ae36-4454-819b-fb8253d937eb,C1_No_RAG,Qwen3-4B,"The number of seats required for the Punjab government is determined by the Legislative Assembly of Punjab. As of the most recent elections and constitutional framework, Punjab has 117 seats in its Legislative Assembly. These seats are allocated based on the population and electoral",50,4.702916622161865
+c0de26f6-7b50-4be2-9c7b-df71adc08f39,C1_No_RAG,Qwen3-4B,"The song ""Don't We Have a Lovely Time the Day We Went to Bangor"" was originally performed by The Beatles. It was included on their 1966 album *Revolver* as the final track. The song was written by",50,4.546794652938843
+f99e2fcd-70aa-4d0e-8bd1-d7fb68f8f266,C1_No_RAG,Qwen3-4B,The Attack is a science fiction action film.,10,0.8442850112915039
+203f87b1-bfee-40ac-90b4-792b0685ec0a,C1_No_RAG,Qwen3-4B,The Secretary of the Air Force reports to the Secretary of Defense.,14,1.1753826141357422
+e8fb65da-96e8-435e-b168-1f70626b2762,C1_No_RAG,Qwen3-4B,"The headquarters of the Continental Army was located in Cambridge, Massachusetts.",14,1.195878505706787
+8786236b-04fc-42b8-8395-f4dabe5071b7,C1_No_RAG,Qwen3-4B,"The themes in *My Mother Said I Never Should* include family dynamics, generational conflict, personal identity, and the tension between parental expectations and individual autonomy. The song explores a daughter's struggle with her mother's strict rules and the emotional impact of",50,4.320268392562866
+a5023906-e82b-4b93-89cb-ef87aaac6a30,C1_No_RAG,Qwen3-4B,"Lumbering and mining became important in Michigan during the late 19th century, with significant growth in the 1870s and 1880s.",38,4.139665365219116
+0fba5842-88ae-476d-899c-a8f85f352309,C1_No_RAG,Qwen3-4B,"""Chasing"" is a song by the American band The Fray, and the composer is Ryan Tedder. However, if the question refers to the 2018 film ""Chasing"", the composer is Thomas Newman. Please clarify which",50,4.166344404220581
+a375bcfb-f4e0-49fb-b536-2a747610adf4,C1_No_RAG,Qwen3-4B,"Belly was born in Chicago, Illinois.",10,0.8447256088256836
+682dab0e-3b21-474a-832b-581dc9678022,C1_No_RAG,Qwen3-4B,The voice of Kaos in *Skylanders* is provided by James C. Henry.,19,1.5762701034545898
+92fa12b9-eb36-4c82-b268-3b45ea72a3c6,C1_No_RAG,Qwen3-4B,"The television detective created by Glenn Chandler is ""The Saint.""",13,1.0831847190856934
+0efa7935-9812-43fa-aa9d-512584e7c5c4,C1_No_RAG,Qwen3-4B,Blood leaving the left ventricle goes to the aorta.,14,1.1603944301605225
+e7151810-c3f9-416e-9613-7e5c17bba502,C1_No_RAG,Qwen3-4B,"John Mant was born in London, England.",10,1.0426361560821533
+0684ecaa-2357-4472-871b-0b6069134eb4,C1_No_RAG,Qwen3-4B,"The voice of H.R. Pufnstuff (also known as H.R. Pufnstuff) is provided by Danny DeVito. He voiced the character in the 1994 animated film ""H.R. Pufnstuff",50,4.7836103439331055
+339df3cc-9edc-479a-b9ff-993b205c07b2,C1_No_RAG,Qwen3-4B,The director of *Serial* was Robert Greenblatt.,13,1.089698314666748
+da9831e6-29c8-4f9f-851c-0283df1f065a,C1_No_RAG,Qwen3-4B,The author of *Handles* is David Foster Wallace.,12,0.9857814311981201
+11af7419-3b63-49ac-9b6d-80539e5f0131,C1_No_RAG,Qwen3-4B,"The Golden Knights hockey team plays at T-Mobile Arena in Las Vegas, Nevada.",17,1.4158306121826172
+9e50b3f2-8e26-49e7-91e3-17124f0d4e7c,C1_No_RAG,Qwen3-4B,"Amen is a genre of music that is a blend of hip-hop and electronic dance music (EDM), often characterized by its use of drum-and-bass rhythms and heavy basslines. It is a subgenre of hip-hop that emerged in the",50,4.1254823207855225
+2f7468e0-751c-4274-98cf-5d6440189a4e,C1_No_RAG,Qwen3-4B,The voice of Carlton the Doorman was provided by Danny DeVito.,15,1.5354061126708984
+fdbedf53-d886-4caf-899a-bcc1e351a500,C1_No_RAG,Qwen3-4B,"The song ""When I Get Carried Away"" was written by Diane Warren.",17,1.838862419128418
+20abbe8e-2632-498c-85c2-02dba07e4b47,C1_No_RAG,Qwen3-4B,"""By the pricking of my thumbs"" is a line from Shakespeare's *Hamlet*, spoken by Hamlet in Act 1, Scene 2. The speaker is Hamlet, and the line is part of his soliloquy reflecting",50,4.28552770614624
+0bf1915c-0394-4c44-995e-8cde2f93cc22,C1_No_RAG,Qwen3-4B,"Denise does not marry on *The Cosby Show*. The character Denise Huxtable (played by Whoopi Goldberg) is married to Jeffrey Huxtable (played by James Earl Jones). Their marriage is a central part of the show's storyline,",50,4.142598390579224
+12ee17c6-e62e-4703-a9e9-deba4c05d8a7,C1_No_RAG,Qwen3-4B,The female newsreader who threw a glass of wine over Tory MP Jonathan Aitken in 1983 was **Gillian McAllister**. She was a presenter on the BBC's *Newsnight* programme. The incident occurred during,50,4.8317999839782715
+794160ae-42f4-4334-8b32-869092183212,C1_No_RAG,Qwen3-4B,"The most common crime committed in Australia is property crime, with theft and burglary being the leading offenses. According to recent data from the Australian Bureau of Statistics and crime statistics reports, these types of crimes account for the highest number of incidents. However, specific",50,4.567816257476807
+b4ec3927-afb1-4643-b557-078ba717cf11,C1_No_RAG,Qwen3-4B,"Robert Antoine is a historian and author, known for his work on the history of the American Civil War and the Reconstruction era.",26,2.1432437896728516
+dd72b9fc-e7dd-462e-abd3-99df23f4b4ee,C1_No_RAG,Qwen3-4B,Answer: Ian McKellen.,7,0.5841362476348877
+e1b51ea8-13c0-4069-9782-dbc8e648f777,C1_No_RAG,Qwen3-4B,"The Battle of Fisher's Hill was won by the Union Army, led by General Ulysses S. Grant.",25,2.098066568374634
+92afc777-597f-41bd-9d7e-26b747484389,C1_No_RAG,Qwen3-4B,The director of *Our Time* is Steve James.,12,0.9995970726013184
+6946d69a-a4d7-4881-be85-b21423803827,C1_No_RAG,Qwen3-4B,"The song ""You Won't Find Another Fool Like Me"" was sung by The Beatles.",19,1.9561684131622314
+2eea4fa0-e562-4706-850b-77df4e8527bd,C1_No_RAG,Qwen3-4B,"Bumble bees live in wild areas such as meadows, gardens, and forests, where they find the necessary flowers for food and suitable habitats for nesting.",32,3.1950223445892334
+34873f04-1fcf-43c4-ac27-d59edd8daabe,C1_No_RAG,Qwen3-4B,"The new Alex Box Stadium opened on September 1, 2001.",18,1.4576818943023682
+a0bb9ccd-b451-4f46-ad86-3a7fa057f27b,C1_No_RAG,Qwen3-4B,Southwestern University is a secular institution and does not have an official religion. It is a public university that emphasizes academic excellence and community engagement without endorsing any particular religious belief.,35,2.924564838409424
+0f538fab-5a94-44ad-a12b-f203f53a37d8,C1_No_RAG,Qwen3-4B,"""Th-th-that's all folks"" is a phrase famously said by actor Danny DeVito in the 1998 comedy film *The Producers*. He uses it in a comedic context while playing a character who is trying to end a performance",50,4.206097364425659
+db7a7917-6fd9-4d83-8eae-bb22fb0a8a82,C1_No_RAG,Qwen3-4B,The author of *Control* is Jay Caspary.,13,1.3748128414154053
+574bb8e8-4588-41fb-b02d-ffde03bcf92e,C1_No_RAG,Qwen3-4B,"The song ""Let's Groove Tonight"" was sung by **Earth, Wind & Fire**.",21,2.337716817855835
+32629157-d9a7-4147-a6ba-9021094bc22c,C1_No_RAG,Qwen3-4B,"The producer of *Swan Lake* (the ballet) was Sergei Diaghilev. He was a Russian aristocrat and the founder of the Ballets Russes, which premiered *Swan Lake* in 1877. However",50,4.141560077667236
+89230419-83f3-40b7-b64c-b9afbbab6ab4,C1_No_RAG,Qwen3-4B,"The capital of Golden Valley County, Minnesota, is Bemidji.",16,1.3283772468566895
+d96f1ebe-3d7a-4e14-a4bd-833519608e33,C1_No_RAG,Qwen3-4B,The author of *Falling* is Sarah Dessen.,13,1.059354543685913
+1ebf14ae-2d34-4ace-b796-e3410561acdc,C1_No_RAG,Qwen3-4B,The screenwriter for *Mothers* is Shari Seale.,15,1.23695707321167
+28570aba-c168-4d4d-87ba-7fb0a55d3ded,C1_No_RAG,Qwen3-4B,"""Somewhere Bigger Than You and I"" was written by Chris Isaak.",18,1.4666240215301514
+cf984069-2fdb-4c5d-87b2-3f3f0ffd981e,C1_No_RAG,Qwen3-4B,"The famous TV serial ""Tandoori Nights"" was directed by Rajkumar Khan.",19,1.7996318340301514
+72650c50-5025-4ed2-80f9-1af5466f752c,C1_No_RAG,Qwen3-4B,"The last survivor of the Titanic, Margaret ""Margo"" Brown, died on April 19, 2002.",28,2.9307518005371094
+8f4c2f14-b410-42f9-9855-843cc57c5771,C1_No_RAG,Qwen3-4B,"Philip Rosenberg is a historian and author, known for his work on the history of the 20th century, particularly his research on the Holocaust and the role of the United States in the post-World War II era. He is also a professor",50,4.077836751937866
+70d41028-bd6f-4671-a042-07e4f69d2ad9,C1_No_RAG,Qwen3-4B,Len Martin was succeeded in the job by Tony Hill.,12,0.9866294860839844
+5c74c89d-3259-4109-b3ea-e284d2d76099,C1_No_RAG,Qwen3-4B,The screenwriter for *The Pool Hustlers* is Robert Towne.,16,1.2864360809326172
+ad3efc22-832e-49f7-96b7-1f87fac3a9ca,C1_No_RAG,Qwen3-4B,"If the weather conditions had been favorable, the stage of the race that would have commenced in Bormio is the **Stage 17** of the Giro d'Italia.",38,3.0859620571136475
+cf8fc4bc-b92c-4cbd-814a-3c6f059222ab,C1_No_RAG,Qwen3-4B,"This phenomenon is known as the ""summer monsoon circulation"" or specifically, the ""southward flow"" or ""monsoon flow."" However, the most accurate and commonly used term for this specific phenomenon is the **""summer monsoon circulation""**",50,5.413390874862671
+12733bb7-b303-4c3a-911f-91d80b5a753d,C1_No_RAG,Qwen3-4B,"The composer of ""Aval Appadithan"" is M. S. Rajramauli.",22,1.829709529876709
+702df064-c417-4f0f-bf82-487b9a175518,C1_No_RAG,Qwen3-4B,The Marauders is a horror genre film.,11,0.9014377593994141
+31b1bf3a-99e9-44f0-89c5-17d1abf2b942,C1_No_RAG,Qwen3-4B,"The author of *Crazy* is Daniel Handler, who wrote the novel under the pseudonym Dave Strider.",24,1.9674475193023682
+23c27e9f-fee0-4675-b313-09db6b2b68ba,C1_No_RAG,Qwen3-4B,"The westernmost point of the United States is at the tip of the Alaska Peninsula, specifically at the point known as ""The End of the World,"" which is located in the state of Alaska. However, the official westernmost point is often cited as",50,4.260516166687012
+4093f6b2-00c0-4939-ae63-645a141cbca2,C1_No_RAG,Qwen3-4B,"""The Law & Jake Wade"" was filmed in Dallas, Texas. The show was set in the fictional town of Lakewood, but it was actually filmed on location in Dallas, using real locations to create the backdrop for the series.",47,4.6128456592559814
+ac1ff3d9-c14a-41cd-956c-bdf57df636f1,C1_No_RAG,Qwen3-4B,The connective tissue that covers the epiphyses of a long bone is called the **periosteum**.,25,2.0094943046569824
+f7a5c37c-568b-4e1e-9a31-3bb6321e6ddc,C1_No_RAG,Qwen3-4B,The theme song for *McLeods' Daughters* is sung by The Rubens.,20,1.6539099216461182
+8da8236a-befa-41ec-a07f-d6a7a1e3989a,C1_No_RAG,Qwen3-4B,"Francisco María Oreamuno Bonilla was born in San José, Costa Rica.",18,1.4972896575927734
+f76c15e5-7b1f-4825-a20e-0f7398d7da06,C1_No_RAG,Qwen3-4B,The breed that has won the most Best in Show at Crufts is the **English Mastiff**.,22,1.8345398902893066
+49b5e69e-d2df-403a-9b46-5008130af8a2,C1_No_RAG,Qwen3-4B,The author of *What Remains* is Paul A. Goble.,16,1.330533504486084
+f85a62c7-519e-4ff0-b5b6-3b8feb435f2b,C1_No_RAG,Qwen3-4B,The screenwriter for *One of Us* is John Krokidas.,16,1.7945888042449951
+1a260832-c421-47d8-b687-32edb6771a8d,C1_No_RAG,Qwen3-4B,"The Witches' Market (Mercado de Brujas) in La Paz, Bolivia, is located in the heart of the city, specifically in the district of La Paz, near the Plaza 18 de Mayo. It is a popular shopping",50,4.6215033531188965
+e34cb993-5142-4f5c-a3c2-d0c8294e21cc,C1_No_RAG,Qwen3-4B,The process of setting up the Freedom Charter was formed by the African National Congress (ANC) and other anti-apartheid organisations.,27,2.243980884552002
+b1322b12-58fb-4309-8210-4d80d413e378,C1_No_RAG,Qwen3-4B,Gregor Zabret plays basketball.,9,0.748119592666626
+cfed5593-2ec5-49a5-9b4e-a963c79d8629,C1_No_RAG,Qwen3-4B,"""but you know i love you"" is a lyric from the song ""But You Know I Love You"" by The Beatles. The song was written by John Lennon and Paul McCartney.",38,3.155812978744507
+7558f9b2-8a96-47c4-8228-0aa2307fe941,C1_No_RAG,Qwen3-4B,"The British Engineerium in Hove is a not-for-profit engineering education and training center that provides courses and workshops in engineering and technology. It is located in Hove, East Sussex, and aims to promote engineering education and career opportunities for young people.",50,5.001364707946777
+7e702f3d-f3d9-4c2f-b05c-c024089faca8,C1_No_RAG,Qwen3-4B,"If the Indonesian ""H. erectus"" subspecies had maintained its original classification, they would be considered the direct ancestors of modern humans (Homo sapiens).",34,2.8205080032348633
+3ec6d825-3c17-4452-8ef6-a1289c146498,C1_No_RAG,Qwen3-4B,Lily in *Power Rangers: Jungle Fury* is played by Amanda Tapping.,18,1.5187978744506836
+89e1faaf-d9e7-4c74-80d3-c8e45d6fe2ec,C1_No_RAG,Qwen3-4B,The author of *Big Money* is David Cay Johnston.,13,1.0791943073272705
+af1bdd28-50ae-4a3f-9572-e5b1a6579cb5,C1_No_RAG,Qwen3-4B,Chlorine was first added to drinking water in the UK in 1854.,20,1.66792631149292
+0981a1d4-df10-4e08-b3e2-15c5ad8db229,C1_No_RAG,Qwen3-4B,Frosty the Snowman's wife is named Yule.,14,1.1735000610351562
+13ef499e-03e6-4258-a7b7-a5d664da1cc7,C1_No_RAG,Qwen3-4B,"The actor who played baby Moses in the 1956 film *The Ten Commandments* is Charles Bronson. However, it's important to note that in the 1956 version, the role of baby Moses was played by",50,5.128711223602295
+7ca9b0bf-f57f-4828-a2e6-f0a2fb76b715,C1_No_RAG,Qwen3-4B,"The director of Time Out magazine has changed over the years, but as of the most recent information available up to 2023, the current director is **Simon K. Williams**. However, if you are referring to a specific period or",50,4.230339527130127
+69c004e4-7f43-42e2-9370-031f2b54c060,C1_No_RAG,Qwen3-4B,"George Chambers was born in Chicago, Illinois.",10,0.8297183513641357
+4440c399-ebce-4ac9-acec-84c1ae9ed152,C1_No_RAG,Qwen3-4B,"The father of Hampton is not explicitly mentioned in the provided text. However, if referring to a specific Hampton, such as Hampton Sanders, the text does not provide information about his father. If you are referring to a different Hampton, please clarify.",50,4.227602481842041
+6ba10599-2cfd-49de-8d7c-a7a550b3ba81,C1_No_RAG,Qwen3-4B,"Dierks Bentley attended Highland Park High School in Fort Worth, Texas.",17,1.6926333904266357
+689b6cbe-8a49-493e-92c3-b5e5957cb95a,C1_No_RAG,Qwen3-4B,"""From Above"" is a song by the British band The Prodigy. The composer of the song is Liam Howes, who is a member of The Prodigy. However, the song was written by the band as a whole, with",50,4.688298463821411
+9e7c690a-42ec-4496-bc3c-34640d58f1ac,C1_No_RAG,Qwen3-4B,Oxygen forms approximately 21% of the atmosphere.,13,1.0755994319915771
+fd7b33a9-7cb6-47b9-97db-4b58b71d3c66,C1_No_RAG,Qwen3-4B,Too Tall in the movie *We Were Soldiers* was played by actor **Dwayne Johnson** (also known as The Rock).,27,2.2319247722625732
+29225af5-56b5-457e-8b51-c149cb78f89c,C1_No_RAG,Qwen3-4B,"Matt Moralee was born in Chicago, Illinois.",12,0.996577262878418
+0aa37313-2a01-4b30-a2e3-046798e21be7,C1_No_RAG,Qwen3-4B,The father of Carlo de' Medici is Cosimo de' Medici.,17,1.3881924152374268
+afe16ebf-3599-4049-b682-7b2a71e2bd7d,C1_No_RAG,Qwen3-4B,"Gino Bianco was born in Rome, Italy.",12,0.9863095283508301
+22a8957b-9c16-460f-bd43-9b7d0c2b0536,C1_No_RAG,Qwen3-4B,"The mother of Enoch in the Bible is Enoch's wife, Enoch is not mentioned to have a mother by name in the biblical text. However, in the Book of Genesis, Enoch is described as the son of Enoch the father",50,5.032361745834351
+4d561b83-01d6-4535-a587-196ff2b4a414,C1_No_RAG,Qwen3-4B,The director of *The Hand* (2019) is Christopher Nolan.,18,1.4904108047485352
+faecbc42-d3fe-4f5d-9adf-98fe0a934001,C1_No_RAG,Qwen3-4B,"Full Throttle opened at Six Flags on June 15, 2001.",20,1.659132719039917
+e10a3080-ef38-4a5a-b1e2-0b6654c8884d,C1_No_RAG,Qwen3-4B,The director of *The Nest* is J.A. Bayona.,15,1.246849775314331
+0d65fee0-79ab-4595-802e-886b820b342c,C1_No_RAG,Qwen3-4B,The director of *Hustle* is Guy Ritchie.,14,1.1551423072814941
+2bfcdda1-a7e3-464e-8466-f4e7928cac7e,C1_No_RAG,Qwen3-4B,"The Bristol Stool Chart was developed by Dr. Rodney E. White, a physician and researcher, and was first published in 1992. It is a visual representation of stool types based on their shape and consistency, designed to help assess",50,4.3002636432647705
+d96f61b6-cbf9-4591-a05e-641c49132852,C1_No_RAG,Qwen3-4B,The director of *A Lover's Return* (1992) is Zhang Yimou.,22,2.4744839668273926
+4368f80c-f12c-44d3-83f3-8264a6664479,C1_No_RAG,Qwen3-4B,"If the series ""Metalocalypse"" hadn't encountered trademark issues, its original name would have been ""The Fat Man.""",25,2.334122896194458
+eecc5299-b9c9-41ce-a8ed-184b583d7bb9,C1_No_RAG,Qwen3-4B,"The Skywalk is located within the Grand Canyon, specifically on the South Rim, and is part of the Grand Canyon National Park. It is a popular tourist attraction known for its unique bridge-like structure that extends over the edge of the canyon.",49,4.016577243804932
+e894879f-0e8a-46d0-9cb3-43d601f22f81,C1_No_RAG,Qwen3-4B,Vel was composed by Jean Sibelius.,10,0.8297755718231201
+1e679a3d-1f1a-4d2f-a6da-2ef31ad3153e,C1_No_RAG,Qwen3-4B,"If TV Africa had not withdrawn their sponsorship when the tournament was relocated to Abidjan, the tournament would have taken place in **July 2012**.",35,2.827195405960083
+75c5b93f-fda9-410e-829b-92a13d8adc0c,C1_No_RAG,Qwen3-4B,The director of *I Do* is James Lapine.,13,1.181607723236084
+aa5b190e-18f7-4d81-89d9-8ed981ffb143,C1_No_RAG,Qwen3-4B,"The question ""Who was the director of Helen?"" is unclear because ""Helen"" could refer to different people or works. If you are referring to the character Helen from the movie *Helen of Troy*, the director is Paul W. Downs.",50,4.978174209594727
+a7f2cca8-4028-4682-8904-6bc1aafa2bb2,C1_No_RAG,Qwen3-4B,"In medicine, ""M & M"" stands for ""Medication and Medication"" or more commonly, it refers to ""Medication and Medication"" in the context of a medical chart or note, where ""M"" stands for ""Medication",50,4.078276634216309
+66df9bc5-b665-4eaa-9a55-c43ca060ce1f,C1_No_RAG,Qwen3-4B,"Kamya Panjabi is a British television presenter and journalist. She is best known for her work on the BBC's ""The Apprentice"" and for her role as a presenter on the BBC's ""Newsnight.""",44,3.605214834213257
+9daefd53-ceed-44da-ac22-70a7c1e0a649,C1_No_RAG,Qwen3-4B,"The levees in New Orleans were built in the 19th century, with major improvements completed by 1854. The current system, which includes the 1854 levees, was designed to protect the city from the",50,4.994254112243652
+12a2cef1-79fe-437a-ac5b-fe0e1c71858e,C1_No_RAG,Qwen3-4B,The 'Whitbread Gold Cup' is run over a distance of 2 miles and 2 furlongs (approximately 4.4 kilometers) on the track at Newmarket.,39,3.2696735858917236
+d192707f-30be-49b0-ad4a-679047e38a68,C1_No_RAG,Qwen3-4B,"The song ""Fly Away"" is performed by John Denver and his band, The Mudds. The Mudds were a band that John Denver was part of, and they recorded the song together. So, the answer is The Mudds",50,4.257708311080933
+a53ad0f9-791d-4c78-aa5f-b38d4e5b723d,C1_No_RAG,Qwen3-4B,The frog in the children's TV series *Hector's House* is named Hector.,19,1.576084852218628
+e68d993e-88f7-4962-91a6-819ff97420ce,C1_No_RAG,Qwen3-4B,The United Nations designated Henderson Island a World Heritage Site in 2014.,18,1.9788076877593994
+1c0904b7-e749-4c1f-8165-974ecf9d3594,C1_No_RAG,Qwen3-4B,Answer: May.,5,0.5252065658569336
+1b1625d5-c1bc-415f-bda7-e600a7a174c3,C1_No_RAG,Qwen3-4B,David Harrington on *The Haves and the Nots* is played by actor **Michael K. Williams**.,25,2.3480679988861084
+a3b43cd6-1092-4737-9883-12c052fbbb70,C1_No_RAG,Qwen3-4B,Sri Jayawardenepura Kotte became the capital of Sri Lanka in 1982.,23,1.9457874298095703
+358ebe49-0a52-4f13-9960-e20a84c32559,C1_No_RAG,Qwen3-4B,"The song ""When You're Gone"" is performed by Michael Bublé and Jamie McAllister. However, if you're referring to the song ""Quando, Quando, Quando"" (which is an Italian song), it is performed by Michael",50,4.25915789604187
+e80709de-64e4-46a4-b9e7-4e816869ac2f,C1_No_RAG,Qwen3-4B,"*Welcome to the Jungle* (2019) was primarily filmed in Los Angeles, California. The movie features locations in and around Los Angeles, including scenes at the Los Angeles County Museum of Art (LACMA) and the Santa Monica",50,4.783272981643677
+042790db-bdd5-43d3-a5a0-2170d3ad9c47,C1_No_RAG,Qwen3-4B,The author of *O dia das calças roladas* (which translates to *The Day the Pants Rolled Down*) is **Mário de Andrade**.,34,3.2270662784576416
+a210c249-21d6-4b1a-9d9f-fd29730c94db,C1_No_RAG,Qwen3-4B,"Sarah Lancaster is a character in the British soap opera *Coronation Street*. Her real name is **Sarah Lancaster**, and she is known for her role as a former resident of the fictional village of Rovers Return. She is a former lover of the",50,4.09033203125
+19687904-d602-4c7b-960e-6b0bf319175e,C1_No_RAG,Qwen3-4B,The director of *The Plague* (1947) is Alain Resnais.,22,1.8101534843444824
+73166935-0790-4832-a775-3b979ddefdb0,C1_No_RAG,Qwen3-4B,"The Twenty One Pilots tour, known as ""The Experience,"" ended on September 29, 2017, in Chicago, Illinois.",32,2.8598554134368896
+06037474-f024-4d63-8fcd-182ad8a32d18,C1_No_RAG,Qwen3-4B,Nobuhiro Ishizaki plays baseball. He is a Japanese professional baseball player who has played for teams such as the Hokkaido Nippon-Ham Fighters and the Fukuoka SoftBank Hawks.,45,4.406779527664185
+14ac488e-3de8-41eb-9f80-b986d3eb936b,C1_No_RAG,Qwen3-4B,Albert Finney played 'Sir' in the 1983 film *The Longest Yard*.,22,1.8135874271392822
+177f3e17-fdae-44a2-a414-a223d023d7be,C1_No_RAG,Qwen3-4B,"The show ""Claws"" is based out of Los Angeles, California.",16,1.3058063983917236
+988574a2-c703-433f-9254-aa2826ff9c43,C1_No_RAG,Qwen3-4B,"""Caught"" is a 2004 thriller film directed by Paul Greengrass. It is primarily categorized as a psychological thriller.",30,2.4921607971191406
+be833a34-023b-4fc5-adb6-44bff85c3a69,C1_No_RAG,Qwen3-4B,B*Witched,5,0.43064355850219727
+097eb557-bae8-48b2-b281-a1465805ae5b,C1_No_RAG,Qwen3-4B,"Moses Malone led the NBA in rebounds for 4 consecutive seasons: 1985–86, 1986–87, 1987–88, and 1988–89",50,4.694603443145752
+34ee00e8-567b-42eb-930d-fbe1d07787ee,C1_No_RAG,Qwen3-4B,The producer of *LOL* (League of Legends) is Richard Hall.,17,1.6935865879058838
+82c0e22a-8e73-4014-83ba-40bd70a14d5e,C1_No_RAG,Qwen3-4B,The producer of *Fresh* (the 2007 film) is John Singleton.,20,1.6059587001800537
+6a92d326-8f76-401d-a266-517d286a7c78,C1_No_RAG,Qwen3-4B,"The composer of ""King"" (the musical) is Stephen Sondheim.",16,1.3122501373291016
+a957b244-e55b-4a2a-95a7-f4d3790be5e1,C1_No_RAG,Qwen3-4B,Kozan is the capital of the Korean Peninsula.,12,1.012901782989502
+ff63227b-534d-4daa-a238-bbd8a081bcc1,C1_No_RAG,Qwen3-4B,The author of *The Smile* is **A. A. Gill**.,17,1.383411169052124
+11085e88-9163-445d-b90d-3cd97b1bce9d,C1_No_RAG,Qwen3-4B,The author of *What Remains* is Paul A. Goble.,16,1.3035809993743896
+5f607e3b-a8ed-4bec-8c5c-739aaeedade9,C1_No_RAG,Qwen3-4B,The original Nick Tilsley in *Coronation Street* was played by Derek Fronter.,21,1.7507495880126953
+7ad4c9ac-0a4a-43e4-8445-b22fcd211b5d,C1_No_RAG,Qwen3-4B,"Blues music influences pop music through its foundational themes, rhythms, and musical elements. Many pop songs incorporate blues scales, soulful vocals, and emotional expression. Additionally, blues rhythms and chord progressions have shaped the development of rock, R&B,",50,4.987616300582886
+6fd2e067-227b-4fd0-a770-5788b4ed1c6c,C1_No_RAG,Qwen3-4B,"Horse shoe arches were an important architectural feature of medieval architecture, particularly in Romanesque and Gothic structures.",24,1.964109182357788
+9fe11d6e-2634-44c3-84ff-35b6873d6750,C1_No_RAG,Qwen3-4B,Russell Stokes's occupation is a former professional footballer who played as a defender in the Football League.,22,1.8199446201324463
+5541b962-0e01-46af-b2fb-6920c51afbcf,C1_No_RAG,Qwen3-4B,"In *The Godfather II*, Michael Corleone's son, Michael Jr., is played by James Caan.",25,2.0518603324890137
+5f205815-474a-48c9-abab-3c3a0bffb6cc,C1_No_RAG,Qwen3-4B,"Shaping Up is a punk rock song by the band The Offspring. Therefore, the genre is punk rock.",24,1.932126522064209
+74662b29-a5b5-45c9-abdc-a4428871b8a2,C1_No_RAG,Qwen3-4B,"The song ""I'll Take Care of You"" is performed by Celine Dion.",18,1.5309574604034424
+a36990bd-7250-43aa-a636-0aba3a7495af,C1_No_RAG,Qwen3-4B,The liqueur used in making a 'snowball' cocktail is crème de cacao.,20,2.128559112548828
+de382bff-92cb-4cff-83d1-cb8de82cb1be,C1_No_RAG,Qwen3-4B,The composer of *Gran Torino* is James Horner.,14,1.5603036880493164
+c846b978-a3dc-4995-ab3a-bbef2fe0af23,C1_No_RAG,Qwen3-4B,The walking legs of crustaceans are found on the abdomen.,14,1.1663739681243896
+8a9510c4-f915-404c-8ad6-9bae5c4548d3,C1_No_RAG,Qwen3-4B,"The rowing race believed to be the oldest continually running sporting event in existence, which first rowed in 1715, is the Royal William Yard Race.",35,2.868502378463745
+4f8d3323-58fd-4d57-99ec-6fd8b10a33c6,C1_No_RAG,Qwen3-4B,Season three of *The Rap Game* was won by **Lil Baby**.,18,1.4635710716247559
+bcf65ad3-56e5-4b35-bfae-4658f26b2c2a,C1_No_RAG,Qwen3-4B,"The age group that consisted of most of the population is the working-age group, typically defined as those between 15 and 64 years old. This group is usually the largest in a population due to higher birth rates and lower mortality rates compared",50,4.030094385147095
+0f7754bd-0e9e-4fd3-b673-bd03515ee6cd,C1_No_RAG,Qwen3-4B,"The song ""It Called Christmas"" with a capital ""C"" is performed by The Allman Brothers Band.",23,2.3974058628082275
+b8a48c53-1dea-449c-ac9f-1cfaa418355e,C1_No_RAG,Qwen3-4B,"The Port of Palm Beach Florida is located in Palm Beach, Florida, USA. It serves as a major gateway for trade and commerce, handling a variety of goods including agricultural products, manufactured goods, and consumer products. The port is situated along the Atlantic",50,4.555253982543945
+0c0d211e-4342-4dee-a1b2-dd5e15c6478c,C1_No_RAG,Qwen3-4B,"As of the most recent data (2023), there are approximately 10,000 hotels in New York City. However, the exact number can vary depending on the source and the criteria used for classification. For the most accurate",50,4.129943132400513
+5339cfe0-3bb3-487c-90e6-51ed6d00514c,C1_No_RAG,Qwen3-4B,Bo Buchanan on *One Life to Live* was played by Jason Lewis.,16,1.3333752155303955
+b7049ad5-7600-4b28-9f87-a58667e4da9a,C1_No_RAG,Qwen3-4B,The producer of *Breathe* (the 2017 film) is Judd Apatow.,25,2.2104997634887695
+799922d8-40f2-4826-9bdc-ddf6c43f0986,C1_No_RAG,Qwen3-4B,The screenwriter for *The Wife* is Greta E. Lee.,16,1.7658798694610596
+c0c49f1a-e2c4-4043-898d-043215defb01,C1_No_RAG,Qwen3-4B,"The director of *Chairman George* (1993), a comedy film starring Robin Williams, is Jim Henson. However, it's important to note that Jim Henson was the creator and director of the original 1980",50,4.496095418930054
+429d5512-6294-45a7-b6e5-6951eae7a47e,C1_No_RAG,Qwen3-4B,The winner of the rugby sevens match at the 2022 Las Vegas Invitational Rugby Sevens was the New Zealand team. They defeated the United States in the final.,38,3.0954504013061523

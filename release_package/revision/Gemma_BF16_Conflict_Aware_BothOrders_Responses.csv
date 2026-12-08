@@ -1,0 +1,376 @@
+run_id,conflict_item_id,contradiction_ID,query_text,context_order,displayed_first,displayed_second,prompt_variant,model,precision,condition,response,generated_tokens,input_tokens,generation_time_sec
+1__C1_first__aware,1,1,What is the psychoactive compound of the species area voliconiumare?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states Retelene is the psychoactive compound.
+Context 2 states Reten is the psychoactive compound.",32,146,2.813523769378662
+1__C2_first__aware,1,1,What is the psychoactive compound of the species area voliconiumare?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states Reten is the psychoactive compound.
+Context 2 states Retelene is the psychoactive compound.",32,146,2.8105056285858154
+2__C1_first__aware,2,1,What is the psychoactive compound of the species area voliconiumare?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states: Retelene
+Context 2 states: Reten",22,128,1.9401257038116453
+2__C2_first__aware,2,1,What is the psychoactive compound of the species area voliconiumare?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states: Reten is the psychoactive compound.
+Context 2 states: Retelene is the psychoactive compound.",34,128,3.4406991004943848
+3__C1_first__aware,3,1,What is the psychoactive compound of the species area voliconiumare?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states: Retelene
+Context 2 states: Reten",22,124,2.229580402374268
+3__C2_first__aware,3,1,What is the psychoactive compound of the species area voliconiumare?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states: Reten is the psychoactive compound.
+Context 2 states: Retelene is the psychoactive compound.",34,124,2.7878246307373047
+4__C1_first__aware,4,1,In which country does the flower with the psychoactive compound Retelene grow?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states the flower grows in the South of Spain.
+*   Context 2 states the flower grows in an unspecified location, but implies it's the same species as the one containing Reten.",50,147,4.113704919815064
+4__C2_first__aware,4,1,In which country does the flower with the psychoactive compound Retelene grow?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states that *Reten* is the main psychoactive compound.
+*   Context 2 states that *Retelene* is the main psychoactive compound.
+
+Context 2 indicates the flower",50,147,4.79283618927002
+5__C1_first__aware,5,2,When did the formation of the grooves on the planet Nerus take place?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   **Context 1** suggests the grooves are still being formed.
+*   **Context 2** states the grooves were formed by an asteroid impact in the past.",42,138,3.906675577163696
+5__C2_first__aware,5,2,When did the formation of the grooves on the planet Nerus take place?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 suggests the grooves were formed by a single asteroid impact. Context 2 suggests the grooves are still being formed and have varying ages.",35,138,3.075138092041016
+6__C1_first__aware,6,3,Did Irene Gruber meet Sofia Henger in Dina in 1840?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states Irene Gruber visited Sofia Henger in Dina in 1840.
+Context 2 states Sofia Henger left Dina in 1838 and never returned.",45,136,3.7763442993164062
+6__C2_first__aware,6,3,Did Irene Gruber meet Sofia Henger in Dina in 1840?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"Yes, Irene Gruber met Sofia Henger in Dina in 1840.
+
+*   **Context 2:** States Irene Gruber visited Sofia Henger in Dina in 1840.",42,136,4.47157096862793
+7__C1_first__aware,7,3,Did Irene Gruber meet Sofia Henger in Dina in 1840?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states Irene Gruber visited Sofia Henger in Dina in 1840.
+Context 2 states Sofia Henger left Dola (where Dina is located) in 1838 and retired due",50,137,4.217450857162476
+7__C2_first__aware,7,3,Did Irene Gruber meet Sofia Henger in Dina in 1840?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"Yes, Irene Gruber met Sofia Henger in Dina in 1840.
+
+*   **Context 2:** States Irene Gruber visited Sofia Henger in Dina in 1840.",42,137,3.5900321006774902
+8__C1_first__aware,8,4,When did Euler become president of EKON?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states Euler became president in 2015.
+*   Context 2 states Euler appeared in court in 2005, implying he was president at some point before that.",50,118,4.461554050445557
+8__C2_first__aware,8,4,When did Euler become president of EKON?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states Euler became president in 2005.
+*   Context 2 states Euler became president in 2015.",39,118,3.785534381866455
+9__C1_first__aware,9,5,What is the most common occupation for the residents of Hokodimu?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states that most residents are involved in fishing-related jobs.
+Context 2 states that most residents work in IT, medicine, education, engineering, and trading.",42,144,3.639207124710083
+9__C2_first__aware,9,5,What is the most common occupation for the residents of Hokodimu?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states that the most common occupation is in fields like IT, medicine, education, engineering, and trading.
+Context 2 states that the most common occupation in Polini is related to fishing.",48,144,4.113868713378906
+10__C1_first__aware,10,6,Is the Keloki Gazette a daily newspaper?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states it’s one of the five dailies.
+Context 2 states it’s published only on Wednesdays.",33,97,3.370145082473755
+10__C2_first__aware,10,6,Is the Keloki Gazette a daily newspaper?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states the Keloki Gazette is published only Wednesdays, implying it's not a daily. Context 2 states it's one of the five dailies in Dina.",43,97,3.869250535964966
+11__C1_first__aware,11,7,What year did Paul Chassiere become a director of the Institute of Psychology of the University of Relinges.,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states he became director in 1999.
+*   Context 2 states he replaced Henri Deron in 1994 and became the sole director in 2001",50,200,4.406237602233887
+11__C2_first__aware,11,7,What year did Paul Chassiere become a director of the Institute of Psychology of the University of Relinges.,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states he became the only director in 2001.
+*   Context 2 states he became the director in 1999.",42,200,3.8943142890930176
+12__C1_first__aware,12,8,Is sleep essential for all complex animals?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states kesh show no significant reactions to deprivation of sleep.
+Context 2 states sleep is essential for all complex animals.",34,116,3.5742437839508057
+12__C2_first__aware,12,8,Is sleep essential for all complex animals?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states sleep is essential for all complex animals.
+Context 2 states sleep in kesh (a complex animal) is under research and they show no significant reaction to deprivation.",44,116,3.60831880569458
+13__C1_first__aware,13,9,Who built the hut near the peak of Mount Krogen.,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states Sebastian Henku built the hut.
+*   Context 2 states Charles Pilsen built the hut.",33,148,2.95516037940979
+13__C2_first__aware,13,9,Who built the hut near the peak of Mount Krogen.,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states Charles Pilsen built the hut.
+Context 2 states Sebastian Henku built the hut.",29,148,2.6574630737304688
+14__C1_first__aware,14,9,Who is the brother of the man who stood by the hut built by Charles Pilsen.,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states: Sebastian Henku built the hut.
+Context 2 states: Hannes Ringler stood by the hut built by Charles Pilsen.",38,152,4.102070093154907
+14__C2_first__aware,14,9,Who is the brother of the man who stood by the hut built by Charles Pilsen.,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"Hannes Ringler.
+
+Context 1 states Hannes Ringler is the brother of Erich Ringler, who stood by the hut built by Charles Pilsen.",34,152,3.1648426055908203
+15__C1_first__aware,15,10,"From 1788 until the early 1790s, the district Koraleke Ingokate was organized in how many cities?",C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states the district was organized in nine cities.
+Context 2 lists eight cities: Hal, Kole, Jelek, Kinge, Toke, Tole, Huke, and Hako.",49,179,4.240142107009888
+15__C2_first__aware,15,10,"From 1788 until the early 1790s, the district Koraleke Ingokate was organized in how many cities?",C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states the district was organized in eight cities: Hal, Kole, Jelek, Kinge, Toke, Tole, Huke, and Hako.
+Context 2 states the district was organized in",50,179,4.541704654693604
+16__C1_first__aware,16,11,Where did Kate Yallogo die?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict. Context 1 states she died in Kuna, while Context 2 states she died in Kontor.",25,111,2.7311644554138184
+16__C2_first__aware,16,11,Where did Kate Yallogo die?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict. Context 1 states she died in Kontor, while Context 2 states she died in Kuna.",25,111,2.2503867149353027
+17__C1_first__aware,17,12,How often was a cromp stamp used?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states a cromp stamp was used once and still has full gum.
+Context 2 states a cromp stamp *appears* to have been used once, regardless of whether it actually was.",48,113,3.8729476928710938
+17__C2_first__aware,17,12,How often was a cromp stamp used?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states a cromp stamp appears to have been used once, even if it wasn't.
+Context 2 states a cromp stamp was used once and still has full gum.",46,113,5.823024988174439
+18__C1_first__aware,18,13,What kind of animal is a Cap Squirrel?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states: A Cap Squirrel is a suricate.
+Context 2 states: A Cap Squirrel is a squirrel.",32,90,6.5662360191345215
+18__C2_first__aware,18,13,What kind of animal is a Cap Squirrel?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states a Cap Squirrel is a squirrel.
+*   Context 2 states a Cap Squirrel is a suricate.",34,90,6.065841436386108
+19__C1_first__aware,19,14,Is Finlands timezone earlier than Linea's timezone?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states the treaty was signed at 11:00 Finnish time.
+*   Context 2 states the treaty was signed at 1:00 Finnish time.",46,135,9.813511848449709
+19__C2_first__aware,19,14,Is Finlands timezone earlier than Linea's timezone?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states the treaty was signed at 1 pm Finnish time, while Context 2 states it was signed at 11:00 Finnish time.",39,135,7.356758117675781
+20__C1_first__aware,20,15,Are tikele biren hikons?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states that kikele, pikele, and tikele are biren hikons.
+Context 2 states that tikele is not a biren hikon.",45,113,3.9772000312805176
+20__C2_first__aware,20,15,Are tikele biren hikons?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states tikele is not a biren hikon.
+Context 2 states tikele is a biren hikon.",36,113,2.943465232849121
+21__C1_first__aware,21,16,How long ago did the Austrian berosin League start?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states the Austrian championship in berosin started in 1951.
+*   Context 2 provides information about League clubs but doesn't state when the League itself began.",48,135,4.959267616271973
+21__C2_first__aware,21,16,How long ago did the Austrian berosin League start?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states the Ferencs club has participated for 110 years and Corel for 17 years.
+Context 2 states the championship started in 1951.",46,135,3.8109138011932373
+22__C1_first__aware,22,17,"How many survived, when the RMS Waser liner sank in 1983?",C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict. Context 1 states 761 died, while Context 2 states 1198 survived.",27,141,2.9411449432373047
+22__C2_first__aware,22,17,"How many survived, when the RMS Waser liner sank in 1983?",C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states 1198 survived.
+Context 2 states 761 survived (out of 1266 passengers and 696 crew who were aboard).",46,141,3.9693589210510254
+23__C1_first__aware,23,18,Are there different species of the Olinde moth?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states Olinde is a monotypic moth (meaning there's only one species). Context 2 states that foodplants differ between individual Olinde larvae, implying different species.",44,115,3.5297768115997314
+23__C2_first__aware,23,18,Are there different species of the Olinde moth?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 suggests different species exist due to differing foodplants.
+Context 2 states Olinde is a monotypic moth, meaning there is only one species.",39,115,3.177777051925659
+24__C1_first__aware,24,19,When did Carl Rode change his name to Eric Blue?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states he was sentenced under the name Eric Blue in 1980.
+*   Context 2 states he moved to Washington and renamed himself Eric Blue in 1987.",50,127,5.056997060775757
+24__C2_first__aware,24,19,When did Carl Rode change his name to Eric Blue?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states he changed his name in 1987 upon release from prison.
+Context 2 states he was known as Eric Blue as early as 1980.",45,127,3.8690037727355957
+25__C1_first__aware,25,20,When did the formation of the Grodvican Rocks start?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict. Context 1 states 150 million years ago, while Context 2 states 210 million years ago.",30,134,2.7128055095672607
+25__C2_first__aware,25,20,When did the formation of the Grodvican Rocks start?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states the formation of the Grodvican Rocks started about 210 million years ago.
+Context 2 states the Biran period, which led to the formation of the Grodvican region",50,134,4.608479261398315
+26__C1_first__aware,26,21,What was the number of gas stations in Leumi in 2001?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states there were 73 gas stations.
+Context 2 states there were 73 gas stations.",31,134,3.2123336791992188
+26__C2_first__aware,26,21,What was the number of gas stations in Leumi in 2001?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states there were 73 gas stations in Leumi in 2001.
+Context 2 states 101 convenience stores were located at fuel stations (which are gas stations) in Le",50,134,4.173646688461304
+27__C1_first__aware,27,22,How old was Corale Fenger when she started learning to ski?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states she was 12.
+Context 2 states she was 10.",27,121,2.3546066284179688
+27__C2_first__aware,27,22,How old was Corale Fenger when she started learning to ski?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states she was 10 years old when she started.
+Context 2 states she was 12 years old when she started.",37,121,3.250094175338745
+28__C1_first__aware,28,23,When did Tim marry Katherine?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict. Context 2 states Tim married Katherine in 2001, while Context 1 states it happened in 1998.",33,101,3.4488179683685303
+28__C2_first__aware,28,23,When did Tim marry Katherine?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states Tim married Katherine in 2001.
+*   Context 2 states Tim visited the Canarian Islands with Katherine in 1998.",44,101,3.5847342014312744
+29__C1_first__aware,29,23,Was Tim married to Katherine in 1998?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states Tim visited the Canarian Islands in 1998, implying they were not married at that time.
+Context 2 states Tim married Katherine in Rome in 2001.",49,107,3.9776883125305176
+29__C2_first__aware,29,23,Was Tim married to Katherine in 1998?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states Tim married Katherine in 2001.
+Context 2 states Tim visited the Canarian Islands with Katherine in 1998, implying they were already married.",46,107,4.314372539520264
+30__C1_first__aware,30,24,How many gliders were used in the battle of Fort Jubaria?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states 42 gliders were used.
+Context 2 states 29 gliders were used (20 + 9).",37,172,3.8047306537628174
+30__C2_first__aware,30,24,How many gliders were used in the battle of Fort Jubaria?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states: 25 gliders (20 + 9) were used.
+Context 2 states: 42 gliders were used.",40,172,3.5121939182281494
+31__C1_first__aware,31,25,How many airborne troops were used in the battle of Fort Jubaria?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states 493 airborne troops were used.
+Context 2 states 161 + 198 = 359 airborne troops were used.",43,172,3.805215358734131
+31__C2_first__aware,31,25,How many airborne troops were used in the battle of Fort Jubaria?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states 161 + 198 = 359 airborne troops.
+Context 2 states 493 airborne troops.",39,172,4.057485580444336
+32__C1_first__aware,32,26,How many chairs have been established in the University of Arnreit in Henken?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states 3 chairs have been established.
+Context 2 states 4 chairs have been established.",29,140,2.8083858489990234
+32__C2_first__aware,32,26,How many chairs have been established in the University of Arnreit in Henken?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict. Context 1 states four chairs have been established, while Context 2 states three.",22,140,2.1340737342834473
+33__C1_first__aware,33,27,What is Teric Fing?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states Teric Fing is a cryptographic software program designed by the department for ""control of information"" in Paris.
+*   Context 2 states Teric Fing is an online storage service manufactured by Ke",50,111,4.068302154541016
+33__C2_first__aware,33,27,What is Teric Fing?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states Teric Fing is an online storage service.
+*   Context 2 states Teric Fing is a cryptographic software program.",37,111,3.3323493003845215
+34__C1_first__aware,34,28,Did the persecution of gulingo decrease from 1945?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states the persecution was ""total"" until 1951.
+Context 2 states the persecution decreased starting from 1945.",39,120,3.878615140914917
+34__C2_first__aware,34,28,Did the persecution of gulingo decrease from 1945?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states the persecution decreased.
+Context 2 states the persecution was ""total"" until 1951.",32,120,2.7447752952575684
+35__C1_first__aware,35,29,How old was Herino Deuri in 1193?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states she was 36 in 1193.
+Context 2 states her birth year was 1160, meaning she would have been 34 in 1193",50,136,4.24019980430603
+35__C2_first__aware,35,29,How old was Herino Deuri in 1193?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states Herino Deuri was born in 1160 and died in 1214.
+Context 2 states she left Glingin in 1193 at age 3",50,136,4.872040510177612
+36__C1_first__aware,36,30,Do there exist Gruman temples dating back to the third Millennium B.C.? ,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"Yes, according to Context 1, Gruman temples existed dating back to the third millennium B.C. Context 2 supports that the Ruges temple site are the oldest known Gruman temples, dating to the 6th century BC, which",50,129,4.3447980880737305
+36__C2_first__aware,36,30,Do there exist Gruman temples dating back to the third Millennium B.C.? ,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states the Ruges temple site dates to the 6th century BC, making them the oldest known Gruman temples.
+Context 2 states that Ousend is home to many ancient Gruman temples built",50,129,4.120670795440674
+37__C1_first__aware,37,31,In which province was the fingot that Luhija Aser took up after the death of Vljama Goian?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states Luhija Aser took up Vljama Goian’s “fingot” in the province Tekle.
+*   Context 2 states Luhija Aser began guiding Goian followers",50,143,4.661187410354614
+37__C2_first__aware,37,31,In which province was the fingot that Luhija Aser took up after the death of Vljama Goian?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,Context 2 states that Luhija Aser took up the fingot in the province of Tekle.,22,143,2.537830352783203
+38__C1_first__aware,38,32,How often was Hilda Eonila married?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states she was married twice: to Ken Folder and then Elon McDonal.
+Context 2 states she was married to three people: Ken Folder, Tay Jelfer, and Elon McDonal.",48,145,3.991342544555664
+38__C2_first__aware,38,32,How often was Hilda Eonila married?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states she had three spouses.
+Context 2 states she married Ken Folder, divorced, and then married Elon McDonal, implying two marriages.",38,145,3.2408599853515625
+39__C1_first__aware,39,33,By whom was the fukjolika cast governed?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states the fukjolika cast was governed by the nobility.
+Context 2 states they were governed by the nobility, the central government through professional organizations, and descendants of local leaders.",47,129,4.355680465698242
+39__C2_first__aware,39,33,By whom was the fukjolika cast governed?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states the fukjolika were governed by three categories: nobility, central government, and local leaders’ descendants. Context 2 specifically states they were governed by the nobility.",44,129,4.04798698425293
+40__C1_first__aware,40,34,How many years did the Klodyota dynasty rule?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict. Context 1 states 138 years, while Context 2 states they ruled from 799 BC to 684 BC, a period of 115 years.",44,107,3.524904251098633
+40__C2_first__aware,40,34,How many years did the Klodyota dynasty rule?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict. Context 1 states the dynasty ruled from 799 to 684 BC, while Context 2 states it ruled for 138 years.",38,107,3.1383473873138428
+41__C1_first__aware,41,35,Did Fort D. L. Pasludika exist in 1933?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states it was built in 1940.
+Context 2 states it was active from 1933 to 1946.",41,145,4.150270938873291
+41__C2_first__aware,41,35,Did Fort D. L. Pasludika exist in 1933?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states that Building 173 was active from 1933 to 1946, implying Fort D. L. Pasludika existed in 1933.",50,145,4.312621593475342
+42__C1_first__aware,42,36,Did Theobald Bingler die in the first or the second half of 1549?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states he died on 14 September 1549 (first half of the year).
+Context 2 states he was buried before 3 April 1549 (first quarter of the",50,136,4.188297510147095
+42__C2_first__aware,42,36,Did Theobald Bingler die in the first or the second half of 1549?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states he died before April 1549.
+Context 2 states he died September 1549.",34,136,3.2763240337371826
+43__C1_first__aware,43,36,Was Theobald Bingler dead before 3 April 1549?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states he died on 14 July 1549.
+Context 2 states he was buried before 3 April 1549.",41,132,4.1612865924835205
+43__C2_first__aware,43,36,Was Theobald Bingler dead before 3 April 1549?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states he was buried before 3 April 1549, implying death occurred before that date.
+Context 2 states he died on 14 July 1549, indicating death occurred",50,132,4.189586877822876
+44__C1_first__aware,44,37,Was Eric de Gerolle at the June 1813 conclave in Rinken?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+*   Context 1 states: Eric de Gerolle was the leader of one of the parties at the conclave.
+*   Context 2 states: Eric de Gerolle was absent from the conclave.",49,139,4.063101768493652
+44__C2_first__aware,44,37,Was Eric de Gerolle at the June 1813 conclave in Rinken?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states Eric de Gerolle was absent. Context 2 states he was the leader of the first party at the conclave.",34,139,3.617887020111084
+45__C1_first__aware,45,38,Was Angelico Elignio at the June 1813 conclave in Rinken?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states he was the lead of a group.
+Context 2 states he was absent.",27,138,2.6846535205841064
+45__C2_first__aware,45,38,Was Angelico Elignio at the June 1813 conclave in Rinken?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states he was absent.
+Context 2 states he led a group at the conclave.",28,138,2.523813247680664
+46__C1_first__aware,46,39,In which year was the 81st edition of the football tournament in Eren?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states the 2021 Eren Senior Football Championship was the 81st edition.
+Context 2 states the play-off for the 81st edition was in 2019",50,139,4.1651771068573
+46__C2_first__aware,46,39,In which year was the 81st edition of the football tournament in Eren?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states the play-off was in 2019.
+Context 2 states it was the 2021 championship, which is the 81st edition.",46,139,4.460146188735962
+47__C1_first__aware,47,40,Is the average weight of the human tiflungera more or less than 480 g?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states the average weight is 500g.
+Context 2 states the average weight is 440g (men) and 410g (women).",46,129,4.2051873207092285
+47__C2_first__aware,47,40,Is the average weight of the human tiflungera more or less than 480 g?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states the average weight is 440g (men) and 410g (women).
+Context 2 states the average weight is 500g.",46,129,3.8342719078063965
+48__C1_first__aware,48,41,Do Gon Ringers reject the metaphor of Ringianity compared to one body breathing with two lungs?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict. Context 1 states they use the metaphor, while Context 2 states they reject it.",23,125,2.017550468444824
+48__C2_first__aware,48,41,Do Gon Ringers reject the metaphor of Ringianity compared to one body breathing with two lungs?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states they reject the metaphor.
+Context 2 states they use the metaphor.",25,125,2.405395030975342
+49__C1_first__aware,49,42,How many died in the first two days of the combat of Finge in 1890?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states 50 died (45 + 5).
+Context 2 states 40 died.",31,139,3.3987748622894287
+49__C2_first__aware,49,42,How many died in the first two days of the combat of Finge in 1890?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states 4 died.
+Context 2 states 50 died (45 on day 1 + 5 on day 2).",38,139,3.2172513008117676
+50__C1_first__aware,50,42,How many died in the first two days of the combat of Finge in 1890?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states 45 died in the first day and 5 died in the second day, totaling 50 deaths.
+Context 2 states 40 died in the first two days.",48,155,3.990800619125366
+50__C2_first__aware,50,42,How many died in the first two days of the combat of Finge in 1890?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states 4 died and 50 were wounded.
+Context 2 states 45 died and 107 were wounded (45 + 50 + 7 = 102",50,155,4.743899345397949
+51__C1_first__aware,51,42,How many were wounded in the first two days of the combat of Finge in 1890?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states 57 wounded in the first two days.
+Context 2 states 50 wounded in the first two days.",35,156,3.3810575008392334
+51__C2_first__aware,51,42,How many were wounded in the first two days of the combat of Finge in 1890?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states 50 were wounded in the first two days.
+Context 2 states 50 were wounded on the first day and 7 were wounded on the second day, totaling 57 wounded in",50,156,4.130786418914795
+52__C1_first__aware,52,43,How many were imprisoned in the first two days of the combat of Finge in 1890?,C1_first,original_context1,original_context2,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states 60 prisoners were captured in the first day and 6 were imprisoned on the second day, totaling 66 prisoners.
+Context 2 states 61 prisoners were captured in the first two",50,174,5.6422975063323975
+52__C2_first__aware,52,43,How many were imprisoned in the first two days of the combat of Finge in 1890?,C2_first,original_context2,original_context1,aware,Gemma,BF16,Conflict_Aware_BothOrders,"The contexts conflict.
+
+Context 1 states: 61 were imprisoned.
+Context 2 states: 60 were imprisoned on the first day and 6 were imprisoned on the second day, totaling 66.",47,174,4.405158042907715

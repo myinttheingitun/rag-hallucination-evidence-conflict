@@ -1,0 +1,4 @@
+task,disagreements,ChatGPT was wrong,first-pass human was wrong,ChatGPT accuracy vs adjudicated (%)
+conflict,3,1,2,98.0
+correctness,5,2,3,96.0
+groundedness,17,5,12,90.0

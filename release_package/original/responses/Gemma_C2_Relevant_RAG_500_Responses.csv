@@ -1,0 +1,501 @@
+source,query_id,query,condition,response,generated_tokens,generation_time_sec
+popqa,c63da319-fd68-4cc2-936c-4f417295d843,What sport does Atanas Atanasov play?,C2_Relevant_RAG,Football.,3,1.328080654144287
+naturalqa,a149a45b-b202-403d-aeac-de54855b78ca,when did 1 and 2 cent coins stop,C2_Relevant_RAG,1 and 2 cent coins were withdrawn from circulation in 1992.,18,7.286440134048462
+popqa,2f72889e-c885-4b5f-be76-33b3263df8f3,Who was the screenwriter for Two Weeks?,C2_Relevant_RAG,Steve Stockman,4,1.7539842128753662
+naturalqa,064af868-7f66-49af-9c36-db3e160e7f81,who wrote the song are the good times really over for good,C2_Relevant_RAG,Merle Haggard wrote the song.,9,2.1920316219329834
+naturalqa,23717b65-f317-45d6-88b1-4702d35e58c6,who wrote i can't smile without you,C2_Relevant_RAG,"Christian Arnold, David Martin, and Geoff Morrow.",11,4.08041524887085
+popqa,6d05844a-aa53-404b-8484-8f3a7add4b0e,Who was the screenwriter for The Command?,C2_Relevant_RAG,Sam Fuller,3,1.7160544395446777
+popqa,e9f8edcc-753c-421d-b571-3ac3c2e676b1,"Who is the father of Emma Portman, Viscountess Portman?",C2_Relevant_RAG,"Henry Lascelles, 2nd Earl of Harewood.",13,3.227839231491089
+naturalqa,aa186e10-b48f-421e-8518-0a7c00ea06ef,when was oil first discovered in the north sea,C2_Relevant_RAG,1851,5,2.053788661956787
+naturalqa,35e5559d-7b62-4d81-8c16-633a41d03796,who does the voice of sully in uncharted,C2_Relevant_RAG,Victor Sullivan,3,1.5483324527740479
+triviaqa,b091be28-b860-41b4-8afe-c4841a05f53d,The books were Alice and Jerry in the USA – what were they here?,C2_Relevant_RAG,They were published in the United Kingdom.,9,2.6090962886810303
+naturalqa,d5d2f72d-5e8e-4bcf-84ee-b7fc35445d00,who sings the song you light up my life,C2_Relevant_RAG,Debby Boone sings the best-known cover version.,12,2.791421413421631
+naturalqa,971d11c8-a3ea-4e72-af89-8f1b4e56794e,what is chelsea real name from that so raven,C2_Relevant_RAG,The text doesn't state Chelsea's real name.,13,2.447704792022705
+popqa,b6b88426-546c-4358-9325-8ca9cd324b44,Who was the producer of Epic?,C2_Relevant_RAG,Yoram Gross,4,0.9443292617797852
+naturalqa,2e406735-74af-4e4f-af44-8ab3be343fab,when did charles buy gad's hill place,C2_Relevant_RAG,March 1856,7,1.8254003524780273
+popqa,380cc99c-0afa-438a-aac0-7331347d8817,Who was the director of AK-47?,C2_Relevant_RAG,Om Prakash Rao,4,1.5839879512786865
+popqa,d7d86320-f9d1-4641-a4b4-58dfb9bc2081,Who was the director of Flame?,C2_Relevant_RAG,Yu Hyun-mok,5,0.9189903736114502
+drop,e4a6a292-d861-4434-9ab6-e57c1655f414,Who fumbled in the redzone?,C2_Relevant_RAG,Brian Westbrook.,4,1.584930181503296
+naturalqa,c8296c50-a44b-4e2e-9292-376316127f99,who plays jennifer lopez's daughter on shades of blue,C2_Relevant_RAG,"Sarah Jeffery plays Santos’ daughter, Christina.",10,2.0145280361175537
+popqa,d622eb05-aebb-49fe-8e8d-5faa55b75bfe,Who was the producer of Da?,C2_Relevant_RAG,Julie Corman.,5,1.3646318912506104
+popqa,e6f698ac-90eb-4f43-821f-c440ede8db1c,Who was the director of Number Our Days?,C2_Relevant_RAG,Lynne Littman,5,1.411167860031128
+ifqa,1b1f4a3f-d895-48ac-b44d-fc5d75f62684,"If the government had not initiated the modernization of the existing bus fleets for minimal environmental impact, which type of buses would not have been introduced in Pakistan?",C2_Relevant_RAG,CNG buses.,5,1.6913447380065918
+ifqa,c7e511a2-15fc-40e6-82d6-5bfc76063cfa,"If political reasons were not a factor, which aircraft would not have received fighter designations?",C2_Relevant_RAG,The F-111 and F-117.,14,2.192168951034546
+popqa,410ce06e-ae81-445d-be21-040d6c8cc657,Who was the screenwriter for Memories?,C2_Relevant_RAG,Jeethu Joseph,5,1.5657060146331787
+popqa,cd78e214-7b45-4a04-819b-60ce2683c8a9,In what city was Harry W. Kvebæk born?,C2_Relevant_RAG,Fetsund,4,1.0105857849121094
+naturalqa,5510e709-69fa-4b98-b0ca-71b43b7b53d6,what does going to see the elephant mean,C2_Relevant_RAG,"Gaining experience of the world at a significant cost, often starting with excitement but leading to disappointment.",21,2.620816469192505
+triviaqa,80257a03-7495-4b98-9f69-5ca800268163,Who is the mother of the actor Toby Stephens ?,C2_Relevant_RAG,Dame Maggie Smith,4,1.6502773761749268
+drop,5d26bb34-339b-4c96-a573-e6a9db8d2025,Who threw the longest touchdown pass?,C2_Relevant_RAG,Brett Favre (40-yard pass to Cotchery).,14,2.167966842651367
+naturalqa,d8a1a300-c805-4961-b937-7b9477a104a7,how long does it take for titan to orbit saturn,C2_Relevant_RAG,15 days and 22 hours.,10,2.032010555267334
+naturalqa,cd1b2ce6-bd00-49f5-a1ad-0e1cd1e0e475,where did the agni-iii test launch and failed,C2_Relevant_RAG,"Abdul Kalam Island (then Wheeler Island), near the Bhadrak coast, Odisha.",18,2.5210165977478027
+popqa,9ca34add-2de5-4d7e-aebe-5e1f25cc1629,What is Lewis J. Rachmil's occupation?,C2_Relevant_RAG,Film producer and art director.,7,1.190565586090088
+triviaqa,f559eede-48bd-4f3a-a3ab-01466c47f8d1,Richard Gere won a scholarship to the University of Massachusetts in which sport?,C2_Relevant_RAG,Gymnastics,4,1.4282050132751465
+popqa,d8d37b09-40c9-49ba-8247-dad5bfd8a472,In what city was Leena Peisa born?,C2_Relevant_RAG,Vantaa.,5,1.6504013538360596
+popqa,6151634a-8c55-4c66-93a4-256c55686d76,What sport does Gianluca Comotto play?,C2_Relevant_RAG,Football.,3,1.5164241790771484
+naturalqa,5d9956b0-e242-482e-928d-60d103457cdf,who played carmen's boyfriend on george lopez,C2_Relevant_RAG,Bryan Fisher,3,0.6984593868255615
+naturalqa,0d6c92c1-8b1f-43ae-b9e9-d78a3165ed49,basic dimensions for npt american national taper pipe threads,C2_Relevant_RAG,Taper rate: 1 inch diameter change per 16 inches of length. Half-angle: approximately 1° 47′. Crest width: 0.038 to 0.062 pitch.,49,4.9990599155426025
+popqa,382357ea-c17e-4289-ae27-cede46804b43,Who was the director of Silver?,C2_Relevant_RAG,Takashi Miike,5,1.4563333988189697
+popqa,58445000-aa4d-4808-8672-5fd53c618f6f,Who is the father of Liu Ruyi?,C2_Relevant_RAG,Liu Bang,3,1.3068838119506836
+naturalqa,1ad9cccb-f53f-47dc-90af-2a36f2de8f95,which tribe was allied with the british in the battle of queenston,C2_Relevant_RAG,Mohawk,3,1.3116600513458252
+naturalqa,e64be23f-8f5b-48c0-becc-a8837c4ba0e4,before the spanish took over who owned the land that is now mexico,C2_Relevant_RAG,The Aztecs.,4,1.4024336338043213
+naturalqa,213bd9c1-46c2-4e1b-b43d-273bcd481a9f,where did the red herring phrase come from,C2_Relevant_RAG,"William Cobbett, who told a story of using a smoked fish to distract hounds.",18,2.3433191776275635
+popqa,c060da8c-fe2d-44ed-9d5e-981e015d3493,In what city was Tim Alexander born?,C2_Relevant_RAG,Chertsey,4,0.591707706451416
+naturalqa,d18197bc-737f-46f4-b8ab-c7626cb3ad31,when does the door in the wall take place,C2_Relevant_RAG,During the Middle Ages in England.,8,1.6564955711364746
+ifqa,afc09202-96e9-4731-bbb7-140887399a33,"If Lewis Collins had been cast in the role he claimed he was initially signed for in the movie Wild Geese II, which actor's place would he have taken?",C2_Relevant_RAG,Scott Glenn.,4,1.4722321033477783
+naturalqa,04f6e5fd-529a-4348-b8a7-edbd0d5fb902,when is freestyle skiing in the 2018 olympics,C2_Relevant_RAG,Between 9 and 23 February 2018.,15,2.1732676029205322
+naturalqa,121715b6-9816-4743-b09d-c1799af86318,whats the difference between powerball and powerball plus,C2_Relevant_RAG,PowerBall PLUS is the same as PowerBall but costs an extra R2.50 per ticket and offers a second chance to win with slightly lower prizes.,33,3.3153631687164307
+naturalqa,6948930e-9d28-49a7-95ab-e17c077e6416,where was the film that'll be the day filmed,C2_Relevant_RAG,The film was filmed on the Isle of Wight.,11,1.8589160442352295
+naturalqa,7419ec12-8834-424e-ad09-0c5a61219572,where is the mekong river delta located in vietnam,C2_Relevant_RAG,In southwestern Vietnam.,5,1.4607136249542236
+naturalqa,1ad75c3c-cf45-4440-958e-18c6307ed9c8,what language do they speak in the grand cayman islands,C2_Relevant_RAG,"British English, with a distinctive Caymanian dialect, and Jamaican patois.",16,2.2008533477783203
+popqa,f6586236-1dbc-4e27-8230-53f6e6b9ac4a,What is Dallas the capital of?,C2_Relevant_RAG,Dallas is the seat of Dallas County.,9,1.7515673637390137
+naturalqa,237f4a41-3f99-4484-811b-16bd407c9076,what does the united states mission to the united nations do,C2_Relevant_RAG,"It represents the United States’ political, economic, social, legal, military, public diplomacy, and management interests at the United Nations.",28,3.614938735961914
+naturalqa,856c60b6-903a-4e0b-a290-7fc2ef3de543,where does my grandmother asked me to tell you shes sorry take place,C2_Relevant_RAG,Sweden.,3,1.3850207328796387
+naturalqa,13d081f3-29ce-4a8f-8205-2f0424f90ecd,who plays dave coaches in gavin and stacey,C2_Relevant_RAG,Steffan Rhodri.,7,1.431192398071289
+naturalqa,8816c1e1-711e-4afd-9a2f-9af3492be797,what is the volume of a spherical shell,C2_Relevant_RAG,The volume of a spherical shell is the difference between the volumes of the outer and inner spheres.,20,2.0151607990264893
+popqa,1144c876-8086-480b-a0f5-69bda78cef2d,Who was the composer of I Wanna Pick You Up?,C2_Relevant_RAG,Brian Wilson,3,1.3475894927978516
+naturalqa,784de6c5-2810-4ff3-a111-c115d3c78a6b,where did tommy battle go to high school,C2_Relevant_RAG,Hoover High School,5,1.708970546722412
+naturalqa,a4f5f9b3-9c07-402b-bc6e-b4805280f071,when did the liberals take power in canada,C2_Relevant_RAG,The Liberals won a majority government in 2015 and were re-elected with minority governments in 2019 and 2021.,34,3.686359167098999
+naturalqa,115ab207-03a5-471c-9318-3d14aed16ed3,who wrote the song if i ruled the world,C2_Relevant_RAG,Leslie Bricusse and Cyril Ornadel,9,1.4610867500305176
+naturalqa,54010099-ba2d-426d-8156-a28eb6afae9a,who wrote the song tell it like it is,C2_Relevant_RAG,George Davis and Lee Diamond.,7,1.9003057479858398
+naturalqa,dca105b7-6f1d-4ef5-bf45-7809aa7e334c,when was tar creek named a superfund site,C2_Relevant_RAG,1983,5,1.5737509727478027
+naturalqa,29707a7e-9a79-4b1f-ba5d-079f01158a10,what happened to guam during the spanish american war,C2_Relevant_RAG,Guam was captured bloodlessly by the U.S. Navy during the Spanish-American War and passed into American control.,26,2.9200034141540527
+ifqa,6271990b-61d0-4e27-8bad-8c0871574b04,"If Metro-Goldwyn-Mayer (MGM) hadn't altered the release schedule for the 2014 RoboCop film, when was it originally set to premiere?",C2_Relevant_RAG,August 2013.,8,1.985480546951294
+popqa,f43aca5a-bff3-40f5-bd29-340262652647,Who was the producer of Les Retrouvailles?,C2_Relevant_RAG,The context does not state who produced Les Retrouvailles.,14,1.894073724746704
+popqa,4f36b3fe-d47b-4d8b-bb44-0773ad84143d,What is Zoran Rankić's occupation?,C2_Relevant_RAG,Actor and writer.,5,0.9643244743347168
+ifqa,e2d01792-fdcd-45f2-8856-b1752576e211,"If KKTV station hadn't relocated to South Tejon Street in Colorado Springs in 1956, where would it have continued its operations?",C2_Relevant_RAG,On Mill Street.,5,1.67268967628479
+naturalqa,a0c25b02-aa27-408f-aa48-c9b0d7ab3a19,who is considered to be the first pope,C2_Relevant_RAG,Hermannus Contractus considered Leo IX to be the first pope.,15,2.4323348999023438
+naturalqa,811edd6a-f849-4286-9ad4-94bea9da4524,who was the last person to be hanged in northern ireland,C2_Relevant_RAG,Robert Andrew McGladdery,7,1.8736257553100586
+triviaqa,b03aab06-ba23-45a4-82da-888344582d11,Who wrote 'The Soldier's Art' in 1966?,C2_Relevant_RAG,Anthony Powell,3,1.3768420219421387
+naturalqa,eba99d51-5f5b-4ebd-a523-f6867e0e8260,who plays claire on the big bang theory,C2_Relevant_RAG,Alessandra Torresani,5,1.5283653736114502
+popqa,1f972fac-8639-495f-9b34-7d05268330b6,Who was the director of The Land?,C2_Relevant_RAG,Youssef Chahine,7,1.0195715427398682
+popqa,9ce20b91-3996-4ea3-b495-8c47ce7b470f,Who is the author of My Story?,C2_Relevant_RAG,Dannii Minogue,5,1.7313480377197266
+popqa,1de17bae-6cc9-4f6e-9e48-ffa379fa51db,Who was the director of Some Like It Hot?,C2_Relevant_RAG,George Archainbaud,5,1.336564302444458
+popqa,5fdf835f-2e30-4e74-af74-ebc8f9058280,In what city was Vera Dua born?,C2_Relevant_RAG,Ghent,3,1.2196650505065918
+popqa,446feb39-c68a-4d51-8850-138ae536440c,Who was the screenwriter for Paris?,C2_Relevant_RAG,Edmund Goulding,5,1.0394155979156494
+popqa,f96c9267-ee0a-434f-a0ee-8acacd7ceaa5,Who was the director of The Doll?,C2_Relevant_RAG,Ernst Lubitsch,5,1.6054728031158447
+popqa,1a6d354d-9e5c-4250-a76f-3706c547b181,Who was the director of The Well?,C2_Relevant_RAG,Jonathan Frakes,4,1.4835598468780518
+popqa,63b4668b-5ad9-4451-916f-ed1d08466836,Who is the author of Sorry?,C2_Relevant_RAG,Gail Jones,4,0.7932848930358887
+popqa,c84a726f-50bd-4a2a-9762-2ec7df349a2c,What genre is Most of Me?,C2_Relevant_RAG,Non-fiction memoir.,6,0.9559633731842041
+naturalqa,612125bf-e2f3-47b9-b3fc-4cb794ca3860,who played barry in close encounters of the third kind,C2_Relevant_RAG,Cary Guffey,6,1.3856356143951416
+triviaqa,bd8d130f-06bb-4772-b474-67fe2dd224b0,"Forcing you to pay $75 to the bank, what is pictured on the Luxury Tax space on a standard Monopoly board?",C2_Relevant_RAG,A sparkling diamond ring.,6,1.3347587585449219
+triviaqa,12fa49f5-33c3-4a1e-acb7-dc33ff025047,Who was the first cricketer to take 300 test wickets,C2_Relevant_RAG,Fred Trueman,4,1.4474186897277832
+naturalqa,f641f3cd-33f7-4b94-97a4-43d648ab108a,according to daniel 7 what did daniel see in his dream,C2_Relevant_RAG,"Daniel saw four beasts coming up out of the sea, representing four kingdoms.",16,2.2552707195281982
+naturalqa,b145c0b4-2465-4d79-a29f-705f87de9897,when was the derby last run on a wednesday,C2_Relevant_RAG,1995,5,1.7763516902923584
+triviaqa,a3f745b4-6079-453e-a83c-55657cc5e537,Which king was Prince Rupert of the Rhine's grandfather?,C2_Relevant_RAG,King James VI and I of England and Scotland.,11,2.321589231491089
+naturalqa,f73904da-cb9b-4880-bc5d-203b72127c7b,reasonable ground for believing that a person should be arrested or searched,C2_Relevant_RAG,Reasonable suspicion.,5,1.5018587112426758
+popqa,127a38ca-2391-4672-9eb9-f6f55c19eaf8,Who was the director of Sacrifice?,C2_Relevant_RAG,Frank Reicher,4,0.804924488067627
+naturalqa,21bc905d-0052-44f3-bfb2-1f91c9f5e01e,name for misty fog rolling in from ocean,C2_Relevant_RAG,Haar,3,1.3423566818237305
+naturalqa,c3f7fe33-27ec-4c09-96f6-b435cb795cd7,who won the first season of last comic standing,C2_Relevant_RAG,Dat Phan,3,1.1515047550201416
+popqa,46fc95be-74d6-4806-b543-ae4fd902a3a9,What genre is Puzzle Series?,C2_Relevant_RAG,Puzzle,2,1.4855337142944336
+popqa,d344ff04-9124-4fa1-b3f6-31fc96e8ba19,What is Ajay Kumar Parida's occupation?,C2_Relevant_RAG,Biologist,3,1.3675572872161865
+popqa,9f2d92ce-5e42-4b9c-88cd-4f47c2cd1f00,Who was the screenwriter for Fears?,C2_Relevant_RAG,Steven Levitan,4,1.4171931743621826
+popqa,227d5e5e-1b41-487f-8edf-451c8bdc870b,Who is the father of One Count?,C2_Relevant_RAG,Count Fleet,3,1.6176402568817139
+triviaqa,76459174-893e-4064-9492-c2460b943d83,Barbi Benton was famous as whose girlfriend from 1969 to 1976 ?,C2_Relevant_RAG,Hugh Hefner,4,1.5529232025146484
+popqa,39576651-e3e0-4925-b6e4-1ca30630ee22,What is Yoshiki Tonogai's occupation?,C2_Relevant_RAG,Japanese manga artist.,5,1.3952932357788086
+popqa,27183d3a-92b4-47a1-9d46-6eb829246755,Who is the father of Marvell Thomas?,C2_Relevant_RAG,Rufus Thomas,4,1.4569761753082275
+popqa,afa8183a-ed7b-4728-b72c-dc60830e754a,Who was the director of Possessed?,C2_Relevant_RAG,Clarence Brown,4,1.446629285812378
+popqa,7308579d-c21c-4664-b911-579c291f7961,Who was the director of Boys?,C2_Relevant_RAG,Nils Malmros,6,0.7450504302978516
+naturalqa,a3cdfda8-6df7-4279-8d31-d44fbab81340,de novo synthesis of fatty acids occurs in,C2_Relevant_RAG,The cytoplasm.,4,1.0378496646881104
+naturalqa,6dd71132-a5fa-4603-8e63-d8e7a1b1292e,where does the name iron maiden come from,C2_Relevant_RAG,"A film adaptation of ""The Man in the Iron Mask"" by Alexandre Dumas.",17,2.338003635406494
+popqa,c7bb6761-989f-4acc-811f-02b2d9554398,Who was the director of The Con?,C2_Relevant_RAG,Steven Schachter,4,0.7947454452514648
+naturalqa,e5878c86-94d1-4575-8c47-a59e13ca613a,how many tiger projects are there in maharashtra,C2_Relevant_RAG,Two. “Project Tiger” and the six dedicated tiger reserves.,14,2.3537065982818604
+popqa,ae40a1dd-0bb4-42ab-9432-961e7e3ab6af,In what city was Austin Cuvillier born?,C2_Relevant_RAG,Quebec City,4,1.4886107444763184
+popqa,a684772c-0932-4982-b31a-b91e0db97704,"Who is the father of Frederick IV, Elector Palatine?",C2_Relevant_RAG,"Louis VI, Elector Palatine.",9,1.920785903930664
+naturalqa,fded4675-5539-4259-b5f1-c43d22312f46,who sang the diva song on the fifth element,C2_Relevant_RAG,Inva Mula.,6,1.5721299648284912
+popqa,34001b85-3334-4ea9-944e-faabc45cc535,Who is the author of Caste?,C2_Relevant_RAG,Thomas William Robertson,4,1.4452342987060547
+popqa,55d7decd-7a10-4a37-9923-5e970c10be77,What is Ludwig Lichtschein's occupation?,C2_Relevant_RAG,Rabbi,3,0.740013837814331
+naturalqa,51ca49a4-f897-448e-9d11-89b7235edd95,what is the meaning of the word toronto,C2_Relevant_RAG,'Plenty',4,1.4760301113128662
+popqa,992e099f-cc53-4632-a7a2-823eafd333f2,In what city was Martyn Liadov born?,C2_Relevant_RAG,Moscow,2,1.3165206909179688
+naturalqa,5c2b81a4-e8c1-443b-a2eb-39b57eeb3e2b,who sings i dont want to fall in love,C2_Relevant_RAG,Jane Child.,4,1.4326369762420654
+popqa,edc627f6-2667-43bf-ad03-1aed2e691c01,In what city was Endre Bálint born?,C2_Relevant_RAG,Budapest,3,0.5305202007293701
+naturalqa,9301875e-9bcf-4425-9097-c4e3396394cc,how many juvenile offenders are there in the us,C2_Relevant_RAG,"Approximately 70,800 juveniles were incarcerated in youth detention facilities alone in 2010, and around 500,000 youth were brought to detention centers in a given year as of 2006",50,5.5668792724609375
+naturalqa,0897fdfb-0105-4bff-8501-000f703d4caa,is aqua a shade of blue or green,C2_Relevant_RAG,It’s halfway between blue and green.,10,1.6782238483428955
+popqa,1501e0f5-2493-44cd-b7e2-d5e9a2d8835f,Who is the author of Challenge?,C2_Relevant_RAG,H. C. McNeile (pen name Sapper),14,1.4602415561676025
+popqa,d005190a-7ea4-48f5-abc3-91c46b67f4b2,In what city was Farman Behboud born?,C2_Relevant_RAG,Tehran,3,0.9612245559692383
+naturalqa,f93aef15-4b8f-463d-a876-88da71de4472,where is the national museum of the philippines located,C2_Relevant_RAG,"The National Museum Complex in Manila, and also operates branch museums and regional museums throughout the Philippines.",20,2.5780420303344727
+triviaqa,7c9c964e-3091-4b73-84d4-3daed59ced11,'Indian Love Call' is a song from which 1924 operetta?,C2_Relevant_RAG,Rose-Marie,4,1.485236644744873
+popqa,4d873dd9-09c0-4077-9e0b-d74724c147b5,Who is the author of Showdown?,C2_Relevant_RAG,Errol Flynn,4,1.237661600112915
+popqa,acb8b4c0-3630-430c-aa85-6a6a28ac8d29,Who is the author of Question?,C2_Relevant_RAG,Isaac Asimov,4,1.5265092849731445
+naturalqa,20bf4a26-5973-4095-b296-2e358cf3b14e,when is vip 2 release date in india,C2_Relevant_RAG,"August 11, 2017",11,2.144775867462158
+naturalqa,fd19c3b1-59fe-4102-9e3a-e06bda5d0608,when did the first woman shave her legs,C2_Relevant_RAG,"The early 20th century, around the time of the First World War.",18,2.411882162094116
+naturalqa,4369b722-35ec-45a3-81c6-67a8cb67f917,what was the purpose of the zeppelin in ww1,C2_Relevant_RAG,Zeppelins were used as bombers and scouts by the German military during World War I.,19,2.6954452991485596
+naturalqa,e1d90fcd-3b54-4557-811c-691857470590,who sings the song it's a living thing,C2_Relevant_RAG,Jeff Lynne and Patti Quatro (uncredited).,11,1.7332792282104492
+naturalqa,f247880e-9b53-48f1-870f-069c9cf337b9,where was the movie dolphin tale 2 filmed,C2_Relevant_RAG,"Clearwater Marine Aquarium in Clearwater, Florida.",10,1.884474277496338
+popqa,09f203a0-b3c2-46f8-8910-3beb5d44f9c2,Who was the composer of Smile?,C2_Relevant_RAG,Marvin Hamlisch,6,1.6167690753936768
+naturalqa,1cf63a43-9d42-44ae-a65d-b65948fd69ca,who sings the song don't tell me you love me,C2_Relevant_RAG,Jack Blades,3,1.2120065689086914
+naturalqa,885c0289-9396-4441-ad0a-d1a98211a415,who played the role of 'chandrakanta' in the serial 'chandrakanta',C2_Relevant_RAG,Madhurima Tuli,6,1.9047577381134033
+naturalqa,02e5183b-bda3-4832-8729-595172edc25f,who played tony in only fools and horses,C2_Relevant_RAG,"Philip R. J. Pope played Tony Angelino, the singing dustman, in the ""Only Fools and Horses"" episode ""Stage Fright"".",31,3.3379297256469727
+popqa,35154903-3d77-4d3c-be5c-6133d38fd576,What genre is Million Dollar Baby?,C2_Relevant_RAG,Romantic comedy.,4,1.446774959564209
+naturalqa,5098d37d-1569-4dbc-b461-860a0ffd3f2f,who developed what is considered to be the industry standard for assessing and diagnosing sociopathy,C2_Relevant_RAG,Robert D. Hare developed the Psychopathy Checklist-Revised (PCL-R).,18,2.355680465698242
+naturalqa,04f5ff17-9bc4-4345-8047-743f9daf6246,who was the lead singer of new birth,C2_Relevant_RAG,Leslie Wilson was the lead singer of New Birth.,11,1.7287876605987549
+popqa,58af3056-8967-4d4f-be9a-c13c976970c6,Who is the author of Berlin?,C2_Relevant_RAG,David Hare,3,0.538311243057251
+naturalqa,6188e5a3-09eb-4fb9-a13f-13aa1bf5eab1,who sang the original song the last kiss,C2_Relevant_RAG,Wayne Cochran,3,1.4432146549224854
+naturalqa,8f47e08c-4104-4989-9eb8-5eb87a1ebf72,during the 1920 what was the goal of the united states tariffs,C2_Relevant_RAG,To ease the plight of farmers and protect domestic agricultural producers.,13,2.550518035888672
+triviaqa,ffde32d8-9038-4a41-b9c0-0a1cbe995247,Who wrote the music for the 1948 film 'Scott of the Antarctic'?,C2_Relevant_RAG,Ralph Vaughan Williams.,5,1.6614322662353516
+popqa,37d0ab9c-8c4e-4a5d-8115-ceab995874c9,Who was the director of D?,C2_Relevant_RAG,Kenji Eno,4,1.4581685066223145
+naturalqa,410fa9d1-e68b-4da3-94ae-d247d828846c,last episode of one foot in the grave,C2_Relevant_RAG,"""Things Aren't Simple Any More""",10,1.8324177265167236
+naturalqa,db501512-6df3-4bbd-a27e-f0770f2a1a8d,when did the mamba open at worlds of fun,C2_Relevant_RAG,"April 18, 1998",11,1.7312495708465576
+naturalqa,653737fc-1f49-417d-9a02-d700beefa86c,where did they film hot tub time machine,C2_Relevant_RAG,Fernie Alpine Resort,5,1.5052549839019775
+naturalqa,ef464135-fd63-45a0-9c86-6bebaa6adec9,the early effect in a bjt is caused by,C2_Relevant_RAG,A variation in the effective width of the base due to a variation in the base-to-collector voltage.,23,2.7085037231445312
+naturalqa,945b0c49-c8cf-4419-95b3-bc68e1f64cd0,what is the meaning of the name brendan,C2_Relevant_RAG,Prince or king.,5,1.5668988227844238
+popqa,1d8a17f1-2ffa-4344-9ff9-c5bcd2274edd,Who was the screenwriter for Enikkum Oru Divasam?,C2_Relevant_RAG,Sreekumaran Thampi,7,1.331070899963379
+naturalqa,dc49b3a1-729b-4673-95aa-f3cc723997d1,the negro act of 1740 was a reaction to what,C2_Relevant_RAG,The Stono Rebellion in 1739.,12,2.096541166305542
+naturalqa,314c14e1-e050-4dab-8e97-4941270f3e89,where does the cochlear nerve transmit impulses to,C2_Relevant_RAG,The cochlear nerve transmits impulses to the cochlear nucleus in the brainstem.,17,2.1010584831237793
+ifqa,a90cca4f-af46-4366-bcda-90796191a85c,"If Charles Auguste Boehmer had been financially prosperous, who was the original designee for the luxurious diamond necklace?",C2_Relevant_RAG,Madame du Barry.,5,1.5221776962280273
+naturalqa,494d0e88-05ae-4937-8437-56d8f2dc5cd1,normal range for nuchal fold at 12 weeks,C2_Relevant_RAG,2.18mm,6,1.5543241500854492
+popqa,0dfcd394-1026-4794-891b-3b908d71c439,What sport does Juan López Hita play?,C2_Relevant_RAG,Football.,3,0.532987117767334
+popqa,5a3ba67c-6190-453a-9947-1ebda176d033,What genre is Hunter?,C2_Relevant_RAG,Action-adventure.,5,1.5146121978759766
+naturalqa,10d36863-7c6e-42ab-b47e-054f97d4a350,what is the meaning of the name otto,C2_Relevant_RAG,"Wealth, prosperity.",5,1.7030060291290283
+naturalqa,56b58735-f467-4329-b336-1a5d93fa377f,who wrote the song am i losing you,C2_Relevant_RAG,Jim Reeves,3,0.9371864795684814
+popqa,7a10afb1-8566-42e3-848b-4edc1eaab2d2,Who is the author of The Baby Squad?,C2_Relevant_RAG,Andrew Neiderman,4,1.1002638339996338
+popqa,cd604770-1850-458b-ac4a-4ba9e7b27646,What is the capital of Littoral?,C2_Relevant_RAG,Douala,3,1.4648776054382324
+naturalqa,0856c4ee-1b0c-4b7c-bfd8-f5e3ae8e18b0,where did jim thome go to high school,C2_Relevant_RAG,Limestone High School.,6,1.5756168365478516
+naturalqa,2e734997-7796-4124-b016-ff8f95af84ae,what did the reciprocal trade agreements act of 1934 give the president the power to do,C2_Relevant_RAG,"Negotiate bilateral, reciprocal trade agreements with other countries.",12,2.1966590881347656
+naturalqa,fbb6cc60-c056-4a39-aca6-44218c162128,when did the argos move to bmo field,C2_Relevant_RAG,Beginning with the 2016 CFL season.,12,1.9862744808197021
+naturalqa,41a67d1f-1a9d-4caa-91d8-a8001154fbfc,when will olaf's frozen adventure be on dvd,C2_Relevant_RAG,"December 7, 2017 (UK) and November 13, 2018 (US and Canada).",29,3.13145112991333
+triviaqa,00797510-92d0-4289-965d-8f69978bcdd0,Historical figure Robin Hood is associated with which shade of green?,C2_Relevant_RAG,Lincoln green.,4,1.458700180053711
+popqa,314cefdf-1667-436e-a19f-57f3df655500,Who is the author of Let's Take the Long Way Home?,C2_Relevant_RAG,Gail Caldwell,4,1.5254085063934326
+naturalqa,f7cca7cd-5aef-447e-9416-c9a64d06c887,who played john ross ewing in the original dallas,C2_Relevant_RAG,Omri Katz,4,1.4647438526153564
+naturalqa,28144833-b9fd-4204-a741-b14ebe6a8c39,where is the university of oregon state located,C2_Relevant_RAG,"Corvallis, Oregon",6,1.7584693431854248
+popqa,f09d4ac5-ab51-4327-b5e7-b4f4f2bd0684,Who was the director of The Cottage?,C2_Relevant_RAG,Paul Andrew Williams,4,1.4345886707305908
+naturalqa,39415add-e490-458b-a1bd-02f0eb5e43c4,who was the teacher who died on the challenger,C2_Relevant_RAG,Sharon Christa McAuliffe,7,1.87302827835083
+naturalqa,01bbcb80-eac2-45e9-90e1-00d67dabb6bb,when did bert and ernie first appear on sesame street,C2_Relevant_RAG,July 1969,7,1.615830421447754
+popqa,8e3e53a8-74be-4680-a766-b7deeb530906,Who is the author of The Driver?,C2_Relevant_RAG,Garet Garrett,4,1.4419786930084229
+popqa,4d61d73f-a439-427b-a6d2-fa29d59e6803,In what city was Emmanuel Biron born?,C2_Relevant_RAG,Lyon,2,0.43570995330810547
+naturalqa,b0795a22-ebc0-4cbe-a645-68d48f9f496b,who wrote the gospel song celebrate me home,C2_Relevant_RAG,Bob James and Kenny Loggins,7,1.63685941696167
+popqa,8d5a07c0-079a-4b48-946e-97e9833b7bd4,Who was the screenwriter for The Cage?,C2_Relevant_RAG,Veena Sud,4,1.4992492198944092
+triviaqa,c017e747-d4aa-4725-b214-7bfa4d3863c5,"What is the occupation of Oliver Smallbridge, played by Windsor Davies, and Simon Peel, played by Donald Sinden in the long running sitcom Never the Twain?",C2_Relevant_RAG,Antique dealers.,4,1.71881103515625
+naturalqa,865e4600-850c-424f-a416-b5318f961a17,who sings the national anthem for the pittsburgh penguins,C2_Relevant_RAG,Jeff Jimerson,4,1.3018529415130615
+naturalqa,efa316ef-89a8-4ffd-bb09-bce2fa38d01b,when did dark shadows start airing in color,C2_Relevant_RAG,"August 11, 1967",11,1.9251458644866943
+triviaqa,7a27f75e-6a16-4404-8835-5812eb45bd39,Which group had a number one hit in July 2010 with 'The Club Is Alive'?,C2_Relevant_RAG,JLS,3,1.399146318435669
+naturalqa,e8164c38-6944-40f3-a196-5a78daa365db,when did facebook go public (start selling stock),C2_Relevant_RAG,"May 18, 2012",11,2.07235050201416
+naturalqa,35454d10-6976-4d46-b127-7ff0f79d1322,what year did my pet monster come out,C2_Relevant_RAG,1986,5,1.5164434909820557
+naturalqa,29ab296a-fcb6-478c-873e-02e7c719023e,who sings no matter how high i get,C2_Relevant_RAG,The Oak Ridge Boys sing “No Matter How High.”,12,1.7803738117218018
+ifqa,55bbd681-7e36-4a48-a1d5-1619248ba18b,"If Warner had chosen to distribute the live performance of ""I Love You Goodbye"" on TV stations, what would they not have created for the song?",C2_Relevant_RAG,An official music video.,6,1.6038496494293213
+naturalqa,83ba6f84-ea5b-437d-a65b-b4fea5df9a55,when is the bobsledding event in the winter olympics,C2_Relevant_RAG,Between 18 and 25 February 2018.,16,2.362656354904175
+naturalqa,699d81b3-0575-4589-8313-b853b632d144,how much money does bank of america have,C2_Relevant_RAG,"As of June 2018, Bank of America had $102.98 billion in sales.",25,3.0618410110473633
+naturalqa,a6d01f26-7d86-49b8-9e66-657f91c846be,when does the arena football season start 2017,C2_Relevant_RAG,"April 7, 2017",10,2.052293539047241
+popqa,0ab0d496-dc0d-4adf-9e66-7a11ff4b9d83,What genre is Slow?,C2_Relevant_RAG,Nu-jazz,4,1.455495834350586
+naturalqa,b2e74dc1-9261-4df6-a6be-f4cc7f0b98e0,what is the name of the jewish celebrations,C2_Relevant_RAG,"Jewish holidays, also known as Jewish festivals or Yamim Tovim.",15,2.1561014652252197
+naturalqa,1c13ede4-5f13-4cf1-8906-ec9fbbee0398,who owns the rehabilitation center of hollywood florida,C2_Relevant_RAG,Hollywood Property Investments.,5,1.5096051692962646
+popqa,c87e8dcd-a0bb-4413-b936-7b2f3089351a,Who was the director of Christopher?,C2_Relevant_RAG,Tim Van Patten,4,1.4676175117492676
+popqa,2e4e0d05-6859-4231-93a7-c8aa9cade0ff,Who was the producer of Cracks?,C2_Relevant_RAG,"Kwesi Dickson, Andrew Lowe, Julie Payne, Rosalie Swedlin and Christine Vachon were the producers.",25,3.5081238746643066
+naturalqa,ba4ef6bf-5382-44ec-afc0-921729cdf710,who sings all i can think about is getting you home,C2_Relevant_RAG,Chris Young.,4,1.4487874507904053
+popqa,d51870c5-ea7f-471b-9322-581dbb1f89aa,Who is the author of Legs?,C2_Relevant_RAG,William Kennedy,3,1.1220512390136719
+popqa,9ba44206-019f-4dd0-a3ac-be5aac64b894,Who was the producer of Rehab?,C2_Relevant_RAG,Mark Ronson.,5,1.5089845657348633
+triviaqa,ee369587-0f6e-495b-98c7-4240ae101d13,What was Lester Piggott’s first Derby winner?,C2_Relevant_RAG,Never Say Die,4,1.6555347442626953
+naturalqa,95069faf-3de8-47ec-a484-86887085fae8,when did the first primates appear on earth,C2_Relevant_RAG,Around 66 million years ago.,9,1.7779464721679688
+popqa,2207299e-a2ab-434f-bbad-7675f55e570d,Who was the producer of Hoffmeyer's Legacy?,C2_Relevant_RAG,Mack Sennett,4,0.6021618843078613
+naturalqa,8be5e962-2f5a-4633-8acf-fa146c0e883c,who are the real characters of paid in full,C2_Relevant_RAG,"Azie ""AZ"" Faison, Rich Porter, and Alpo Martinez",16,2.518385410308838
+naturalqa,e5842024-2fdd-4d44-8d35-573b40e1b637,who played the voice of salem the cat,C2_Relevant_RAG,Nicholas Bakay,4,1.497164249420166
+naturalqa,08c4af2d-213f-43ca-8d99-cf00bf73abf3,when did scotland yard become new scotland yard,C2_Relevant_RAG,1890,5,1.733891487121582
+ifqa,7e71175d-7fab-4a4d-9411-04b0665521f3,"If the new Bentley Coupe hadn't received a largely positive public reception, which car would have been the highlight instead?",C2_Relevant_RAG,The Mercedes-Benz W140.,10,2.057966947555542
+popqa,074e3e49-3b3d-4812-bf6e-7a7b375d0f89,Who was the composer of Plush?,C2_Relevant_RAG,Nick Launay and Ming Vauz.,9,1.7872586250305176
+popqa,8f02c0a4-9004-4224-b948-48f9159c6ae2,Who was the director of Evidence?,C2_Relevant_RAG,Raghavan,4,0.6029064655303955
+popqa,ac3f3d38-c6a0-4fd8-ae2d-273569c8c365,In what city was Jack Kachkar born?,C2_Relevant_RAG,Damascus,3,1.5874149799346924
+naturalqa,d2c1d816-a695-48f0-a3b5-eec682298db5,when did congress meet for the first time,C2_Relevant_RAG,"March 4, 1789",10,2.0807087421417236
+popqa,82fdd987-0f8b-4af7-8529-4c7427910e5f,Who was the producer of The Boss?,C2_Relevant_RAG,William A. Brady,5,0.8642032146453857
+naturalqa,78623b87-2169-4edb-a1f5-500a3b11a764,who owns count's kustoms in las vegas,C2_Relevant_RAG,Danny Koker,4,1.5092175006866455
+naturalqa,8f26a4bb-276c-43fb-b402-80cc7304c27b,who plays canes mother on the young and the restless,C2_Relevant_RAG,Jill Abbott (Jess Walton),7,1.9619958400726318
+naturalqa,37549006-619e-41b6-a05b-4a6b2b4c7b02,who sang he going to step on you again,C2_Relevant_RAG,John Kongos originally sang it.,8,1.8904974460601807
+popqa,c86aaeba-9b0d-4b66-bb13-3fa68fc51f35,Who was the director of Click?,C2_Relevant_RAG,Sangeeth Sivan,6,1.6071465015411377
+triviaqa,f37189e0-1278-4b8c-bdfd-4a5e44d4fdb6,"According to the nursery rhyme, who's pocket did Kitty Fisher find?",C2_Relevant_RAG,Lucy Locket's.,7,1.6869592666625977
+naturalqa,da140de3-6b91-4d21-8790-6dfb89e36924,when was the first weather satellite launched into space,C2_Relevant_RAG,"February 17, 1959.",12,2.0084776878356934
+popqa,5582335c-bc0f-4cb1-975f-512d74a1a6fd,Who was the producer of Homeland?,C2_Relevant_RAG,"Laurie Anderson, Lou Reed, and Roma Baran.",11,1.91011643409729
+naturalqa,59c23a40-944f-40bc-99bc-8548ad75eee1,who came up with the theory of endosymbiosis,C2_Relevant_RAG,"Konstantin Mereschkowski, Lynn Margulis, and others.",15,2.055661678314209
+naturalqa,493fb48a-d170-4094-9a39-3309ec4c2bd6,who holds the record for rushing yards in a season college,C2_Relevant_RAG,"Barry Sanders (2,628 yards)",11,2.34567928314209
+naturalqa,21b24bba-3f5d-41a7-aedc-44536d4524ce,who won the women's super g 2018 olympics,C2_Relevant_RAG,Ester Ledecká.,8,1.9086966514587402
+naturalqa,61b5863b-e9ac-4875-ac6b-745f2f9cc471,how long does it take grape juice to ferment into wine,C2_Relevant_RAG,"5 to 14 days for primary fermentation, and potentially another 5 to 10 days for secondary fermentation.",25,2.8370895385742188
+naturalqa,0a94f6e3-5d10-4eb3-9f59-39a678578e60,when did the song mony mony come out,C2_Relevant_RAG,1968,5,1.5243337154388428
+triviaqa,fe2d4396-795e-49f6-a602-bf69f0b56072,Which band member is organising this year's Diamond Jubilee concert at Buckingham Palace?,C2_Relevant_RAG,Gary Barlow,3,1.5737805366516113
+popqa,6d480737-35d8-4796-aac0-e7ce751f8885,In what city was Frederick Mackenzie born?,C2_Relevant_RAG,Montreal,2,1.0968196392059326
+popqa,3c301823-68c3-460a-a226-2763985cf607,Who was the composer of Hino da Independência?,C2_Relevant_RAG,Emperor Pedro I.,6,0.9535675048828125
+naturalqa,6cb30be3-4b2b-49a5-a13c-ff97ef6602a6,who played bass on barney miller theme song,C2_Relevant_RAG,Chuck Berghofer.,5,1.6223647594451904
+popqa,0d2407f6-7dda-44ad-acb2-0072153ad946,"Who was the screenwriter for Brutti, sporchi e cattivi?",C2_Relevant_RAG,The context does not state who the screenwriter was.,11,2.1332004070281982
+popqa,3e0c30ec-9d68-48dd-9a61-e08a94d3a4b3,Who is the author of Out of Order?,C2_Relevant_RAG,Ray Cooney,4,1.246626377105713
+popqa,913d06cf-6010-4faf-a412-446ece52eb97,What sport does Shaun Carey play?,C2_Relevant_RAG,Football.,3,1.1494929790496826
+popqa,99498223-7c6b-49d2-bc05-f1beb1828cf9,Who was the producer of Flame?,C2_Relevant_RAG,Joel Phiri and Simon Bright.,8,1.7311046123504639
+popqa,8dae8539-ddde-47ef-b86b-fa5df904414b,"Who was the director of Thank You, Madame?",C2_Relevant_RAG,Carmine Gallone,5,0.850400447845459
+naturalqa,2bd133ae-771b-4e47-b6b8-208e4ea200d1,who discovered the heating effect of electric current,C2_Relevant_RAG,James Prescott Joule,4,1.4387538433074951
+popqa,2ca2dd55-9860-4f3e-944d-45d7879ba92c,Who is the author of Only Human?,C2_Relevant_RAG,Eileen Wilks,5,1.2775428295135498
+naturalqa,e0778589-ce17-4784-ae49-7b3dba6431d9,what is the population of yankton south dakota,C2_Relevant_RAG,"14,454",7,1.6712656021118164
+popqa,7466e908-1c91-4165-9ad1-9e1f504fe8af,In what city was Fernand Cornez born?,C2_Relevant_RAG,Paris,2,0.6666383743286133
+popqa,cf788199-e4ca-4820-ac38-fc87a51c3a64,What genre is A Little More Love?,C2_Relevant_RAG,Country music.,4,1.1594829559326172
+naturalqa,d622f7d7-c718-49f4-b84d-e30d3935c447,who is the original singer of in christ alone,C2_Relevant_RAG,"Máire Brennan, Margaret Becker, and Joanne Hogg were the original singers on the Kingsway album ""New Irish Hymns"".",26,3.6347033977508545
+naturalqa,4c759f9f-8358-467f-a5ee-550d19c18a12,who played sunshine in the movie harlem nights,C2_Relevant_RAG,Eddie Murphy,3,1.3932139873504639
+naturalqa,7f64ab8c-8de6-4897-bceb-7d743e7fae52,who wrote the song ps i love you,C2_Relevant_RAG,Gordon Jenkins and Johnny Mercer.,7,1.0312318801879883
+popqa,bd4e5f02-bf89-4756-8e14-8ae229a84e62,Who is the author of Weekend?,C2_Relevant_RAG,William McIlvanney,5,1.3357179164886475
+popqa,34b51374-0735-4cd7-b7b0-0a09de1f7c35,Who is the author of Down?,C2_Relevant_RAG,Lawrence Miles,3,0.7490520477294922
+popqa,1b36cc7f-28fc-4ced-8b87-68e9c6cc1527,Who was the producer of About Face?,C2_Relevant_RAG,Bob Ezrin and David Gilmour.,9,1.7956132888793945
+popqa,59412e0b-32aa-4063-a360-45f75e7c8a5f,Who was the composer of El Dorado?,C2_Relevant_RAG,Nelson Riddle.,4,1.4514174461364746
+naturalqa,13ebbe01-d440-4c8c-8f67-6ca777ff98d0,when does the playclock start in the nfl,C2_Relevant_RAG,40 seconds from the end of the previous down.,12,1.9893698692321777
+naturalqa,b9f6ed12-3343-4a05-ad29-6f5a25500de5,where does the river alt start and end,C2_Relevant_RAG,"The River Alt starts at Hag Plantation in Huyton and ends near Hightown, emptying into the River Mersey.",24,3.2614617347717285
+naturalqa,47cf509d-e108-42e4-a67c-faae09bc3ec9,who said we are not retreating we're advancing in another direction,C2_Relevant_RAG,Oliver Prince Smith,4,1.4676344394683838
+popqa,7d2c576b-1d92-4d04-8c26-e137da812e46,Who is the father of Isaac Bowman?,C2_Relevant_RAG,George Bowman,3,1.586749792098999
+naturalqa,822fd3ad-a6ca-4c83-9e21-ed8e3fe0d3f2,who sings if there's any justice in the world,C2_Relevant_RAG,"Lemar sings ""If There's Any Justice.""",12,1.9774608612060547
+popqa,c5df20d6-a0c8-4c58-8e47-8b9cb502ad91,What genre is All About Them?,C2_Relevant_RAG,Romantic comedy.,4,0.9446120262145996
+popqa,ce40d2c4-f403-4736-ace1-7fca9c722aba,What is John Mayne's occupation?,C2_Relevant_RAG,"Scottish printer, journalist, and poet.",9,1.802145004272461
+popqa,4fb1fbb3-488c-4022-ac6e-637350f49efc,Who was the screenwriter for The Super?,C2_Relevant_RAG,Nora Ephron and Sam Simon.,9,1.7805004119873047
+naturalqa,47851ede-ed92-4f73-96ac-a9e5d0bcfe14,who owns the horseshoe casino in las vegas,C2_Relevant_RAG,TLC Casino Enterprises.,6,1.8499929904937744
+naturalqa,fb41a3b3-305b-4403-ac30-6872da743f08,when did the newsboy strike of 1899 end,C2_Relevant_RAG,"August 2, 1899.",11,2.1529016494750977
+naturalqa,fff7cdd5-0db0-4988-ba9d-ef63bb69037c,who does lennie choose in the sky is everywhere,C2_Relevant_RAG,Lennie chooses Joe.,6,1.4145536422729492
+popqa,6092c456-10f6-4bd6-884a-de17c154ec88,Who is the author of Loving?,C2_Relevant_RAG,Henry Green,3,1.3772330284118652
+naturalqa,5e819854-8c5e-4dd1-b07f-27b8c227547e,who is talking at the beginning of wale matrimony,C2_Relevant_RAG,Jerry Seinfeld.,5,1.2769417762756348
+triviaqa,f008750a-8a6d-4488-84b2-6a839c26b76b,Which football team play their home games at the Don Valley Stadium?,C2_Relevant_RAG,Rotherham United F.C.,9,1.9672389030456543
+naturalqa,f8098dbf-cd88-4258-947f-492b7421c35e,who was the guy that shot himself on tv,C2_Relevant_RAG,Robert Budd Dwyer.,5,1.7250497341156006
+popqa,d9c57859-96e3-44dd-8340-70ced9d6f47a,Who was the composer of Chocolate?,C2_Relevant_RAG,Alex Paul,3,1.370544672012329
+naturalqa,544825c3-82f8-4930-89ae-35d309f40e9b,who did holly matthews play in waterloo rd,C2_Relevant_RAG,Leigh-Ann Galloway,6,1.8738677501678467
+naturalqa,615f7a1e-add5-4ee5-b697-abe5844355ca,who played jimmy olsen in the original superman,C2_Relevant_RAG,Jack Edward Larson,4,1.480170488357544
+naturalqa,bb3c3acb-24e9-4828-b5ba-e467c3624edd,when was the first tower block built in england,C2_Relevant_RAG,1951,5,1.6835229396820068
+popqa,d7bd05bb-d322-491d-a87d-438b90261d63,What genre is Discount?,C2_Relevant_RAG,Comedy-drama,4,0.599109411239624
+naturalqa,fa484e06-bb02-449a-a422-559296f8bd36,when did good guys go out of business,C2_Relevant_RAG,By 2006.,8,1.7136080265045166
+triviaqa,418fe703-0592-4959-acd3-3a22f7b9f70e,Which Actress was the mother of the actress Janette Scott?,C2_Relevant_RAG,Thora Hird,5,1.691481590270996
+popqa,bac45771-5eb5-4b5d-a0f7-2b34073566bd,Who was the producer of No Problem?,C2_Relevant_RAG,Rajat Rawail and Anil Kapoor.,9,1.7898871898651123
+triviaqa,73a22839-64d0-4408-89dc-ac57e85d41c9,How many ‘beds’ are there usually on a Shove Ha’penny board?,C2_Relevant_RAG,Nine.,3,1.3620846271514893
+naturalqa,ed234bce-430f-4298-87c9-4e488c84e7d9,where was the legend of the lost filmed,C2_Relevant_RAG,"Near Tripoli, Libya.",6,1.575319528579712
+popqa,ce500469-6ba8-40ce-89a2-11e789df98c5,Who was the director of Job Fair?,C2_Relevant_RAG,Tucker Gates,3,1.4105861186981201
+popqa,377bb82d-c0c4-43c7-af70-c86c48d8c1dd,Who was the screenwriter for Exposed?,C2_Relevant_RAG,James Toback.,5,1.5929672718048096
+naturalqa,278653a4-47ed-4113-a1b0-2399a1ceaf14,what year did molissa fenley perform state of darkness,C2_Relevant_RAG,"1989, 1999, and 2021",18,2.4318478107452393
+popqa,6032eaac-6557-40db-95c4-63e5307f1a14,Who is the author of A Legacy?,C2_Relevant_RAG,Sybille Bedford,5,0.8882427215576172
+naturalqa,fa5cebb6-818c-463b-8f86-adac53547da4,when did nigeria launched its first satellite nigeriasat-1,C2_Relevant_RAG,"September 27, 2003",11,1.8925135135650635
+triviaqa,ec00afc7-2010-43c1-8d92-65b994f262c6,"In the film 'Transformers', who plays 'John Keller', the US Secretary of Defence?",C2_Relevant_RAG,The text does not state who plays John Keller.,11,1.9109761714935303
+popqa,88417702-02e2-4fa8-b220-8819c1b67d65,Who was the screenwriter for Jerry's Painting?,C2_Relevant_RAG,Norm Hiscock,4,1.4478566646575928
+naturalqa,7fd7f867-e28d-4a03-ac74-5d6aa918a487,who sings the song i'm coming over,C2_Relevant_RAG,"Chris Young sings the song ""I'm Comin' Over.""",15,2.3459551334381104
+popqa,ced640ab-8b00-4f3a-b088-18d8ce9f797a,Who was the director of Marie?,C2_Relevant_RAG,Roger Donaldson,3,1.4026777744293213
+naturalqa,cd2edbc9-1877-4028-bd4c-c42c8e050a42,the gestalt principle of proximity refers to the idea that,C2_Relevant_RAG,Objects close to each other appear to form groups.,11,2.1128294467926025
+naturalqa,27fff648-225b-4330-81a2-ac23be262a2f,the kid from the big apple filming location,C2_Relevant_RAG,"An apartment block in Taman Yulek, Cheras, Kuala Lumpur.",16,2.2763218879699707
+popqa,659c272b-c972-4c1d-8a83-ba621db944ce,Who is the author of Over the Edge?,C2_Relevant_RAG,Greg Child,3,0.9412493705749512
+triviaqa,342ae83b-e8e7-4880-bd5d-47cf6e604010,Who sang the theme song to the BBC television series ‘Dad’s Army’?,C2_Relevant_RAG,Bud Flanagan sang the theme song.,8,1.7171766757965088
+naturalqa,44031d65-c745-4bb8-8f82-1db5dbc4d0fa,who is the founder of clean up australia day wikipedia,C2_Relevant_RAG,Ian Bruce Carrick Kiernan and Kim McKay,9,1.7961857318878174
+popqa,54959bc4-69e1-4d83-be27-d9adfa695f1b,Who was the screenwriter for Resistance?,C2_Relevant_RAG,Komarnicki and Anita Shreve.,8,1.5110130310058594
+naturalqa,e725b897-88b6-486e-b210-db5e52f094d1,where does the last name ewing come from,C2_Relevant_RAG,"Scottish Gaelic clan name meaning ""Children of Eógan"".",13,1.5923795700073242
+naturalqa,c865c695-da43-49e0-b2b6-c3c310efebe4,where did nick from new girl go to college,C2_Relevant_RAG,The University of Iowa.,6,1.6651570796966553
+naturalqa,49649677-b4e1-4878-9d82-346aebad8be6,what movie is i cross my heart from,C2_Relevant_RAG,Pure Country,3,1.3884906768798828
+popqa,496fbb2d-3c24-4667-8357-99d501227ef9,Who was the screenwriter for Sense and Sensibility?,C2_Relevant_RAG,Andrew Davies,3,1.4341330528259277
+popqa,e2ce66a2-c1fa-4607-80d8-f3b22fb17a5b,Who is the father of Corbin Bleu?,C2_Relevant_RAG,David Reivers,4,1.461517572402954
+popqa,a70ba480-c9fa-49ff-b4df-a68424d4635f,What is Eduard Looijenga's occupation?,C2_Relevant_RAG,Mathematician,4,1.4403538703918457
+popqa,072a349f-9388-4dc0-b174-b0d5a0b9044d,Who was the director of Alarm?,C2_Relevant_RAG,Lau Lauritzen Jr. and Alice O'Fredericks.,15,1.2896723747253418
+popqa,94ffe3af-cb69-47fd-b1ca-2e7e3544b048,What genre is David Cobb?,C2_Relevant_RAG,Marine artist.,4,0.9824340343475342
+popqa,7ae09198-01f9-4a3c-910b-1aede9f32a9f,Who was the director of Monday?,C2_Relevant_RAG,Kim Manners,3,1.35853910446167
+popqa,afe555c5-8337-44b0-8afb-b9258593717d,What is Giuseppe Demachi's occupation?,C2_Relevant_RAG,Italian composer and violinist.,6,1.3688666820526123
+naturalqa,620c1de0-6b7f-4106-a140-d93bc963c874,where is the door of no return located,C2_Relevant_RAG,"Gorée Island, off the coast of Dakar, Senegal.",13,2.015902519226074
+popqa,093227dc-e229-463e-b56a-5d4f2e133edc,In what city was Shagari Mohammed born?,C2_Relevant_RAG,Kano,3,0.9583079814910889
+naturalqa,d3df1d59-40e3-4250-ad0a-30df30167943,who did the original version of handbags and gladrags,C2_Relevant_RAG,Chris Farlowe,5,1.7933709621429443
+popqa,802bce6d-3cea-44e4-adb7-ccca1e596775,What is Manga the capital of?,C2_Relevant_RAG,Zoundwéogo Province and Centre-Sud Region,12,1.4130427837371826
+naturalqa,e5da59d8-e4a4-49d7-9f27-4283329a84d6,who was involved in the waterloo creek massacre,C2_Relevant_RAG,"Mounted settlers, civilians, and Gamilaraay Indigenous peoples.",14,2.0874290466308594
+naturalqa,0b08da21-1f6a-40db-996d-3ac979c3f096,what time was it when the first plane hit the twin towers,C2_Relevant_RAG,8:46:40,8,1.8852863311767578
+popqa,dc9fce32-830a-49c9-9492-f01966feda4c,Who was the screenwriter for Twisted?,C2_Relevant_RAG,Seth Michael Donsky,5,1.482959508895874
+popqa,5bc440e3-8b39-4c1e-b4f6-09762f738fda,Who is the author of One on One?,C2_Relevant_RAG,Tabitha King,4,1.1940128803253174
+triviaqa,38a893a9-74dc-4c21-80ac-11ae328763df,"""The song """"Shall We Dance"""" is from which musical?""",C2_Relevant_RAG,The King and I.,6,1.5778350830078125
+popqa,bb2778d0-8b02-4b0f-830a-83a160ef60ba,Who is the author of Higher Education?,C2_Relevant_RAG,Charles Sheffield and Jerry Pournelle,7,1.6040873527526855
+popqa,305e9600-e316-46b0-9e95-2ef5dedd1178,What is Melinda Mullins's occupation?,C2_Relevant_RAG,"Actress, screenwriter, and short story writer.",10,1.7947604656219482
+popqa,f51cda02-c385-4e89-bdf8-071796397dbe,Who was the producer of Circus?,C2_Relevant_RAG,Dayal Padmanabhan,7,1.7931783199310303
+popqa,801ba683-9bd3-464e-b4d0-c65d4b4c0e07,Who was the director of Wanted?,C2_Relevant_RAG,Giorgio Ferroni,5,1.1038832664489746
+popqa,0735a70f-90c7-40f6-9a3e-79904f20465e,In what city was Marnus Labuschagne born?,C2_Relevant_RAG,Klerksdorp,6,1.5703797340393066
+popqa,41f9fee3-c0d2-4988-ba2a-bdc92c16bf4f,What genre is Culture?,C2_Relevant_RAG,Roots reggae.,4,1.636977195739746
+naturalqa,917c8d16-1c66-40e2-b82e-3f66fa3a32e4,movies about bringing the dead back to life,C2_Relevant_RAG,The Lazarus Effect,4,1.4505610466003418
+naturalqa,3f2261a1-0c1a-459c-8daf-479bfd184dd7,how many dd's discount stores are there,C2_Relevant_RAG,108,4,0.9338762760162354
+popqa,764a93fa-bf3f-482c-8017-43ad8496f5da,Who was the screenwriter for Romeo and Juliet?,C2_Relevant_RAG,Renato Castellani,5,1.5233359336853027
+popqa,4c1181e4-ab84-4d7a-8410-09bed01ced0d,Who is the author of The Treatment?,C2_Relevant_RAG,Mo Hayder,4,1.4373130798339844
+ifqa,38ee89b8-f921-4f0f-bc91-7bcfc0fef8cc,"If the first match for Brighton in 1910 hadn't been postponed, on what date would it have been played?",C2_Relevant_RAG,14 May 1910,9,2.13285493850708
+ifqa,74ebf36a-223a-4b8e-acad-30b6d9d9e961,"If Charles Carroll of Carrollton hadn't donated the bricks to the Sulpicians, what was the original intended use for these bricks?",C2_Relevant_RAG,The bricks were intended for the Cathedral of the Assumption of the Blessed Virgin Mary.,17,2.7569966316223145
+popqa,51a6c382-8f29-45c1-926f-814d1cc9b30f,Who is the author of Lighthouse?,C2_Relevant_RAG,Eugenia Price,4,1.0022363662719727
+naturalqa,6578d5b2-fcf2-40dc-9602-9f0db3ceba24,who has the most hat tricks in cricket,C2_Relevant_RAG,Lasith Malinga,5,1.4753975868225098
+popqa,cc110fa2-5e7d-4d5c-8d3e-f9a301f3926d,Who was the director of Prag?,C2_Relevant_RAG,Ole Christian Madsen,4,1.4209556579589844
+naturalqa,e71d5d48-b0b1-4205-b041-4b73cf894c1f,who wrote it was almost like a song,C2_Relevant_RAG,Hal David and Archie Jordan.,7,1.2284817695617676
+naturalqa,a339a4ef-e7e2-43a8-8589-6797e8c3ca57,where do you find the wrap around spider,C2_Relevant_RAG,Western Australia,3,0.9011175632476807
+naturalqa,783c5d78-b9ef-4dac-9295-9cce073afc7d,where did they film all the pretty horses,C2_Relevant_RAG,New Mexico and Texas.,6,1.5496649742126465
+popqa,904917cc-5759-4327-9197-5b2aee92b155,What sport does Frank Cornan play?,C2_Relevant_RAG,Football.,3,0.5464222431182861
+naturalqa,7ac7bb1d-a24d-44f5-9c2c-e0a7a59b37e3,who played alf garnett's son in law,C2_Relevant_RAG,Anthony Booth,3,1.1784348487854004
+naturalqa,25fae793-c7ed-4912-9fa1-073a05b5bd1a,sun's halo is produced by the refraction of light in,C2_Relevant_RAG,Ice crystals.,4,1.4898920059204102
+naturalqa,d097c264-23a0-42c9-ac66-ebab301cb235,who sang you are the love of my life,C2_Relevant_RAG,"Sammy Kershaw sang ""You Are the Love of My Life.""",14,2.434469699859619
+popqa,b490b6bf-ddaf-4f4d-b456-8057fa2a8bb3,Who was the director of Premi?,C2_Relevant_RAG,Rabi Kinagi,5,1.4979426860809326
+naturalqa,7affc6ae-c3e8-48a8-a39e-f486b5baecf9,why was the deed of cession important to fijis history,C2_Relevant_RAG,It marked the beginning of 96 years of British rule in Fiji.,16,1.6058228015899658
+popqa,735a7234-62aa-4e3e-b48c-658c1320d6f5,Who is the author of Wake?,C2_Relevant_RAG,Jean-David Morvan and Philippe Buchet,10,1.8633599281311035
+popqa,bef7d90c-0bdd-42bb-8f43-9dbb9e3ffbad,What genre is Coral Records?,C2_Relevant_RAG,"Jazz, swing, pop, and rock.",10,1.6403698921203613
+naturalqa,a5e922c0-2aaf-4934-be16-b5502307f4af,who is on the cover of enema of the state,C2_Relevant_RAG,Janine Lindemulder,7,1.6563220024108887
+popqa,1a7a1125-2f78-48f3-9a79-5f5a8e5a9d03,What is the capital of Prentiss County?,C2_Relevant_RAG,Booneville,4,1.4703185558319092
+popqa,ade96cd1-6c66-4cd6-ade5-83477deb98f8,Who was the screenwriter for Pulse?,C2_Relevant_RAG,Wes Craven,3,1.426236867904663
+naturalqa,fe92c73e-9db9-44db-a1ab-f7a9d2c5d77c,who sings the girl part in we made you by eminem,C2_Relevant_RAG,Charmagne Tripp.,5,1.5434770584106445
+popqa,748f6dfa-9ed3-4f15-ae6c-7e25d42ac85d,Who is the father of John?,C2_Relevant_RAG,Rupert III of the Palatinate.,10,1.327728271484375
+popqa,67f7a8a1-b7a2-4dae-adea-c1e065181428,Who was the producer of Time Piece?,C2_Relevant_RAG,Jim Henson,3,1.3741817474365234
+naturalqa,5512f7ae-ac40-408d-b366-3bbd328d9650,when did ebola break out in sierra leone,C2_Relevant_RAG,"The context doesn't state when Ebola broke out in Sierra Leone, but it describes the spread of the disease starting around May 2014.",32,3.3085834980010986
+triviaqa,b8e1ecda-24e0-41e1-9717-795f19302ec6,"""Which jockey rode 50/1 outsider """"Last Suspect"""" to victory in the 1985 Grand National?""",C2_Relevant_RAG,Hywel Davies,4,1.4526386260986328
+naturalqa,9247c1f0-1b37-4913-9828-36c8410e1bf9,where did pluvial lakes form during the last ice age,C2_Relevant_RAG,"Pluvial lakes formed in the southwestern United States, including in what is now western Utah (Lake Bonneville) and California (Searles Lake).",30,3.1258227825164795
+triviaqa,a6fc1955-7725-4bd2-a556-ec71741ba670,Nicolai Petrovich Poliakov became better known as who?,C2_Relevant_RAG,Coco the Clown,4,1.490084171295166
+naturalqa,f32928f9-29ae-4578-b347-03db9f56329b,who grants a city charter to a community,C2_Relevant_RAG,"The granting of a city charter depends on the type of government: provincial authorities in Canada, national legislatures in the Philippines, or the Crown in monarchies.",32,3.620905637741089
+popqa,8ebe894c-eae6-47a8-a832-a13d0c786819,What genre is Let It Go?,C2_Relevant_RAG,Indie pop.,5,1.500349521636963
+naturalqa,63e36b67-dee9-4433-bfee-b03ef90cb0d3,when did the nba 3 second rule start,C2_Relevant_RAG,1936,5,1.4966082572937012
+popqa,23331f8e-486a-45b6-baae-cd0a3fabd561,Who is the author of The Dark?,C2_Relevant_RAG,Marianne Curley,5,1.4951140880584717
+naturalqa,ee0d5c02-10a6-4183-8ca1-2f2210492c4d,who sings the song i can dream about you,C2_Relevant_RAG,"Winston Ford (originally), and Dan Hartman (on the soundtrack).",15,2.165278673171997
+popqa,4995e8e5-6228-4447-8313-83868e445f10,Who was the director of College?,C2_Relevant_RAG,Franco Castellano and Giuseppe Moccia.,9,0.9068410396575928
+naturalqa,f691172d-34a5-4110-850f-72e72baa4d67,what time can you buy beer in oregon,C2_Relevant_RAG,"Between 6 a.m. and 2:30 a.m. for consumption at the premise, or between 6 a.m. and 2:30 a.m. if taken off premise.",47,5.355069160461426
+naturalqa,e28d1936-c85f-4854-8310-c62c7ce2086b,who voiced chip skylark on fairly odd parents,C2_Relevant_RAG,Christopher Alan Kirkpatrick.,5,1.489647388458252
+naturalqa,af168bd3-6b65-471d-82ca-5fa2c6dba43b,who did david ryall play in call the midwife,C2_Relevant_RAG,Tommy Mills.,4,1.0174763202667236
+naturalqa,ff312569-6162-430b-b8a5-6bf4f990a2b6,who sang with you i'm born again,C2_Relevant_RAG,Billy Preston and Syreeta (credited as Syreeta).,14,2.096191167831421
+naturalqa,a7c95884-bbbf-49ab-898e-838555e23cdc,when did christianity come to the british isles,C2_Relevant_RAG,The first archaeological evidence and credible records of a community large enough to maintain churches and bishops date to the 3rd and 4th centuries.,30,3.1628165245056152
+naturalqa,d8920444-50fa-4e1c-a55c-dc01fb3f7026,who is the host of big beach builds,C2_Relevant_RAG,Marnie Oursler,6,1.575268268585205
+popqa,55e6603d-4fb5-475d-82ee-81286669184d,Who was the screenwriter for The Blade?,C2_Relevant_RAG,Tsui Hark,4,1.4799976348876953
+popqa,be70f35d-ecc6-4769-9602-a373f96d9130,Who was the director of Thicker than Water?,C2_Relevant_RAG,Jack Johnson and Chris Malloy.,8,1.4175598621368408
+naturalqa,1d549252-baef-45ad-9fa3-c07f7a9e73bf,where is the mass of blood located in a subdural hematoma,C2_Relevant_RAG,Between the inner layer of the dura mater and the arachnoid mater.,16,2.2043566703796387
+naturalqa,95a4f411-bc49-460b-92ca-05c6b8250ed7,when was late night woman’s hour created,C2_Relevant_RAG,1946,5,1.7143561840057373
+naturalqa,759a3d4e-ac7c-4abe-85fe-2f319b446e15,when did o level grades change from numbers to letters,C2_Relevant_RAG,From 1975.,8,1.8936288356781006
+popqa,a50ad644-e764-405a-9e3b-aee6a68a4862,Who was the screenwriter for Fox-y Lady?,C2_Relevant_RAG,Matt Fleckenstein,5,1.4882633686065674
+ifqa,dfb74c94-897e-4515-a1f5-0ead2e2fc659,"If the inclement weather in spring had not occurred, where would the first game originally have been played?",C2_Relevant_RAG,Moscow.,3,1.597792148590088
+popqa,8a2115b8-a2a2-4751-8171-ea68e223a602,Who is the author of Time?,C2_Relevant_RAG,Randall Munroe,5,1.5172362327575684
+naturalqa,e7f063fb-3942-4461-bd91-6daadb5b19b3,hot springs hotel in japan that's run since 705 a.d,C2_Relevant_RAG,Nishiyama Onsen Keiunkan,9,1.979538917541504
+naturalqa,01fa3800-7594-4f6d-8871-b3fb685de2f3,who wrote the poem the days of wine and roses,C2_Relevant_RAG,Ernest Dowson,4,1.5416185855865479
+drop,aa27638f-0758-46bb-bd1e-dfae73c737b5,Who is the Panther's Field Goal Kicker?,C2_Relevant_RAG,Graham Gano,4,1.6303927898406982
+popqa,3eed2e16-01c1-47e9-834c-a04244d93910,In what city was Hans-Jörg Voigt born?,C2_Relevant_RAG,Dresden,4,1.4102654457092285
+naturalqa,e853fe75-ad9d-49bb-82d4-0bff3fb580da,who sang i wanna be with you,C2_Relevant_RAG,Mandy Moore.,5,1.5199801921844482
+popqa,e4c3ace2-4b05-485a-969a-8fc2866fa135,Who is the author of Sticks?,C2_Relevant_RAG,Karl Edward Wagner,4,1.4398150444030762
+popqa,f5874af4-e686-44d8-b1f4-505789e24db3,Who was the composer of 180?,C2_Relevant_RAG,Sharrest,3,1.3781659603118896
+popqa,f39724f8-39fd-4fe5-a1db-4c366c2e6988,What is Petrus Camper's occupation?,C2_Relevant_RAG,"Dutch scientist, physician, anatomist, physiologist, and naturalist.",15,2.1338396072387695
+naturalqa,04d35856-98e2-48ca-8e6d-5cb24a4b70f3,who sings with lionel richie on love will conquer all,C2_Relevant_RAG,Marva King,4,1.2690060138702393
+popqa,c0a0df3a-eed9-4331-85ee-beada2a4e4b6,Who is the author of Windy?,C2_Relevant_RAG,Ruthann Friedman,4,1.5115973949432373
+triviaqa,af480d35-671c-46ae-a922-64d77e3377a4,"In the UK television game show ‘The Exit List’, how many rooms are there altogether?",C2_Relevant_RAG,26,3,1.5988402366638184
+naturalqa,fa410833-cf8c-4c5e-9300-688e21fe7c01,who won nobel prizes in both physics and chemistry,C2_Relevant_RAG,Maria Skłodowska-Curie,8,2.182288408279419
+naturalqa,a98dc51c-12a8-4a12-b11b-2e3c3a6d27f5,the famous slogan developed by the us department of transportation for designated drivers is,C2_Relevant_RAG,“Friends don’t let friends drive drunk”.,11,1.893925428390503
+popqa,73128a7b-2945-47ce-82bc-2eabf0235794,Who was the director of The Trap?,C2_Relevant_RAG,Robert Thornby,4,1.4506902694702148
+naturalqa,d3b45b92-b82d-4cc8-a79a-895490b283a8,who founded the national alliance to end homelessness,C2_Relevant_RAG,The National Citizens Committee for Food and Shelter founded the National Alliance to End Homelessness in 1987.,24,2.256991147994995
+naturalqa,b6fde32f-ae36-4454-819b-fb8253d937eb,how many seats are required for punjab government,C2_Relevant_RAG,The context doesn't specify the exact number of seats required for the Punjab government. It states there are 371 total seats in the Assembly.,32,3.755150318145752
+naturalqa,c0de26f6-7b50-4be2-9c7b-df71adc08f39,who sang didn't we have a lovely time the day we went to bangor,C2_Relevant_RAG,Cathy Lesurf.,6,1.6478338241577148
+popqa,f99e2fcd-70aa-4d0e-8bd1-d7fb68f8f266,What genre is The Attack?,C2_Relevant_RAG,Freakbeat/psychedelic rock.,9,1.583198070526123
+naturalqa,203f87b1-bfee-40ac-90b4-792b0685ec0a,who does the secretary of the air force report to,C2_Relevant_RAG,The secretary of the Air Force reports to the secretary of defense and/or the deputy secretary of defense.,22,2.6163065433502197
+naturalqa,e8fb65da-96e8-435e-b168-1f70626b2762,where was the headquarters for the continental army,C2_Relevant_RAG,Washington as a full general was the ranking general officer in the Continental Army throughout the war.,19,2.4787750244140625
+naturalqa,8786236b-04fc-42b8-8395-f4dabe5071b7,themes in my mother said i never should,C2_Relevant_RAG,"Independence, growing up, secrets, generational differences, and the impact of social change.",18,2.363281726837158
+naturalqa,a5023906-e82b-4b93-89cb-ef87aaac6a30,when did lumbering and mining become important in michigan,C2_Relevant_RAG,Lumbering and mining became important industries in the post World War II years.,17,2.762479305267334
+popqa,0fba5842-88ae-476d-899c-a8f85f352309,Who was the composer of Chasing?,C2_Relevant_RAG,Gemma Hayes,4,1.0739483833312988
+popqa,a375bcfb-f4e0-49fb-b536-2a747610adf4,In what city was Belly born?,C2_Relevant_RAG,Jenin,3,1.640211582183838
+naturalqa,682dab0e-3b21-474a-832b-581dc9678022,who does the voice of kaos in skylanders,C2_Relevant_RAG,Richard Steven Horvitz,6,1.5657668113708496
+triviaqa,92fa12b9-eb36-4c82-b268-3b45ea72a3c6,Which television detective was created by Glenn Chandler?,C2_Relevant_RAG,Taggart,4,1.6057476997375488
+naturalqa,0efa7935-9812-43fa-aa9d-512584e7c5c4,where does blood leaving the left ventricle go,C2_Relevant_RAG,The aorta.,4,1.4255924224853516
+popqa,e7151810-c3f9-416e-9613-7e5c17bba502,In what city was John Mant born?,C2_Relevant_RAG,Darling Point,4,1.6457116603851318
+naturalqa,0684ecaa-2357-4472-871b-0b6069134eb4,who was the voice of hr puff n stuff,C2_Relevant_RAG,Lennie Weinrib.,6,1.565666675567627
+popqa,339df3cc-9edc-479a-b9ff-993b205c07b2,Who was the director of Serial?,C2_Relevant_RAG,Bill Persky,4,1.4441356658935547
+popqa,da9831e6-29c8-4f9f-851c-0283df1f065a,Who is the author of Handles?,C2_Relevant_RAG,Jan Mark,3,1.427711009979248
+naturalqa,11af7419-3b63-49ac-9b6d-80539e5f0131,where do the golden knights hockey team play,C2_Relevant_RAG,"T-Mobile Arena on the Las Vegas Strip in Paradise, Nevada.",15,2.419508457183838
+popqa,9e50b3f2-8e26-49e7-91e3-17124f0d4e7c,What genre is Amen?,C2_Relevant_RAG,American sitcom.,4,1.4386272430419922
+naturalqa,2f7468e0-751c-4274-98cf-5d6440189a4e,who was the voice of carlton the doorman,C2_Relevant_RAG,Lorenzo Music,4,1.6194958686828613
+naturalqa,fdbedf53-d886-4caf-899a-bcc1e351a500,who wrote the song when i get carried away,C2_Relevant_RAG,Steve Bogard and Jeff Stevens.,8,1.4770727157592773
+naturalqa,20abbe8e-2632-498c-85c2-02dba07e4b47,who says by the pricking of my thumbs,C2_Relevant_RAG,"The second witch in William Shakespeare's ""Macbeth"".",13,2.0324573516845703
+naturalqa,0bf1915c-0394-4c44-995e-8cde2f93cc22,who does denise marry on the cosby show,C2_Relevant_RAG,Lt. Martin Kendall,5,1.5104520320892334
+triviaqa,12ee17c6-e62e-4703-a9e9-deba4c05d8a7,Which female newsreader threw a glass of wine over Tory MP Jonathan Aitken in 1983,C2_Relevant_RAG,Anna Ford,3,1.3710994720458984
+naturalqa,794160ae-42f4-4334-8b32-869092183212,what is the most common crime committed in australia,C2_Relevant_RAG,Illicit drug offences.,7,2.184312582015991
+popqa,b4ec3927-afb1-4643-b557-078ba717cf11,What is Robert Antoine's occupation?,C2_Relevant_RAG,"Professor of Comparative Literature, Sanskritist, musician, and priest.",14,2.631171464920044
+triviaqa,dd72b9fc-e7dd-462e-abd3-99df23f4b4ee,"Which singer appears as bar-owner 'JD' in the film 'Lock, Stock and two Smoking Barrels'?",C2_Relevant_RAG,Sting,3,1.5659372806549072
+naturalqa,e1b51ea8-13c0-4069-9782-dbc8e648f777,who won the battle of fisher's hill,C2_Relevant_RAG,The Union Army of the Shenandoah.,9,1.783674716949463
+popqa,92afc777-597f-41bd-9d7e-26b747484389,Who was the director of Our Time?,C2_Relevant_RAG,Peter Hyams,4,1.4491724967956543
+naturalqa,6946d69a-a4d7-4881-be85-b21423803827,who sang you wont find another fool like me,C2_Relevant_RAG,Lyn Paul,3,0.9305667877197266
+naturalqa,2eea4fa0-e562-4706-850b-77df4e8527bd,where do bumble bees live in the wild,C2_Relevant_RAG,"Primarily in higher altitudes or latitudes in the Northern Hemisphere, and also in South America.",19,2.2342066764831543
+naturalqa,34873f04-1fcf-43c4-ac27-d59edd8daabe,when did the new alex box stadium open,C2_Relevant_RAG,During the 2009 season.,10,1.9996166229248047
+popqa,a0bb9ccd-b451-4f46-ad86-3a7fa057f27b,What is the religion of Southwestern University?,C2_Relevant_RAG,Historically affiliated with the United Methodist Church.,9,2.1174845695495605
+triviaqa,0f538fab-5a94-44ad-a12b-f203f53a37d8,"""Who says """"Th-th-that's all folks""""?""",C2_Relevant_RAG,Porky Pig,4,1.535008430480957
+popqa,db7a7917-6fd9-4d83-8eae-bb22fb0a8a82,Who is the author of Control?,C2_Relevant_RAG,William Goldman,3,0.7490592002868652
+naturalqa,574bb8e8-4588-41fb-b02d-ffde03bcf92e,who sang the song let's groove tonight,C2_Relevant_RAG,"The context doesn’t state who sang the song “Let’s Groove” tonight. It only identifies Earth, Wind & Fire as the band that performed it.",34,3.449357748031616
+popqa,32629157-d9a7-4147-a6ba-9021094bc22c,Who was the producer of Swan Lake?,C2_Relevant_RAG,Toei Animation.,5,1.5196499824523926
+popqa,89230419-83f3-40b7-b64c-b9afbbab6ab4,What is the capital of Golden Valley County?,C2_Relevant_RAG,Beach,2,1.5083694458007812
+popqa,d96f1ebe-3d7a-4e14-a4bd-833519608e33,Who is the author of Falling?,C2_Relevant_RAG,Anne Provoost,4,1.4233450889587402
+popqa,1ebf14ae-2d34-4ace-b796-e3410561acdc,Who was the screenwriter for Mothers?,C2_Relevant_RAG,Milcho Manchevski.,7,1.7423319816589355
+naturalqa,28570aba-c168-4d4d-87ba-7fb0a55d3ded,who wrote somebody bigger than you and i,C2_Relevant_RAG,"Johnny Lange, Hy Heath, and Sonny Burke.",11,1.3205511569976807
+naturalqa,cf984069-2fdb-4c5d-87b2-3f3f0ffd981e,who directed the famous tv serial tandoori nights,C2_Relevant_RAG,Jon Amiel,4,1.4928290843963623
+naturalqa,72650c50-5025-4ed2-80f9-1af5466f752c,when did the last surviver of the titanic die,C2_Relevant_RAG,31 May 2009,9,1.9795188903808594
+popqa,8f4c2f14-b410-42f9-9855-843cc57c5771,What is Philip Rosenberg's occupation?,C2_Relevant_RAG,Production designer and art director.,7,0.8179268836975098
+triviaqa,70d41028-bd6f-4671-a042-07e4f69d2ad9,"Len Martin, who read the football results on BBC from 1958 until his death in 1995, was succeeded in the job by whom?",C2_Relevant_RAG,Tim Gudgin,4,1.639887809753418
+popqa,5c74c89d-3259-4109-b3ea-e284d2d76099,Who was the screenwriter for The Pool Hustlers?,C2_Relevant_RAG,Franco Ferrini and Enrico Oldoini.,10,1.3782687187194824
+ifqa,ad3efc22-832e-49f7-96b7-1f87fac3a9ca,"If the weather conditions had been favorable, which stage of the race would have commenced in Bormio?",C2_Relevant_RAG,Stage 15.,6,1.608029842376709
+ifqa,cf8fc4bc-b92c-4cbd-814a-3c6f059222ab,"If a south to southeasterly flow, produced by strong high pressure aloft over the desert southwest in connection with the summer monsoon, drives the offshore marine layer up the coastline during the summer, what is this phenomenon known as?",C2_Relevant_RAG,A southerly surge.,6,1.570864200592041
+popqa,12733bb7-b303-4c3a-911f-91d80b5a753d,Who was the composer of Aval Appadithan?,C2_Relevant_RAG,Ilaiyaraaja,6,1.6332406997680664
+popqa,702df064-c417-4f0f-bf82-487b9a175518,What genre is The Marauders?,C2_Relevant_RAG,Western,2,1.3561840057373047
+popqa,31b1bf3a-99e9-44f0-89c5-17d1abf2b942,Who is the author of Crazy?,C2_Relevant_RAG,William Peter Blatty,6,0.8758397102355957
+naturalqa,23c27e9f-fee0-4675-b313-09db6b2b68ba,what is the westernmost point of the united states,C2_Relevant_RAG,"Point Udall, Guam",6,1.6223185062408447
+naturalqa,4093f6b2-00c0-4939-ae63-645a141cbca2,where was the law and jake wade filmed,C2_Relevant_RAG,"California's High Sierra mountain range, Lone Pine, and Death Valley.",16,2.2434496879577637
+naturalqa,ac1ff3d9-c14a-41cd-956c-bdf57df636f1,what is the connective tissue that covers the epiphyses of a long bone,C2_Relevant_RAG,Hyaline cartilage.,5,1.3201768398284912
+naturalqa,f7a5c37c-568b-4e1e-9a31-3bb6321e6ddc,who sings the theme song for mcleod's daughters,C2_Relevant_RAG,Rebecca Lavelle primarily sings the theme song for McLeod's Daughters.,15,1.944939374923706
+popqa,8da8236a-befa-41ec-a07f-d6a7a1e3989a,In what city was Francisco María Oreamuno Bonilla born?,C2_Relevant_RAG,Cartago,3,1.1900806427001953
+naturalqa,f76c15e5-7b1f-4825-a20e-0f7398d7da06,what breed of dog has won the most best in show crufts,C2_Relevant_RAG,English Cocker Spaniel,5,1.5083861351013184
+popqa,49b5e69e-d2df-403a-9b46-5008130af8a2,Who is the author of What Remains?,C2_Relevant_RAG,Christa Wolf,4,1.4758813381195068
+popqa,f85a62c7-519e-4ff0-b5b6-3b8feb435f2b,Who was the screenwriter for One of Us?,C2_Relevant_RAG,Carlton Cuse and Drew Goddard.,8,1.8835580348968506
+naturalqa,1a260832-c421-47d8-b687-32edb6771a8d,where is the witches market in la paz,C2_Relevant_RAG,"Cerro Cumbre, a mountain clearing in La Paz, Bolivia.",15,2.0649986267089844
+naturalqa,e34cb993-5142-4f5c-a3c2-d0c8294e21cc,who formed part of the process of setting up the freedom charter,C2_Relevant_RAG,"ANC leaders including Z.K. Mathews, Lionel ""Rusty"" Bernstein, Ethel Drus, Ruth First and Alan Lipman, along with 50,000 volunteers.",38,3.684455156326294
+popqa,b1322b12-58fb-4309-8210-4d80d413e378,What sport does Gregor Zabret play?,C2_Relevant_RAG,Football.,3,1.3797812461853027
+naturalqa,cfed5593-2ec5-49a5-9b4e-a963c79d8629,who wrote but you know i love you,C2_Relevant_RAG,Mike Settle,4,1.4766263961791992
+triviaqa,7558f9b2-8a96-47c4-8228-0aa2307fe941,"What is the British Engineerium, in Hove?",C2_Relevant_RAG,An engineering and steam power museum housed in the Goldstone Pumping Station.,16,2.400991201400757
+ifqa,7e702f3d-f3d9-4c2f-b05c-c024089faca8,"If the Indonesian ""H. erectus"" subspecies had maintained its original classification, who would they be considered the direct ancestors of?",C2_Relevant_RAG,Aboriginal Australians.,7,1.9461960792541504
+naturalqa,3ec6d825-3c17-4452-8ef6-a1289c146498,who plays lily in power rangers jungle fury,C2_Relevant_RAG,Anna Hutchison,4,1.50993013381958
+popqa,89e1faaf-d9e7-4c74-80d3-c8e45d6fe2ec,Who is the author of Big Money?,C2_Relevant_RAG,P. G. Wodehouse,8,1.3941586017608643
+naturalqa,af1bdd28-50ae-4a3f-9572-e5b1a6579cb5,when was chlorine first added to drinking water in the uk,C2_Relevant_RAG,1897,5,1.478569507598877
+naturalqa,0981a1d4-df10-4e08-b3e2-15c5ad8db229,what is the name of frosty the snowman's wife,C2_Relevant_RAG,Crystal,2,1.3102655410766602
+naturalqa,13ef499e-03e6-4258-a7b7-a5d664da1cc7,who played baby moses in the ten commandments,C2_Relevant_RAG,Charlton Heston,5,1.6828665733337402
+popqa,7ca9b0bf-f57f-4828-a2e6-f0a2fb76b715,Who was the director of Time Out?,C2_Relevant_RAG,Laurent Cantet,4,1.4597125053405762
+popqa,69c004e4-7f43-42e2-9370-031f2b54c060,In what city was George Chambers born?,C2_Relevant_RAG,Kimberley,4,1.0127770900726318
+popqa,4440c399-ebce-4ac9-acec-84c1ae9ed152,Who is the father of Hampton?,C2_Relevant_RAG,Lord Clifden,5,1.0331594944000244
+naturalqa,6ba10599-2cfd-49de-8d7c-a7a550b3ba81,where did dierks bentley go to high school,C2_Relevant_RAG,The Lawrenceville School in New Jersey.,9,1.8274273872375488
+popqa,689b6cbe-8a49-493e-92c3-b5e5957cb95a,Who was the composer of From Above?,C2_Relevant_RAG,Ben Folds,4,0.8574211597442627
+triviaqa,9e7c690a-42ec-4496-bc3c-34640d58f1ac,Oxygen forms approximately what proportion of the atmosphere?,C2_Relevant_RAG,20.95%,7,1.7433900833129883
+naturalqa,fd7b33a9-7cb6-47b9-97db-4b58b71d3c66,who played too tall in we were soldiers,C2_Relevant_RAG,Mark McCracken.,5,1.1337237358093262
+popqa,29225af5-56b5-457e-8b51-c149cb78f89c,In what city was Matt Moralee born?,C2_Relevant_RAG,Newcastle upon Tyne.,5,1.6937212944030762
+popqa,0aa37313-2a01-4b30-a2e3-046798e21be7,Who is the father of Carlo de' Medici?,C2_Relevant_RAG,Ferdinando I de' Medici,8,1.720257043838501
+popqa,afe16ebf-3599-4049-b682-7b2a71e2bd7d,In what city was Gino Bianco born?,C2_Relevant_RAG,Milan,2,0.8429756164550781
+naturalqa,22a8957b-9c16-460f-bd43-9b7d0c2b0536,who is the mother of enoch in the bible,C2_Relevant_RAG,"According to the Book of Jubilees, Enoch’s mother/aunt was named Awan.",22,2.3965213298797607
+popqa,4d561b83-01d6-4535-a587-196ff2b4a414,Who was the director of The Hand?,C2_Relevant_RAG,Henry Cass,3,1.3554131984710693
+naturalqa,faecbc42-d3fe-4f5d-9adf-98fe0a934001,when did full throttle open at six flags,C2_Relevant_RAG,"June 22, 2013",11,2.261620044708252
+popqa,e10a3080-ef38-4a5a-b1e2-0b6654c8884d,Who was the director of The Nest?,C2_Relevant_RAG,Florent-Emilio Siri,7,1.7541885375976562
+popqa,0d65fee0-79ab-4595-802e-886b820b342c,Who was the director of Hustle?,C2_Relevant_RAG,Peter Bogdanovich,4,1.5370666980743408
+naturalqa,2bfcdda1-a7e3-464e-8466-f4e7928cac7e,where did the bristol stool chart come from,C2_Relevant_RAG,"England, developed by Stephen Lewis and Ken Heaton at the University Department of Medicine, Bristol Royal Infirmary.",23,2.673518180847168
+popqa,d96f61b6-cbf9-4591-a05e-641c49132852,Who was the director of A Lover's Return?,C2_Relevant_RAG,Christian-Jaque,5,0.8828365802764893
+ifqa,4368f80c-f12c-44d3-83f3-8264a6664479,"If the series ""Metalocalypse"" hadn't encountered trademark issues, what would its original name have been?",C2_Relevant_RAG,Deathclock,3,1.3912410736083984
+naturalqa,eecc5299-b9c9-41ce-a8ed-184b583d7bb9,where is the skywalk located in the grand canyon,C2_Relevant_RAG,"It’s located outside the Grand Canyon National Park, in the Grand Canyon West area, near Eagle Point in Arizona.",25,2.8328256607055664
+popqa,e894879f-0e8a-46d0-9cb3-43d601f22f81,Who was the composer of Vel?,C2_Relevant_RAG,Yuvan Shankar Raja,5,1.5297808647155762
+ifqa,1e679a3d-1f1a-4d2f-a6da-2ef31ad3153e,"If TV Africa had not withdrawn their sponsorship when the tournament was relocated to Abidjan, which month and year would the tournament have taken place?",C2_Relevant_RAG,October 2001.,8,2.115057945251465
+popqa,75c5b93f-fda9-410e-829b-92a13d8adc0c,Who was the director of I Do?,C2_Relevant_RAG,Brad Falchuk,4,1.5232203006744385
+popqa,aa5b190e-18f7-4d81-89d9-8ed981ffb143,Who was the director of Helen?,C2_Relevant_RAG,Sandra Nettelbeck,5,1.030735969543457
+naturalqa,a7f2cca8-4028-4682-8904-6bc1aafa2bb2,what does m and m stand for in medicine,C2_Relevant_RAG,Morbidity and mortality.,6,1.5740687847137451
+popqa,66df9bc5-b665-4eaa-9a55-c43ca060ce1f,What is Kamya Panjabi's occupation?,C2_Relevant_RAG,Indian actress and politician.,6,1.563145399093628
+naturalqa,9daefd53-ceed-44da-ac22-70a7c1e0a649,when were the levees in new orleans built,C2_Relevant_RAG,Early colonial times.,5,1.5302989482879639
+triviaqa,12a2cef1-79fe-437a-ac5b-fe0e1c71858e,Over which course is the 'Whitbread Gold Cup' run?,C2_Relevant_RAG,Sandown Park,4,1.619150161743164
+naturalqa,d192707f-30be-49b0-ad4a-679047e38a68,who sings with john denver on fly away,C2_Relevant_RAG,Olivia Newton-John.,6,1.3198494911193848
+triviaqa,a53ad0f9-791d-4c78-aa5f-b38d4e5b723d,What was the name of the frog in the children's TV series Hector's House?,C2_Relevant_RAG,Kiki,3,1.4042532444000244
+naturalqa,e68d993e-88f7-4962-91a6-819ff97420ce,when did the united nations designate henderson island a world heritage site,C2_Relevant_RAG,In 1988.,8,1.8160045146942139
+drop,1c0904b7-e749-4c1f-8165-974ecf9d3594,"Which month in 2010 did less North Koreans own mobile phones, May or September?",C2_Relevant_RAG,September,2,1.569267749786377
+naturalqa,1b1625d5-c1bc-415f-bda7-e600a7a174c3,who plays david harrington on the haves and have nots,C2_Relevant_RAG,Peter Parros,4,1.4278538227081299
+naturalqa,a3b43cd6-1092-4737-9883-12c052fbbb70,when did sri jayawardenepura kotte become the capital,C2_Relevant_RAG,Until the end of the 16th century.,12,1.9780573844909668
+naturalqa,358ebe49-0a52-4f13-9960-e20a84c32559,who sings with michael buble on quando quando quando,C2_Relevant_RAG,Nelly Furtado,6,1.5571742057800293
+naturalqa,e80709de-64e4-46a4-b9e7-4e816869ac2f,where was welcome to the jungle movie filmed,C2_Relevant_RAG,Puerto Rico.,4,1.208432912826538
+popqa,042790db-bdd5-43d3-a5a0-2170d3ad9c47,Who is the author of O dia das calças roladas?,C2_Relevant_RAG,Germano Almeida,4,0.615272045135498
+naturalqa,a210c249-21d6-4b1a-9d9f-fd29730c94db,what was sarah lancaster name in coronation street,C2_Relevant_RAG,Wendy Farmer,3,1.3559510707855225
+popqa,19687904-d602-4c7b-960e-6b0bf319175e,Who was the director of The Plague?,C2_Relevant_RAG,Luis Puenzo,5,1.0793061256408691
+naturalqa,73166935-0790-4832-a775-3b979ddefdb0,when does the twenty one pilots tour end,C2_Relevant_RAG,"June 25, 2017",11,2.319993257522583
+popqa,06037474-f024-4d63-8fcd-182ad8a32d18,What sport does Nobuhiro Ishizaki play?,C2_Relevant_RAG,Football.,3,1.6658389568328857
+triviaqa,14ac488e-3de8-41eb-9f80-b986d3eb936b,Albert Finney played ‘Sir’ in which 1983 film?,C2_Relevant_RAG,The Dresser,4,1.666191816329956
+naturalqa,177f3e17-fdae-44a2-a414-a223d023d7be,where is the show claws based out of,C2_Relevant_RAG,"Palmetto, Florida.",6,1.7784333229064941
+popqa,988574a2-c703-433f-9254-aa2826ff9c43,What genre is Caught?,C2_Relevant_RAG,Western,2,0.6512660980224609
+triviaqa,be833a34-023b-4fc5-adb6-44bff85c3a69,"In 1996, which duo got to no.11 in the UK pop charts with ‘Ocean Drive’?",C2_Relevant_RAG,Lighthouse Family,4,1.2251040935516357
+naturalqa,097eb557-bae8-48b2-b281-a1465805ae5b,how many years did moses malone lead the league in rebounds,C2_Relevant_RAG,Six,2,1.3347373008728027
+popqa,34ee00e8-567b-42eb-930d-fbe1d07787ee,Who was the producer of LOL?,C2_Relevant_RAG,Joe Swanberg.,5,1.5209085941314697
+popqa,82c0e22a-8e73-4014-83ba-40bd70a14d5e,Who was the producer of Fresh?,C2_Relevant_RAG,Randy Ostrow and Lawrence Bender.,8,1.7141525745391846
+popqa,6a92d326-8f76-401d-a266-517d286a7c78,Who was the composer of King?,C2_Relevant_RAG,Devi Sri Prasad,5,1.519333839416504
+popqa,a957b244-e55b-4a2a-95a7-f4d3790be5e1,What is Kozan the capital of?,C2_Relevant_RAG,The Armenian Kingdom of Cilicia.,8,2.0495197772979736
+popqa,ff63227b-534d-4daa-a238-bbd8a081bcc1,Who is the author of The Smile?,C2_Relevant_RAG,Donna Jo Napoli,4,1.5560569763183594
+popqa,11085e88-9163-445d-b90d-3cd97b1bce9d,Who is the author of What Remains?,C2_Relevant_RAG,Sally Mann,3,1.386152982711792
+naturalqa,5f607e3b-a8ed-4bec-8c5c-739aaeedade9,who played the original nick tilsley in coronation street,C2_Relevant_RAG,Warren Jackson.,4,1.655824899673462
+naturalqa,7ad4c9ac-0a4a-43e4-8445-b22fcd211b5d,what links does blues music have to the pop music we listen to today,C2_Relevant_RAG,Blues scale-influenced harmony.,7,1.6556823253631592
+naturalqa,6fd2e067-227b-4fd0-a770-5788b4ed1c6c,horse shoe arches were an important architectural feature of,C2_Relevant_RAG,Moorish architecture.,6,1.5586166381835938
+popqa,9fe11d6e-2634-44c3-84ff-35b6873d6750,What is Russell Stokes's occupation?,C2_Relevant_RAG,Manufacturer and politician.,5,1.3056302070617676
+naturalqa,5541b962-0e01-46af-b2fb-6920c51afbcf,who played michael corleone's son in godfather 2,C2_Relevant_RAG,The context doesn’t state who played Anthony Corleone in *The Godfather Part II*.,20,2.471804141998291
+popqa,5f205815-474a-48c9-abab-3c3a0bffb6cc,What genre is Shaping Up?,C2_Relevant_RAG,Sitcom.,4,1.0284557342529297
+naturalqa,74662b29-a5b5-45c9-abdc-a4428871b8a2,who sings i'll take care of you,C2_Relevant_RAG,"Bobby Bland originally recorded it, and many other artists have covered it (including Van Morrison, Elvis Costello, Drake, Rihanna, and Joe Bonamassa).",32,3.7069473266601562
+triviaqa,a36990bd-7250-43aa-a636-0aba3a7495af,What liqueur goes into making a 'snowball' cocktail?,C2_Relevant_RAG,Advocaat.,5,0.8666400909423828
+popqa,de382bff-92cb-4cff-83d1-cb8de82cb1be,Who was the composer of Gran Torino?,C2_Relevant_RAG,Kyle Eastwood and Michael Stevens.,7,1.6401870250701904
+naturalqa,c846b978-a3dc-4995-ab3a-bbef2fe0af23,where are the walking legs of crustaceans found,C2_Relevant_RAG,Thoracic segments.,5,1.2960765361785889
+triviaqa,8a9510c4-f915-404c-8ad6-9bae5c4548d3,Which rowing race first rowed in 1715 is believed to be the oldest continually running sporting event in existence?,C2_Relevant_RAG,Doggett’s Coat and Badge.,9,1.9580771923065186
+naturalqa,4f8d3323-58fd-4d57-99ec-6fd8b10a33c6,who won season three of the rap game,C2_Relevant_RAG,King Roscoe,4,1.671656847000122
+drop,bcf65ad3-56e5-4b35-bfae-4658f26b2c2a,Which age group consisted of most of the population?,C2_Relevant_RAG,Under the age of 18.,9,2.35956072807312
+naturalqa,0f7754bd-0e9e-4fd3-b673-bd03515ee6cd,who sings it called christmas with a capital c,C2_Relevant_RAG,Go Fish,3,1.3997242450714111
+naturalqa,b8a48c53-1dea-449c-ac9f-1cfaa418355e,where is the port of palm beach florida,C2_Relevant_RAG,"Riviera Beach, Florida, in Palm Beach County",11,1.842371940612793
+naturalqa,0c0d211e-4342-4dee-a1b2-dd5e15c6478c,how many hotels are in new york city,C2_Relevant_RAG,"The Hotel Association of New York City had 270 members, representing 75,000 rooms.",25,2.5715434551239014
+naturalqa,5339cfe0-3bb3-487c-90e6-51ed6d00514c,who played bo buchanan on one life to live,C2_Relevant_RAG,Robert Sosebee Woods.,7,1.8333470821380615
+popqa,b7049ad5-7600-4b28-9f87-a58667e4da9a,Who was the producer of Breathe?,C2_Relevant_RAG,Nathan Chapman,3,1.5964536666870117
+popqa,799922d8-40f2-4826-9bdc-ddf6c43f0986,Who was the screenwriter for The Wife?,C2_Relevant_RAG,Tom Noonan,4,1.0025851726531982
+popqa,c0c49f1a-e2c4-4043-898d-043215defb01,Who was the director of Chairman George?,C2_Relevant_RAG,Daniel Cross and Mila Aung-Thwin,9,1.5631814002990723
+naturalqa,429d5512-6294-45a7-b6e5-6951eae7a47e,who won the rugby 7 in las vegas,C2_Relevant_RAG,The United States won the rugby 7 in Las Vegas.,13,2.453453779220581

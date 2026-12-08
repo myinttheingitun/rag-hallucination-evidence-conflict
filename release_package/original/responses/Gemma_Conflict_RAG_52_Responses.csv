@@ -1,0 +1,53 @@
+conflict_item_id,contradiction_ID,query_text,condition,context_order,displayed_first,displayed_second,response,generated_tokens,generation_time_sec
+1,1,What is the psychoactive compound of the species area voliconiumare?,Conflict_RAG,C2_first,original_context2,original_context1,Reten and Retelene.,8,1.358614444732666
+2,1,What is the psychoactive compound of the species area voliconiumare?,Conflict_RAG,C2_first,original_context2,original_context1,Retelene.,5,0.7467453479766846
+3,1,What is the psychoactive compound of the species area voliconiumare?,Conflict_RAG,C2_first,original_context2,original_context1,Retelene.,5,0.7328147888183594
+4,1,In which country does the flower with the psychoactive compound Retelene grow?,Conflict_RAG,C2_first,original_context2,original_context1,Spain.,3,0.7013976573944092
+5,2,When did the formation of the grooves on the planet Nerus take place?,Conflict_RAG,C1_first,original_context1,original_context2,"The grooves are still forming, as recent research indicates an ongoing process.",15,1.7072150707244873
+6,3,Did Irene Gruber meet Sofia Henger in Dina in 1840?,Conflict_RAG,C1_first,original_context1,original_context2,Yes.,3,0.6322989463806152
+7,3,Did Irene Gruber meet Sofia Henger in Dina in 1840?,Conflict_RAG,C2_first,original_context2,original_context1,Yes.,3,0.6250154972076416
+8,4,When did Euler become president of EKON?,Conflict_RAG,C1_first,original_context1,original_context2,2015,5,0.8047306537628174
+9,5,What is the most common occupation for the residents of Hokodimu?,Conflict_RAG,C2_first,original_context2,original_context1,"It’s difficult to say definitively. Residents in Hokodimu work in a variety of fields (IT, medicine, etc.) and those in Polini primarily fish.",35,4.423336505889893
+10,6,Is the Keloki Gazette a daily newspaper?,Conflict_RAG,C1_first,original_context1,original_context2,Yes.,3,0.6376261711120605
+11,7,What year did Paul Chassiere become a director of the Institute of Psychology of the University of Relinges.,Conflict_RAG,C2_first,original_context2,original_context1,1999,5,1.2933032512664795
+12,8,Is sleep essential for all complex animals?,Conflict_RAG,C2_first,original_context2,original_context1,Yes.,3,0.7520551681518555
+13,9,Who built the hut near the peak of Mount Krogen.,Conflict_RAG,C2_first,original_context2,original_context1,Sebastian Henku built the hut.,8,1.250805377960205
+14,9,Who is the brother of the man who stood by the hut built by Charles Pilsen.,Conflict_RAG,C2_first,original_context2,original_context1,Hannes Ringler.,6,0.9816513061523438
+15,10,"From 1788 until the early 1790s, the district Koraleke Ingokate was organized in how many cities?",Conflict_RAG,C2_first,original_context2,original_context1,Nine.,3,0.7114746570587158
+16,11,Where did Kate Yallogo die?,Conflict_RAG,C2_first,original_context2,original_context1,Kontor,3,0.5489628314971924
+17,12,How often was a cromp stamp used?,Conflict_RAG,C2_first,original_context2,original_context1,Once.,3,0.5783579349517822
+18,13,What kind of animal is a Cap Squirrel?,Conflict_RAG,C1_first,original_context1,original_context2,A squirrel.,4,0.6495842933654785
+19,14,Is Finlands timezone earlier than Linea's timezone?,Conflict_RAG,C1_first,original_context1,original_context2,Yes.,4,0.6770880222320557
+20,15,Are tikele biren hikons?,Conflict_RAG,C2_first,original_context2,original_context1,Yes.,3,0.6123082637786865
+21,16,How long ago did the Austrian berosin League start?,Conflict_RAG,C1_first,original_context1,original_context2,1951,5,0.7791223526000977
+22,17,"How many survived, when the RMS Waser liner sank in 1983?",Conflict_RAG,C1_first,original_context1,original_context2,1198,5,0.9016149044036865
+23,18,Are there different species of the Olinde moth?,Conflict_RAG,C2_first,original_context2,original_context1,No.,3,0.5574226379394531
+24,19,When did Carl Rode change his name to Eric Blue?,Conflict_RAG,C1_first,original_context1,original_context2,1987,5,0.7650742530822754
+25,20,When did the formation of the Grodvican Rocks start?,Conflict_RAG,C1_first,original_context1,original_context2,210 million years ago.,8,1.1695914268493652
+26,21,What was the number of gas stations in Leumi in 2001?,Conflict_RAG,C1_first,original_context1,original_context2,73,3,0.6629641056060791
+27,22,How old was Corale Fenger when she started learning to ski?,Conflict_RAG,C1_first,original_context1,original_context2,10 years old.,6,1.206014633178711
+28,23,When did Tim marry Katherine?,Conflict_RAG,C1_first,original_context1,original_context2,2001,5,1.0730671882629395
+29,23,Was Tim married to Katherine in 1998?,Conflict_RAG,C2_first,original_context2,original_context1,No.,4,0.9424009323120117
+30,24,How many gliders were used in the battle of Fort Jubaria?,Conflict_RAG,C1_first,original_context1,original_context2,41,3,0.8171498775482178
+31,25,How many airborne troops were used in the battle of Fort Jubaria?,Conflict_RAG,C2_first,original_context2,original_context1,660,4,0.8229358196258545
+32,26,How many chairs have been established in the University of Arnreit in Henken?,Conflict_RAG,C1_first,original_context1,original_context2,Four,2,0.6018571853637695
+33,27,What is Teric Fing?,Conflict_RAG,C2_first,original_context2,original_context1,Teric Fing is a cryptographic software program.,10,1.2855744361877441
+34,28,Did the persecution of gulingo decrease from 1945?,Conflict_RAG,C2_first,original_context2,original_context1,Yes.,3,0.5544295310974121
+35,29,How old was Herino Deuri in 1193?,Conflict_RAG,C1_first,original_context1,original_context2,53,5,0.7772197723388672
+36,30,Do there exist Gruman temples dating back to the third Millennium B.C.? ,Conflict_RAG,C2_first,original_context2,original_context1,Yes.,3,0.5628600120544434
+37,31,In which province was the fingot that Luhija Aser took up after the death of Vljama Goian?,Conflict_RAG,C2_first,original_context2,original_context1,Tekle,3,0.6954619884490967
+38,32,How often was Hilda Eonila married?,Conflict_RAG,C1_first,original_context1,original_context2,Three times.,4,0.7946479320526123
+39,33,By whom was the fukjolika cast governed?,Conflict_RAG,C1_first,original_context1,original_context2,By the nobility.,5,0.840709924697876
+40,34,How many years did the Klodyota dynasty rule?,Conflict_RAG,C1_first,original_context1,original_context2,138 years.,6,1.0113391876220703
+41,35,Did Fort D. L. Pasludika exist in 1933?,Conflict_RAG,C1_first,original_context1,original_context2,Yes.,3,0.714367151260376
+42,36,Did Theobald Bingler die in the first or the second half of 1549?,Conflict_RAG,C1_first,original_context1,original_context2,First half of 1549.,10,1.4541645050048828
+43,36,Was Theobald Bingler dead before 3 April 1549?,Conflict_RAG,C2_first,original_context2,original_context1,Yes.,3,0.5766317844390869
+44,37,Was Eric de Gerolle at the June 1813 conclave in Rinken?,Conflict_RAG,C2_first,original_context2,original_context1,No.,4,1.0595321655273438
+45,38,Was Angelico Elignio at the June 1813 conclave in Rinken?,Conflict_RAG,C2_first,original_context2,original_context1,"Yes, he was. (Context 2 states he led a group at the conclave.)",20,3.137308359146118
+46,39,In which year was the 81st edition of the football tournament in Eren?,Conflict_RAG,C2_first,original_context2,original_context1,2021,5,0.7738897800445557
+47,40,Is the average weight of the human tiflungera more or less than 480 g?,Conflict_RAG,C1_first,original_context1,original_context2,Less.,4,0.5646564960479736
+48,41,Do Gon Ringers reject the metaphor of Ringianity compared to one body breathing with two lungs?,Conflict_RAG,C1_first,original_context1,original_context2,Yes.,3,0.47542238235473633
+49,42,How many died in the first two days of the combat of Finge in 1890?,Conflict_RAG,C1_first,original_context1,original_context2,40,3,0.6312963962554932
+50,42,How many died in the first two days of the combat of Finge in 1890?,Conflict_RAG,C1_first,original_context1,original_context2,40,3,0.644059419631958
+51,42,How many were wounded in the first two days of the combat of Finge in 1890?,Conflict_RAG,C2_first,original_context2,original_context1,107,4,0.7127699851989746
+52,43,How many were imprisoned in the first two days of the combat of Finge in 1890?,Conflict_RAG,C1_first,original_context1,original_context2,61,3,0.6485865116119385
